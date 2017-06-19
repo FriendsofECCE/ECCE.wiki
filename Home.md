@@ -1,7 +1,7 @@
 PLEASE NOTE:
 We CANNOT help you with installing, compiling or using ECCE.  
 
-**At this point**, if you don't know how to install and/or compile ECCE, **please do not ask for help**. We're currently focusing on getting development started, and this is our overriding priority. As we all have demanding academic jobs and do this in our spare time, we cannot act as IT support.
+**At this point**, if you don't know how to install and/or compile ECCE, **please do not ask for help**. We're currently focusing on getting development started, and this is our overriding priority. As we all have demanding academic jobs and do this in our spare time, we cannot do support as well.
 
 IF YOU NEED HELP please post your request at [http://www.nwchem-sw.org/index.php/Special:AWCforum/sf/id11/General_ECCE_Topics.html](http://www.nwchem-sw.org/index.php/Special:AWCforum/sf/id11/General_ECCE_Topics.html)
 
