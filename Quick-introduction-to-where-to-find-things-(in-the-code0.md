@@ -2,17 +2,17 @@ The first time you attempt to look into the ECCE code you may be a bit overwhelm
 
 ## Version number
 
-data/client/config/Version -- contains the version number of the code. Important to know and to updated.
+* data/client/config/Version -- contains the version number of the code. Important to know and to updated.
 
 ## Setting up computations
 
-scripts/codereg -- you have a *theory.py and a *runtype.py for each computational code. To add new features, edit these files, in particular the runtype one.
+* scripts/codereg -- you have a *theory.py and a *runtype.py for each computational code. To add new features, edit these files, in particular the runtype one.
 
 ## Parsing output
 
 * scripts/parsers -- different rules/codes to parse the output -- and in input! -- are located here. 
 ai.* is used to generate the input file before job submission
-*.expt parses the output and generates .frag, .basis and .param files (job description files)
+* *.expt parses the output and generates .frag, .basis and .param files (job description files)
 
 The most important files for bug fixes, however, are  
 
