@@ -40,6 +40,8 @@ It's interesting to note that judging from the residual files present in the cod
 * MOLPRO -- current? Last version in 2015. [https://www.molpro.net/](https://www.molpro.net/)
 * MELDEF-X -- Same generation as G98. Seems deprecated.
 * GAMESS-US -- current. [http://www.msg.ameslab.gov/gamess/](http://www.msg.ameslab.gov/gamess/)
+* SUPERMOLECULE -- code or method?
+* TX93 -- code or method?
 
 There are also references to G92 and G94.
 
