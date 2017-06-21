@@ -41,7 +41,7 @@ It's interesting to note that judging from the residual files present in the cod
 * MELDEF-X -- Same generation as G98. Seems deprecated.
 * GAMESS-US -- current. [http://www.msg.ameslab.gov/gamess/](http://www.msg.ameslab.gov/gamess/)
 
-There are also references to G94.
+There are also references to G92 and G94.
 
 In other words, there's plenty to look at if you want to add support for new codes, suggestions being adding GAMESS-US, Dalton and ORCA.
 
