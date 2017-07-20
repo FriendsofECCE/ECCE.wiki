@@ -28,6 +28,7 @@ Apart from needing to write perl parser scripts and put them in scripts/parsers,
 * data/client/pixmaps/calc*.xpm -- a new icon file is needed
 * scripts/codereg/*runtype.py -- new file is needed
 * scripts/codereg/*theory.py -- new file is needed
+* scripts/gensub
 * siteconfig/submit.site -- add specifics for new code, e.g. files to remove from scratch on completion of calc
 * src/wxgui/comm/WxCalcImport.c -- add reference to new code
 
