@@ -1,3 +1,5 @@
+![](http://ecce.emsl.pnl.gov/images/banner.jpg)
+
 PLEASE NOTE:
 We CANNOT help you with installing, compiling or using ECCE.  
 
