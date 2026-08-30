@@ -1,18 +1,39 @@
-![](http://ecce.emsl.pnl.gov/images/banner.jpg)
+# ECCE
 
-PLEASE NOTE:
-We CANNOT help you with installing, compiling or using ECCE.  
+This wiki has developer-facing notes for working on the codebase.
 
-**At this point**, if you don't know how to install and/or compile ECCE, **please do not ask for help here**. We're currently focusing on getting development started, and this is our overriding priority. As we all have demanding academic jobs and do this in our spare time, we cannot do support as well.
+## Getting up and running
 
-**IF YOU NEED HELP** please post your request at [http://www.nwchem-sw.org/index.php/Special:AWCforum/sf/id11/General_ECCE_Topics.html](http://www.nwchem-sw.org/index.php/Special:AWCforum/sf/id11/General_ECCE_Topics.html)
+Start here:
+[**GETTING_STARTED.md**](https://github.com/FriendsofECCE/ECCE/blob/main/GETTING_STARTED.md)
+in the repo — build dependencies, build, package, install, start the
+background services, create your account, and log in, step by step, for
+this fork's CMake/CPack build on Debian 13. The
+[README](https://github.com/FriendsofECCE/ECCE/blob/main/README.md) has
+the same steps plus screenshots and an overview of what the app actually
+does. Both live in the repo (not the wiki) so they stay in sync with the
+code they describe as it changes — the wiki won't duplicate them.
 
-We hope to get tutorials etc. up and running soon, but until then, please only report bugs or contribute code fixes.
+As of the v8.0.0 "Phoenix" release, this is an actively maintained,
+modernized fork: current build system (CMake/CPack), current wxWidgets
+(3.2, GTK3), current C++ (17), current Python (3), targeting Debian 13.
+See the [latest release](https://github.com/FriendsofECCE/ECCE/releases/latest)
+for what changed.
 
-Some useful information:  
+## Useful pages
 
-* [How the branches work](https://github.com/FriendsofECCE/ECCE/wiki/Welcome)
-* [Where to find stuff in the code](https://github.com/FriendsofECCE/ECCE/wiki/Quick-introduction-to-where-to-find-things-(in-the-code))
-* [An introduction to codereg](http://ecce.emsl.pnl.gov/docs/code_reg_slides.pdf)
+* [Where to find things in the code](https://github.com/FriendsofECCE/ECCE/wiki/Quick-introduction-to-where-to-find-things-(in-the-code)) — codebase orientation for anyone adding a feature or a new computational code
+* [Branches and releases](https://github.com/FriendsofECCE/ECCE/wiki/Welcome)
 
-We need help from people with, in particular, experience of **Perl** -- and it's mainly to edit existing scripts, so you don't need to be an expert. Other languages that are useful at this point at Python (2.7; and wx) and C. Experience of apache and databases is welcome too.
+## Getting help
+
+* Bugs, build failures, and feature requests: the
+  [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) — search
+  first, a lot of prior investigation is already recorded there and in
+  `CLAUDE.md` in the repo.
+* Contributions welcome — see the issue tracker for open items (a good
+  few are tagged as approachable starting points), or just open a PR.
+
+We're a small volunteer effort, so help with Perl (mainly editing
+existing parser scripts, no expertise required), Python, C++, or wx/GTK
+is always useful.
