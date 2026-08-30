@@ -20,6 +20,13 @@ modernized fork: current build system (CMake/CPack), current wxWidgets
 See the [latest release](https://github.com/FriendsofECCE/ECCE/releases/latest)
 for what changed.
 
+**Platforms**: CI builds this clean on Debian, Ubuntu, Fedora, and Rocky
+Linux (RHEL family) on every push. On Windows, use **WSL2** — it's a real
+Linux kernel/userland, so the normal Linux instructions apply directly;
+Cygwin and native Windows are both out of scope (see
+[#18](https://github.com/FriendsofECCE/ECCE/issues/18)). macOS isn't
+supported yet ([#3](https://github.com/FriendsofECCE/ECCE/issues/3)).
+
 ## Useful pages
 
 * [Where to find things in the code](https://github.com/FriendsofECCE/ECCE/wiki/Quick-introduction-to-where-to-find-things-(in-the-code)) — codebase orientation for anyone adding a feature or a new computational code
