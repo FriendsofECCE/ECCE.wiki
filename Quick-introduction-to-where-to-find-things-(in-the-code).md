@@ -90,17 +90,15 @@ need touching to wire a new code in:
   scratch files to clean up on completion)
 * `src/wxgui/comm/WxCalcImport.C` — add a reference so imported output
   files can be recognized as belonging to the new code
-* **`CMakeLists.txt`** — not on the original version of this list, and
-  the single most common thing to forget: every one of the `scripts/*`
-  files above needs an `install()` rule, or it simply won't exist in the
-  packaged `.deb` no matter how correct the script itself is. This
-  modernization hit this exact gap — a script present in the repo but
-  never installed — repeatedly and independently for `std2NWChem`,
+* **`CMakeLists.txt`** — the single most common thing to forget: every
+  one of the `scripts/*` files above needs an `install()` rule, or it
+  simply won't exist in the packaged `.deb` no matter how correct the
+  script itself is. Hit repeatedly and independently for `std2NWChem`,
   `processmachine`, `gensub`, `eccejobmonitor`, and `scripts/codereg`
-  (see `CLAUDE.md`'s "Audit: every `$ECCE_HOME/scripts/*` reference"
-  section for the full story). If a new tool mysteriously reports
-  "command not found" only in the installed package, never when you
-  test the script by hand, this is almost always why.
+  (see `docs/HISTORY.md` in the repo for the full story of each). If a
+  new tool mysteriously reports "command not found" only in the
+  installed package, never when you test the script by hand, this is
+  almost always why.
 
 The `ResourceDescriptor.xml` file is where the new code becomes reachable
 from the GUI — it references the `.edml` file, which in turn references
@@ -139,10 +137,8 @@ Queue manager support is handled by:
 
 ## The server side (JMS messaging + data server)
 
-Not in the original version of this page, worth knowing since it's
-almost entirely new in this fork: ECCE's "server" is really two
-independent per-user background services, both under
-`packaging/`:
+ECCE's "server" is really two independent per-user background services,
+both under `packaging/`:
 
 * `packaging/gateway/` — ActiveMQ-based JMS messaging broker (how
   `gateway` launches other apps like `organizer`/`builder`)
@@ -155,14 +151,14 @@ repo root for the day-to-day commands.
 
 ## Property data (calculation results)
 
-Also new-ish to call out: `src/tdat/properties/Prop*.C` is a family of
-copy-pasted-from-a-common-template classes (`PropTable`, `PropVector`,
-`PropVecTable`, `PropTSTable`, `PropTSVecTable`, `PropTSVecVector`,
-`PropVecString`, `PropTSVecString`, `PropGrids`, ...) that hold parsed
-calculation results (MOs, energies, geometry traces, ...) as indexed
-tables/vectors. They share the same accessor shape (a bounds-checked
-`value(...)` getter) closely enough that a bug found in one is worth
-checking for in all the others — this has happened more than once (see
-`CLAUDE.md`'s `SparseBits`, `GUIValues`, and `Prop*.C` audit write-ups).
+`src/tdat/properties/Prop*.C` is a family of copy-pasted-from-a-common-
+template classes (`PropTable`, `PropVector`, `PropVecTable`,
+`PropTSTable`, `PropTSVecTable`, `PropTSVecVector`, `PropVecString`,
+`PropTSVecString`, `PropGrids`, ...) that hold parsed calculation
+results (MOs, energies, geometry traces, ...) as indexed tables/vectors.
+They share the same accessor shape (a bounds-checked `value(...)`
+getter) closely enough that a bug found in one is worth checking for in
+all the others — this has happened more than once (see `docs/
+HISTORY.md`'s `SparseBits`, `GUIValues`, and `Prop*.C` audit write-ups).
 If you're fixing an out-of-bounds/crash bug in one of these, grep the
 sibling files for the same pattern before considering it done.
