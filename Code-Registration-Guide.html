@@ -1,0 +1,565 @@
+<style>
+.crg { max-width: 860px; }
+.crg h2 { border-bottom: 1px solid #d0d7de; padding-bottom: .3em; margin-top: 2em; }
+.crg h3 { margin-top: 1.5em; }
+.crg pre { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 6px; padding: 12px 14px; overflow-x: auto; font-size: 13px; line-height: 1.45; }
+.crg code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+.crg table { border-collapse: collapse; margin: 1em 0; }
+.crg th, .crg td { border: 1px solid #d0d7de; padding: 4px 10px; text-align: left; font-size: 13px; }
+.crg th { background: #f6f8fa; }
+.crg .note { background: #fff8c5; border: 1px solid #d4c22f; border-radius: 6px; padding: 10px 14px; margin: 1em 0; }
+.crg .diagram { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 6px; padding: 14px; font-family: ui-monospace, monospace; font-size: 13px; white-space: pre; overflow-x: auto; }
+</style>
+
+<div class="crg">
+
+<p><em>A readable transcription of <a href="code_reg_slides.pdf">code_reg_slides.pdf</a>
+— the original "ECCE Code Registration" deck, Gary Black, Pacific
+Northwest National Laboratory, May 15 2008 — rescued from the Wayback
+Machine after the old <code>ecce.emsl.pnl.gov</code> link died. The
+original slide deck remains available at the link above; this page
+exists so the content is readable without downloading a PDF.</em></p>
+
+<div class="note">
+<strong>2026 note (FriendsofECCE fork):</strong> some file-layout details
+here are 2008-era — the deck's paths sit under <code>apps/</code>, this
+fork's CMake/CPack build uses a flat layout instead (no <code>build/</code>
+directory). But the actual mechanics — the EDML control file, the
+<code>.desc</code>/parse-script pipeline, the Theory/Runtype details-dialog
+toolkit — are still exactly how the current code works, cross-checked
+against this fork's own <code>nwch.tpl</code>/<code>ai.nwchem</code> and
+<code>nwchem.desc</code>/<code>nwchem.dipole</code> files. Read this before
+starting work on adding a new computational code; see also the wiki's
+<a href="Quick-introduction-to-where-to-find-things-(in-the-code)">Quick
+introduction to where to find things in the code</a> for this fork's own,
+shorter map.
+</div>
+
+<h2 id="overview">Overview</h2>
+<ul>
+<li>The regular ECCE distribution includes everything needed to register a new code or extend support for an existing one — including the complete set of registration files for each already-registered code (NWChem, GAMESS-UK, Gaussian 03/98, AMICA, in the original 2008 set).</li>
+<li>Registering a code needs simple Python and Perl scripting, plus creating/modifying XML and a few custom-format data files.</li>
+<li>There's precedent for how to accomplish each piece from the existing codes, but the design allows other approaches.</li>
+</ul>
+
+<h3>Outline</h3>
+<ol>
+<li>Top-level code registration control file (EDML)</li>
+<li>Creating GUI details dialogs</li>
+<li>Input file generation</li>
+<li>Launch preprocessor</li>
+<li>Output property parsing</li>
+</ol>
+<p>Out of scope for the original deck (and this page): custom GUIs for chemistry domains that don't fit the electronic-structure model of the Calculation Editor; custom Calculation Viewer property GUIs/visualization; code output file importing; job submission file generation (too platform-specific).</p>
+
+<h2 id="setup-pipeline">Calculation setup: the pipeline</h2>
+<p>Five pieces cooperate to take a structure and a set of theory/runtype choices to a real input deck:</p>
+<div class="diagram">Builder ─┐                              ┌─ Template File
+          ├──▶ EDML Control File ──▶ Calculation Editor          │
+Basis Set ┘         │                       │        Perl        │
+   Tool              │            ┌─────────┼──── Input File Generator ──▶ Input Deck
+                      │            │         │
+                Theory Details  Runtype    Parameters / Geometry / ESP / Basis Set
+                 (Python)      Details       │
+                              (Python)   Basis Set Reformatting Script (Perl)</div>
+<p>The <strong>Builder</strong> and <strong>Basis Set Tool</strong> feed the Calculation Editor a structure and a basis set; the <strong>EDML control file</strong> tells the Calculation Editor which Theory/Runtype details dialogs to show and what the code supports; the Calculation Editor collects Parameters/Geometry/ESP/Basis Set data and hands it, plus a code-specific <strong>Template File</strong>, to a Perl <strong>Input File Generator</strong>, which writes the real <strong>Input Deck</strong>.</p>
+
+<h2 id="edml">EDML control file</h2>
+<p>ECCE Data Markup Language — XML-based. Lives in <code>$ECCE_HOME/data/client/cap</code>.</p>
+
+<h3>IntegrationFiles block</h3>
+<p>Lists all the primary code registration scripts:</p>
+<pre><code>&lt;IntegrationFiles&gt;
+    &lt;InputGenerator&gt;ai.nwchem&lt;/InputGenerator&gt;
+    &lt;Template&gt;nwch.tpl&lt;/Template&gt;
+    &lt;BasisSetTranslationScript&gt;std2NWChem&lt;/BasisSetTranslationScript&gt;
+    &lt;LaunchPreprocessor&gt;nwchem.launchpp&lt;/LaunchPreprocessor&gt;
+    &lt;ParseSpecification&gt;nwchem.desc&lt;/ParseSpecification&gt;
+    &lt;Importer&gt;NWChem.expt&lt;/Importer&gt;
+&lt;/IntegrationFiles&gt;</code></pre>
+
+<h3>DataFiles block</h3>
+<p>MIME content types for every code input/output file stored on the Apache data (web) server:</p>
+<pre><code>&lt;DataFiles&gt;
+    &lt;Input type="primary" mimetype="chemical/x-nwchem-input" comment="true"
+            commentstring="#"&gt;nwch.nw&lt;/Input&gt;
+    &lt;Output type="primary" mimetype="chemical/x-nwchem-output"&gt;
+            nwch.nwout&lt;/Output&gt;
+    &lt;Output type="parse" verifypattern="%begin%input"
+            mimetype="chemical/x-ecce-parse"&gt;ecce.out&lt;/Output&gt;
+    &lt;Output type="auxiliary" mimetype="chemical/x-nwchem-mo"&gt;
+            movec.nw_mo&lt;/Output&gt;
+    &lt;Output type="property" mimetype="chemical/x-gaussian-cube"&gt;
+            CUBE&lt;/Output&gt;
+    &lt;Output type="property" mimetype="chemical/x-nwchem-md-trajectory"&gt;
+            TRJ&lt;/Output&gt;
+    ...
+&lt;/DataFiles&gt;</code></pre>
+
+<h3>Editor block</h3>
+<p>GUI details-dialog script names, the theory category/name tree with each theory's supported runtypes, and the summary field blocks the Calculation Editor's left-hand summary panel reads:</p>
+<pre><code>&lt;Editor theorydialog="nedtheory.py" runtypedialog="nedruntype.py"&gt;
+    &lt;Theory category="SCF" name="RHF"&gt;
+        &lt;runtype&gt;Energy&lt;/runtype&gt;
+        &lt;runtype&gt;Gradient&lt;/runtype&gt;
+        &lt;runtype&gt;Geometry&lt;/runtype&gt;
+        &lt;runtype&gt;Vibration&lt;/runtype&gt;
+        &lt;runtype&gt;GeoVib&lt;/runtype&gt;
+        &lt;runtype&gt;Property&lt;/runtype&gt;
+        &lt;runtype noSpherical="true"&gt;ESP&lt;/runtype&gt;
+    &lt;/Theory&gt;
+    ...
+    &lt;Theory category="DFT" name="RDFT"&gt;
+        &lt;runtype&gt;Energy&lt;/runtype&gt;
+        &lt;runtype&gt;Gradient&lt;/runtype&gt;
+        &lt;runtype&gt;Geometry&lt;/runtype&gt;
+        &lt;runtype&gt;Vibration&lt;/runtype&gt;
+        &lt;runtype&gt;GeoVib&lt;/runtype&gt;
+        &lt;runtype&gt;Property&lt;/runtype&gt;
+    &lt;/Theory&gt;
+    ...
+
+    &lt;TheorySummary&gt;
+        &lt;item key="ES.Theory.SCF.Direct" label="SCF Integrals"&gt;&lt;/item&gt;
+    &lt;/TheorySummary&gt;
+    &lt;TheorySummary&gt;
+        &lt;item key="ES.Theory.SCF.ConvergenceAlgorithm"
+              label="SCF Conv. Algorithm"&gt;&lt;/item&gt;
+    &lt;/TheorySummary&gt;
+    &lt;TheorySummary topLabel="SCF Convergence-"&gt;
+        &lt;item key="ES.Theory.SCF.ConvergenceGradient.Value"
+              label="Gradient"&gt;&lt;/item&gt;
+        &lt;item key="ES.Theory.SCF.ConvergenceDensity.Value"
+              label="Density"&gt;&lt;/item&gt;
+        &lt;item key="ES.Theory.SCF.ConvergenceEnergy.Value"
+              label="Energy"&gt;&lt;/item&gt;
+    &lt;/TheorySummary&gt;
+    ...
+    &lt;RuntypeSummary&gt;
+        &lt;item key="ES.Runtype.GeomOpt.SearchAlgorithm" label="Algorithm"&gt;&lt;/item&gt;
+    &lt;/RuntypeSummary&gt;
+    &lt;RuntypeSummary&gt;
+        &lt;item key="ES.Runtype.GeomOpt.SearchFor" label="Search for"&gt;&lt;/item&gt;
+    &lt;/RuntypeSummary&gt;
+    ...
+&lt;/Editor&gt;</code></pre>
+
+<p>Three more blocks round out the file:</p>
+<ul>
+<li><code>GaussianBasisSetRules</code> — controls Basis Set Tool behavior per code.</li>
+<li><code>GeometryConstraintRules</code> — controls the Calculation Editor's Geometry Constraints toolkit.</li>
+<li><code>MOOrdering</code> — controls Calculation Viewer MO computation.</li>
+</ul>
+
+<h2 id="gui-dialogs">GUI details dialogs</h2>
+<p>wxPython-based — the de facto standard GUI toolkit for sophisticated Python GUI development, and Python bindings onto the same underlying cross-platform C++ toolkit (wxWidgets) used for every core ECCE application. Lives in <code>$ECCE_HOME/codereg</code> (this fork: <code>scripts/codereg</code>). A <code>pydi</code> test script can show details dialogs standalone, outside ECCE.</p>
+<p>ECCE's GUI input-field classes wrap the standard wxPython classes and add: combining multiple widgets for streamlined development, numeric range validation, warning/error messaging, communication with the Calculation Editor for saving/restoring values (ECCE normally only saves a key/value pair once the user has overridden the default), and support for read-only invocations that prohibit input field changes.</p>
+
+<h3>Boilerplate details dialog code</h3>
+<pre><code>from templates import *
+
+class NedTheoryFrame(EcceFrame):
+    def __init__(self, parent, title, app, helpURL=""):
+        EcceFrame.__init__(self, parent, title)
+        panel = NedTheoryPanel(self, helpURL)
+        self.Finalize()
+
+class NedTheoryPanel(EccePanel):
+    def __init__(self, parent, helpURL):
+        EccePanel.__init__(self, parent, helpURL)
+        # All dialog input fields created here
+        self.AddButtons()
+
+    def CheckDependency(self):
+        noop = 0
+        # Dependency/constraint logic for dialog here
+
+# main logic
+frame = NedTheoryFrame(None,
+            title = "ECCE NWChem Editor: Theory Details",
+            app = app, helpURL = "")</code></pre>
+
+<h3>Input field classes</h3>
+<table>
+<tr><th>Class</th><th>Purpose</th></tr>
+<tr><td><code>EcceCheckBox</code></td><td>toggle for binary state input</td></tr>
+<tr><td><code>EcceComboBox</code></td><td>drop-down menu for selecting one of several options</td></tr>
+<tr><td><code>EcceSpinCtrl</code></td><td>type-in field for integers with range validation plus up/down arrow keys</td></tr>
+<tr><td><code>EcceFloatInput</code></td><td>type-in field for floating point numbers with range validation</td></tr>
+<tr><td><code>EcceExpInput</code></td><td>specialization of <code>EcceFloatInput</code> requiring exact powers of 10</td></tr>
+<tr><td><code>EcceTextInput</code></td><td>type-in field for free-form input</td></tr>
+</table>
+
+<pre><code># EcceCheckBox
+self.symmetryTog = EcceCheckBox(self, label = "Use Available Symmetry",
+                                 name = "ES.Theory.UseSymmetry",
+                                 default = True)
+
+# EcceComboBox
+qualityChoice = ["Extra Coarse", "Coarse", "Medium", "Fine", "Extra Fine"]
+self.quality = EcceComboBox(self, label = "Quality:",
+                             name = "ES.Theory.DFT.GridDensity",
+                             choices = qualityChoice, default = 2)
+
+# EcceSpinCtrl
+self.maxIter = EcceSpinCtrl(self, label = "Max. Iterations:",
+                             name = "ES.Theory.SCF.ConvergenceIterations",
+                             hardRange = "[0..)", default = 20)
+
+# EcceFloatInput
+self.gradient = EcceFloatInput(self, label = "Gradient:",
+                                name = "ES.Theory.SCF.ConvergenceGradient.Value",
+                                hardRange = "[0..)", softRange = "[1e-10..1e-2]",
+                                default = 1e-4, unit = "Hartree")</code></pre>
+
+<h3>Dialog layout classes</h3>
+<table>
+<tr><th>Class</th><th>Purpose</th></tr>
+<tr><td><code>EcceFrame</code></td><td>top-level window class, 1 instance per dialog</td></tr>
+<tr><td><code>EccePanel</code></td><td>top-level container/sizer class, 1 instance per dialog</td></tr>
+<tr><td><code>EcceLineSeparator</code></td><td>horizontal separator line</td></tr>
+<tr><td><code>EcceLineLabelSeparator</code></td><td>horizontal separator line with embedded label</td></tr>
+<tr><td><code>EcceBoxSizer</code></td><td>grid layout of children with a fixed column count, optionally under a labeled separator line and/or inside a framed/labeled box</td></tr>
+<tr><td><code>EcceHBoxSizer</code> / <code>EcceVBoxSizer</code></td><td>horizontal or vertical layout of all children, no frame/label</td></tr>
+<tr><td><code>EcceLineLabelHBoxSizer</code> / <code>EcceLineLabelVBoxSizer</code></td><td>horizontal or vertical layout inside a framed/labeled box</td></tr>
+<tr><td><code>EcceTabPanel</code></td><td>tabbed notebook page, for maximizing dialog space usage</td></tr>
+</table>
+
+<h3>Global variables available to dialogs</h3>
+<p>Referenced as <code>EcceGlobals.&lt;variable&gt;</code>: <code>Category</code> (theory category), <code>Theory</code> (theory name), <code>RunType</code>, <code>SymmetryGroup</code>, <code>NumElectrons</code>, <code>SpinMultiplicity</code> (1=singlet, 2=doublet, ...), <code>NumFrozenOrbs</code> (frozen core), <code>NumOccupiedOrbs</code>, <code>NumVirtualOrbs</code> (excluded virtual), <code>NumNormalModes</code>.</p>
+
+<h3><code>CheckDependency</code></h3>
+<p>A single point in each details dialog to collect all constraint/dependency logic — streamlines development, no need for a custom event callback per bit of constraint logic. Every input-field change by the user triggers it; the field count on these dialogs is small enough that checking all dependencies on every change isn't a performance issue. Commonly used to enable/disable fields based on other field values, set defaults based on other field values, populate an <code>EcceComboBox</code>'s choice list dynamically, or issue warnings dependent on multiple field values. The plain wxPython <code>Bind</code> method still works for individual constraints when wanted. A previous ECCE details-dialog toolkit used more "object oriented" per-field callback binding — time showed this increased effort and complexity versus the single-method approach.</p>
+
+<h3>Putting it together</h3>
+<pre><code>from templates import *
+
+class NedTheoryFrame(EcceFrame):
+    def __init__(self, parent, title, app, helpURL=""):
+        EcceFrame.__init__(self, parent, title)
+        panel = NedTheoryPanel(self, helpURL)
+        self.Finalize()
+
+class NedTheoryPanel(EccePanel):
+    def __init__(self, parent, helpURL):
+        EccePanel.__init__(self, parent, helpURL)
+
+        geometrySizer = EcceBoxSizer(self, "Geometry", 2)
+
+        self.symmetryTog = EcceCheckBox(self, label = " Use Available Symmetry",
+                            name = "ES.Theory.UseSymmetry", default = False)
+        geometrySizer.AddWidget(self.symmetryTog)
+
+        self.symmetryTol = EcceFloatInput(self, label = "Tolerance:",
+                            name = "ES.Theory.SymmetryTol", default = 1e-2,
+                            hardRange = "(0..)", unit = "Angstroms")
+        geometrySizer.AddWidget(self.symmetryTol)
+
+        self.useAutoZ = EcceCheckBox(self, label = " Use Automatic Z-matrix",
+                            name = "ES.Theory.UseAutoZ", default = True)
+        geometrySizer.AddWidget(self.useAutoZ)
+        self.panelSizer.Add(geometrySizer)
+
+        self.AddButtons()
+
+    def CheckDependency(self):
+        self.symmetryTol.Enable(self.symmetryTog.GetValue())
+
+frame = NedTheoryFrame(None,
+            title = "ECCE NWChem Editor: Theory Details",
+            app = app,
+            helpURL = "http://www.emsl.pnl.gov/docs/nwchem/nwchem.html")</code></pre>
+
+<h2 id="input-generation">Input file generation</h2>
+<p>Invocation:</p>
+<pre><code>&lt;input_generator&gt; -n &lt;base_file_name&gt; -t &lt;template_file&gt; [-p] [-f] [-b] [-q] [-c]</code></pre>
+<ul>
+<li>The <code>template_file</code> argument is overwritten in place with the generated input file — so it's really a working copy of the EDML-registered template.</li>
+<li><code>base_file_name</code> is used to derive the names of the other input files needed, and the generator must be invoked from the directory those files live in.</li>
+<li>The flags declare which auxiliary files exist: <code>-p</code> → <code>&lt;base&gt;.param</code> (details-dialog key/value pairs for both theory and runtype, plus special ECCE values like calculation name, annotation, theory, runtype, electron count, charge); <code>-f</code> → <code>&lt;base&gt;.frag</code> (chemical system, ECCE's standard MVM format); <code>-b</code> → <code>&lt;base&gt;.basis</code> (basis set, already converted to the target code's format); <code>-q</code> → <code>&lt;base&gt;.esp</code> (ESP constraints from the Partial Charge editor); <code>-c</code> → <code>&lt;base&gt;.con</code> (geometry constraints from the Geometry Constraint editor).</li>
+</ul>
+<p>Lives in <code>$ECCE_HOME/scripts/parsers</code>. ECCE-registered codes generate input with a Perl script plus a template file, but a developer can use any mechanism (Python, a compiled executable, no template file at all) as long as it honors the command-line conventions above.</p>
+
+<h3>Template placeholders</h3>
+<p>The template file contains <code>##</code>-delimited keywords, each corresponding to either a details-dialog input field's <code>name</code> parameter (or a unique substring of it) or a subroutine name in the input generator script. Field-name substitution works well for keyword-driven input formats like NWChem's, poorly for more obtuse ones like Gaussian's route card — those need the subroutine form instead, which can coerce a combination of field values into whatever syntax the format actually needs. A template line whose <code>##keyword##</code> has neither a matching field value (not applicable to the current theory/runtype, or left at its default) nor a matching/non-empty subroutine result is simply removed from the generated input file. The input generator is also responsible for splicing in the other captured input (fragment file, basis set file, etc.) as a properly formatted whole.</p>
+
+<pre><code># nwch.tpl snippet
+Title "##annotation##"        # ECCE user annotation or calculation name given in .param file
+Start  ##title##              # ECCE calculation name given in .param file
+
+echo
+
+Memory ##MemorySize## mw      # Details dialog ES.Theory.SCF.MemorySize
+##Charge##                    # Input generator script subroutine
+##chemsys##                   # Input generator script subroutine to write the chemical system
+ecce_print ##parseFile##      # ECCE registered parse file name given in .param file
+##basis##                     # Input generator script subroutine to write the basis set
+
+scf
+  ##SCFTheory##                        # Input generator script subroutine to format theory category/name
+  ##SCFDirect##                        # Input generator script subroutine, see below
+  thresh ##SCF.ConvergenceGradient.Value##   # Details dialog ES.Theory.SCF.ConvergenceGradient.Value
+  maxiter ##SCF.ConvergenceIterations##      # Details dialog ES.Theory.SCF.ConvergenceIterations
+  ##SCFLevel##                         # Input generator script subroutine, see below
+end</code></pre>
+
+<pre><code># ai.nwchem snippet (input generator script subroutine)
+#!/usr/bin/env perl
+
+sub SCFDirect {
+  local($result);
+  $result = $AbiDict{"ES.Theory.SCF.Direct"};
+
+  if ($result eq "" &amp;&amp;
+      $AbiDict{"SCF.DiskSize"}) {
+    $result = "semidirect filesize ".
+              $AbiDict{"SCF.DiskSize"}."000000";
+  } elsif ($result eq "Direct") {
+    $result = "direct";
+  }
+  return $result;
+}
+
+sub SCFLevel {
+  local($shift1, $shift2, $crossover, $result);
+  $shift1 = $AbiDict{"LevelShiftSize"};
+  $shift2 = $AbiDict{"NewLevelShiftSize"};
+  $crossover = $AbiDict{"NewLevelShiftCrossover"};
+
+  if ($shift1) {
+    if ($crossover &amp;&amp; (! $shift2 )) {$shift2 = 0.0 }
+    $result = "level pcg $shift1 $crossover $shift2";
+  } else {
+    $result = "";
+  }
+  $_ = $result;
+  return $result;
+}</code></pre>
+
+<h3>Basis set reformatting</h3>
+<p>Existing support (as of the original 2008 deck) covers NWChem, Gaussian 92/94/98/03, GAMESS, GAMESS-UK, ACES II, AMICA, HONDO, MELDF, MOLCAS, MOLPRO, Supermolecule, TX93. Reworking an existing reformatting script for a new code is typically easiest starting from whichever existing code is closest in basis-set format. Two Perl scripts are needed: the one named in the EDML file's <code>&lt;BasisSetTranslationScript&gt;</code>, conventionally <code>std2&lt;code&gt;</code>, invoked by the Calculation Editor during input generation; and a script for writing the target code's basis-set format from ECCE's standard internal format, conventionally <code>wr&lt;code&gt;GBS.pm</code>, invoked by the <code>std2&lt;code&gt;</code> script. See <code>std2NWChem</code> and <code>wrNWChemGBS.pm</code> in <code>$ECCE_HOME/scripts/parsers</code> for a worked example.</p>
+
+<h2 id="launch-preprocessor">Launch preprocessor</h2>
+<p>Augments the generated code input file with any directives that weren't knowable before the job is actually launched. Invoked with <code>-p &lt;param_file&gt;</code>, where the parameter file holds Job Launcher GUI settings — run directory, scratch directory, node/processor counts, and so on. Lives in <code>$ECCE_HOME/scripts/parsers</code>. Some codes don't cleanly separate chemistry-calculation input from job-submission input, which makes this preprocessing step critical rather than optional; as of the original deck, the NWChem launch preprocessor script only added the scratch directory.</p>
+
+<h2 id="output-parsing">Output parsing</h2>
+<div class="diagram">Compute Machine  │  ECCE Application Machine
+                  │
+Code Output       │
+    │             │
+    ▼             │
+Job Monitor ──▶ Text Block 1 ──▶ Parse Script 1 ──┐
+    ▲          Text Block 2 ──▶ Parse Script 2 ──┤──▶ ECCE Data Server ──▶ Calculation Viewer
+    │              ...             ...            │
+Parse         Text Block N ──▶ Parse Script N ──┘
+Descriptor        │             (Perl, ECCE Application Machine)
+(compute machine)</div>
+
+<h3>Parse descriptor</h3>
+<p>During job execution, the <code>eccejobmonitor</code> Perl script scans the output file for matches against strings named by the parse descriptor file. When a descriptor's start pattern matches, it buffers data until that descriptor's end marker is found, then ships the block via SSH from the compute machine to the <code>eccejobstore</code> process on the ECCE application machine. Lives in <code>$ECCE_HOME/scripts/parsers</code>.</p>
+<pre><code># nwchem.desc snippet
+[TEVEC]
+Script=nwchem.te
+Begin=task_gradient%begin%total energy
+Frequency=all
+End=task
+[END]
+
+[DIPOLE]
+Script=nwchem.dipole
+Begin=begin%total dipole
+Frequency=all
+Lines=2
+[END]
+
+[ESPCHARGE]
+Script=nwchem.esp
+File=##CalcName##.q
+Begin=##CalcName##.q
+[END]</code></pre>
+
+<h3>Properties file</h3>
+<p>Maps property names (keys) to a data representation, based on the dimensionality and per-dimension data type. The Calculation Viewer uses the representation attribute to pick the right property-panel GUI and how (or whether) to visualize, graph, or raw-display it; descriptive label and units are also properties-file attributes the Viewer's panels read. As of the original deck, ~250 properties were listed — the best strategy for a new one is to find an existing entry close to it. Lives in <code>$ECCE_HOME/data/client/config</code>.</p>
+<pre><code>#class     user_label                  prop_key    units       representation
+######     ##########                  ########    #####       ###############
+#
+Energy     Zero Point Energy           EZEROPT     Energy      PropValue
+Energy     Total Energy Vector         TEVEC       Energy      PropTSVector&lt;Geometry Step&gt;
+Energy     Kinetic Energy Vector       KEVEC       Energy      PropTSVector&lt;Geometry Step&gt;
+Energy     Potential Energy Vector     PEVEC       Energy      PropTSVector&lt;Geometry Step&gt;
+Energy     SCF Energy Vector           ESCFVEC     Energy      PropTSVector&lt;Geometry Step&gt;
+Energy     DFT Energy Vector           EDFTVEC     Energy      PropTSVector&lt;Geometry Step&gt;
+Energy     MP2 Energy Vector           EMP2VEC     Energy      PropTSVector&lt;Geometry Step&gt;
+#
+Charge     Mulliken Charges            MULLIKEN    Charge      PropVector&lt;Atom&gt;
+Charge     Mulliken Shell Charges      MLKNSHELL   Charge      PropVector&lt;Unknown&gt;
+Charge     Electron Density at Nuclei  EDENS       EFieldGrad  PropVector&lt;Atom&gt;
+Charge     Fermi Contact               FERMI       MHertz      PropVector&lt;Atom&gt;
+Charge     ESP Charge Fitting          ESPCHARGE   Charge      PropTable&lt;Atom,Charge&gt;
+#
+Derived    S**2                        S2          NA          PropValue
+Derived    Dipole Moment                DIPOLE      Dipole      PropVector&lt;Coordinate&gt;
+Derived    MP2 Dipole Moment           MP2DIPOLE   Dipole      PropVector&lt;Coordinate&gt;
+Derived    Quadrupole Moment           QUADPOLE    Quadrupole  PropVector&lt;Unknown&gt;</code></pre>
+
+<h3>Parse scripts</h3>
+<p><code>eccejobstore</code> invokes the right parse script (by name, from the matching descriptor) with command-line arguments over the buffered data block; the script reformats the raw output text into the shape the properties file declares for that key, and <code>eccejobstore</code> uploads the result to the ECCE data server and sends a JMS message notifying interested applications — the Calculation Viewer(s) already open on that calculation pick it up and display/visualize it. Lives in <code>$ECCE_HOME/scripts/parsers</code>.</p>
+<p>Invocation: <code>&lt;parse_script&gt; &lt;key&gt; &lt;runtype&gt; &lt;theory_category&gt; &lt;theory_name&gt; &lt;open_shells&gt; &gt;parseOutFile &lt;parseInFile</code> — note the parse-out/in files are given via shell redirection (parse scripts read stdin, write stdout). By convention <code>&lt;key&gt;</code> is passed as a literal <code>.</code> placeholder, left over "for historical reasons" — parse scripts already know or determine the key they need for the output file. Most parse scripts load only the command-line arguments they actually need, and many need none at all.</p>
+
+<p>Four basic parse-output formats, keyed to the data representation:</p>
+<table>
+<tr><th>Scalar</th><th>Table</th><th>Vector</th><th>Vector of Tables</th></tr>
+<tr><td><pre><code>key:
+size:
+values:
+END</code></pre></td>
+<td><pre><code>key:
+size:
+rowLabels:
+columnLabels:
+values:
+END</code></pre></td>
+<td><pre><code>key:
+size:
+columnLabels:
+values:
+END</code></pre></td>
+<td><pre><code>key:
+size:
+vectorLabels:
+rowLabels:
+columnLabels:
+values:
+END</code></pre></td></tr>
+</table>
+
+<h4>Worked example: <code>nwchem.dipole</code></h4>
+<p>Reformats a data block already extracted from <code>ecce.out</code> via the parse descriptor:</p>
+<pre><code>task_optimize driver task_gradient scf%begin%total dipole%3%double
+4.38894415454724e-01 3.91321140865017e-01 -4.38827528892410e-01</code></pre>
+<p>...into the format the properties file specifies for <code>DIPOLE</code>:</p>
+<pre><code>key: DIPOLE
+size:
+3
+rowLabels:
+x y z
+values:
+1.02648373484354 1.1658016598219 -1.07813172811085
+units:
+Debye
+END</code></pre>
+<pre><code>#!/usr/bin/env perl
+# Force output to be flushed
+$| = 1;
+
+$label = &lt;STDIN&gt;;
+chop($label);
+$line = &lt;STDIN&gt;;
+chomp($line);
+@values = split(/ +/,$line);
+##########################################################
+#  convert atomic units to debye
+##########################################################
+$size = @values;
+for ($i = 0; $i &lt; $size; $i++) {
+  $values[$i] = 2.541766*$values[$i];
+}
+##########################################################
+# for mp2, both the mp2 and scf dipoles are output
+##########################################################
+$label =~ /(\S+)%begin/;
+$prebegin = $1;  # might be task_&lt;tasktype&gt; or a theory type
+
+if ($prebegin =~ /mp2/) {
+  $key = "MP2DIPOLE";
+} else {
+  $key = "DIPOLE";
+}
+
+print "key: $key\n";
+print "size:\n3\n";
+print "rowlabels:\n";
+print "x y z\n";
+print "values:\n";
+foreach $i (@values) { print " $i"; }
+print "\nunits:\nDebye\n";
+print "\nEND\n";</code></pre>
+
+<h4>Worked example: <code>nwchem.esp</code> (table data)</h4>
+<p>Reformats a <code>&lt;CalcName&gt;.q</code> file:</p>
+<pre><code>  3    3
+O    0.000000    0.000000   -0.012125   -0.824086   -0.823655   -1.638648
+H   -0.078299    0.000000    0.048499    0.412455    0.412240    0.000000
+H    0.078299    0.000000    0.048499    0.411631    0.411415   -1.618905</code></pre>
+<p>...into:</p>
+<pre><code>key: ESPCHARGE
+size:
+3 3
+rowLabels:
+1 2 3
+columnLabels:
+ESP RESP CRESP2
+values:
+-8.2408600000000000e-01 -8.2365500000000000e-01 -1.6386480000000000e+00 4.1245500000000000e-01
+  4.1224000000000000e-01 0.0000000000000000e+00 4.1163100000000000e-01 4.1141500000000000e-01 -
+  1.6189050000000000e+00
+units:
+e
+END</code></pre>
+<pre><code>#!/usr/bin/env perl
+# Force output to be flushed
+$| = 1;
+
+# read the data from stdin:
+$line = &lt;STDIN&gt;;
+$line =~ s/^\s*//;
+$line =~ s/\s*$//;
+($natom,$ncol) = split(/ +/,$line);
+$icnt = 0;
+@charges = ();
+while (&lt;STDIN&gt;) {
+  last if ($icnt &gt;= $natom);
+  $line = $_;
+  $line =~ s/^\s*//;
+  $line =~ s/\s*$//;
+  @values = ();
+  @values = split(/ +/,$line);
+  for ($i = 4; $i&lt;4+$ncol; $i++) {
+    push(@charges, $values[$i]);
+  }
+  $icnt++;
+}
+#
+# Print out the data in standard format.
+#
+print "key: ESPCHARGE\n";
+print "size:\n";
+print $natom . " " . "$ncol\n";
+print "rowlabels:\n";
+
+for ($i=1;$i&lt;=$natom;$i++) {
+  print "$i ";
+  if ($i % 12 == 0 &amp;&amp;  $i &lt; $natom - 1) { print "\n";}
+}
+if ($ncol == 5) {
+  print "\ncolumnlabels:\nESP CESP RESP CRESP CRESP2\n";
+} elsif ($ncol == 4) {
+  print "\ncolumnlabels:\nESP CESP RESP CRESP\n";
+} elsif ($ncol == 3) {
+  print "\ncolumnlabels:\nESP RESP RESP2\n";
+} elsif ($ncol == 2) {
+  print "\ncolumnlabels:\nESP CESP\n";
+} elsif ($ncol == 1) {
+  print "\ncolumnlabels:\nESP\n";
+}
+print "values:";
+$icnt = 0;
+for ($i=0; $i&lt;= $#charges; $i++) {
+  if ($icnt % $ncol == 0) {print "\n";}
+  printf("%.15e ",$charges[$icnt]);
+  $icnt++;
+}
+print "\nunits:\ne\n";
+print "END\n";</code></pre>
+
+</div>

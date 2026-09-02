@@ -6,20 +6,22 @@ This page assumes the current `main` layout (CMake/CPack, `packaging/`
 directory) — the old recursive-make `build/` directory this page used to
 reference has been removed entirely; don't go looking for it.
 
-**[Code Registration slides](code_reg_slides.pdf)** — the original PNNL
-"ECCE Code Registration" deck (Gary Black, 2008), rescued from the Wayback
-Machine after the old `ecce.emsl.pnl.gov` link died and mirrored here so
-it doesn't rot again. Goes deeper than this page on the EDML control
-file, the Theory/Runtype details-dialog toolkit, input file generation,
-and output parsing (parse descriptor → parse script → properties file
-pipeline) — read it before starting real work on adding a new
-computational code. It's 2008-era and some file layout details are
+**[Code Registration Guide](Code-Registration-Guide)** — a readable
+transcription of the original PNNL "ECCE Code Registration" deck (Gary
+Black, 2008), rescued from the Wayback Machine after the old
+`ecce.emsl.pnl.gov` link died. Goes deeper than this page on the EDML
+control file, the Theory/Runtype details-dialog toolkit, input file
+generation, and output parsing (parse descriptor → parse script →
+properties file pipeline) — read it before starting real work on adding
+a new computational code. It's 2008-era and some file layout details are
 dated (e.g. paths under `apps/` instead of this build's flat layout),
 but the actual EDML/`.desc`/parse-script mechanics it documents are
 still exactly how the current code works — confirmed by cross-checking
 several of the slides' own examples (the `nwch.tpl`/`ai.nwchem` snippet,
 the `nwchem.desc`/`nwchem.dipole` parse-script pair) against this
-session's own investigation of the same files.
+session's own investigation of the same files. The
+[original PDF](code_reg_slides.pdf) (with its real screenshots) is still
+here too, for reference.
 
 ## Version number
 
