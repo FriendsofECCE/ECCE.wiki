@@ -31,6 +31,7 @@ supported yet ([#3](https://github.com/FriendsofECCE/ECCE/issues/3)).
 
 * [Where to find things in the code](https://github.com/FriendsofECCE/ECCE/wiki/Quick-introduction-to-where-to-find-things-(in-the-code)) — codebase orientation for anyone adding a feature or a new computational code
 * [Branches and releases](https://github.com/FriendsofECCE/ECCE/wiki/Welcome)
+* [Setting up a central ECCE server](https://github.com/FriendsofECCE/ECCE/wiki/Setting-up-a-central-ECCE-server) — one server for a group or a class, with many clients connecting to it, instead of a data server per user
 
 ## Getting help
 
