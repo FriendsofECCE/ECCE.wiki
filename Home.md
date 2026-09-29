@@ -45,11 +45,10 @@ supported yet ([#3](https://github.com/FriendsofECCE/ECCE/issues/3)).
   `ECCE_RCOM_LOGMODE=1 ecce > ecce-trace.txt 2>&1`. The file holds no
   passwords, but it does contain host names, user names and paths, so
   read it before you attach it.
-* Bugs, build failures, and feature requests: the
-  [issue tracker](https://github.com/FriendsofECCE/ECCE/issues). Search
-  first: a lot of prior investigation is already recorded there and in
-  `CLAUDE.md` in the repo. Attach the `ecce-diagnose` file to a bug
-  report; it usually saves several rounds of questions.
+* Bugs, build failures, and feature requests: open an issue on the
+  [issue tracker](https://github.com/FriendsofECCE/ECCE/issues). Attach
+  the `ecce-diagnose` file to a bug report; it usually saves several
+  rounds of questions.
 * Contributions welcome — see the issue tracker for open items (a good
   few are tagged as approachable starting points), or just open a PR.
 
