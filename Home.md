@@ -49,12 +49,14 @@ supported yet ([#3](https://github.com/FriendsofECCE/ECCE/issues/3)).
   [issue tracker](https://github.com/FriendsofECCE/ECCE/issues). Attach
   the `ecce --bug` archive to a bug report; it usually saves several
   rounds of questions. `ecce --version` gives the version.
-* Contributions welcome — see the issue tracker for open items (a good
-  few are tagged as approachable starting points), or just open a PR.
+* Contributions welcome — see the issue tracker for open items, or just
+  open a PR.
 
-We're a small volunteer effort, so help with Perl (mainly editing
-existing parser scripts, no expertise required), Python, C++, or wx/GTK
-is always useful.
+We're a small volunteer effort, and what helps most now is **using ECCE
+and telling us what breaks**: run your real calculations with it — on
+your own machine, a cluster, or a teaching lab's central server — and
+report anything that fails, looks wrong or is confusing. A bug report
+with an `ecce --bug` archive attached is worth more than a code patch.
 
 **A note on AI use**: a lot of this modernization effort — including many
 commits, and many of the comments you'll see on issues and pull requests —
