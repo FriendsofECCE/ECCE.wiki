@@ -36,19 +36,19 @@ supported yet ([#3](https://github.com/FriendsofECCE/ECCE/issues/3)).
 
 ## Getting help
 
-* **Something not working?** Run `ecce-diagnose` first. It collects
-  everything needed to diagnose a problem into one file,
-  `ecce-diagnostics-<host>-<time>.txt`, and changes nothing on your
-  system. For a job that didn't start or never finished, give it the
-  job's run directory: `ecce-diagnose /path/to/run/dir`. For a crash or
-  a window that doesn't appear, also capture a run with
-  `ECCE_RCOM_LOGMODE=1 ecce > ecce-trace.txt 2>&1`. The file holds no
-  passwords, but it does contain host names, user names and paths, so
-  read it before you attach it.
+* **Something not working?** Run the session that goes wrong with
+  `ecce --bug`, reproduce the problem, and close the Organizer. It turns
+  diagnostic logging on and collects ECCE's logs, the service logs and
+  `ecce-diagnose` output into one archive, `~/ecce-bug-<time>.zip`
+  (`.tar.gz` without `zip`). The archive holds no passwords, but it does
+  contain host names, user names and paths, so look through it before
+  you attach it. If ECCE won't start at all, run `ecce-diagnose`
+  instead; for a job that didn't start or never finished, give it the
+  job's run directory: `ecce-diagnose /path/to/run/dir`.
 * Bugs, build failures, and feature requests: open an issue on the
   [issue tracker](https://github.com/FriendsofECCE/ECCE/issues). Attach
-  the `ecce-diagnose` file to a bug report; it usually saves several
-  rounds of questions.
+  the `ecce --bug` archive to a bug report; it usually saves several
+  rounds of questions. `ecce --version` gives the version.
 * Contributions welcome — see the issue tracker for open items (a good
   few are tagged as approachable starting points), or just open a PR.
 
