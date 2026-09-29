@@ -55,8 +55,8 @@ supported yet ([#3](https://github.com/FriendsofECCE/ECCE/issues/3)).
 We're a small volunteer effort, and what helps most now is **using ECCE
 and telling us what breaks**: run your real calculations with it — on
 your own machine, a cluster, or a teaching lab's central server — and
-report anything that fails, looks wrong or is confusing. A bug report
-with an `ecce --bug` archive attached is worth more than a code patch.
+report anything that fails, looks wrong or is confusing, with an
+`ecce --bug` archive attached.
 
 **A note on AI use**: a lot of this modernization effort — including many
 commits, and many of the comments you'll see on issues and pull requests —
