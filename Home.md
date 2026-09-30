@@ -2,6 +2,15 @@
 
 This wiki has developer-facing notes for working on the codebase.
 
+## How the pieces fit
+
+![Client, ECCE server and compute machine](https://raw.githubusercontent.com/FriendsofECCE/ECCE/main/docs/images/ecce-architecture.svg)
+
+The "ECCE server" is the data server (Apache/WebDAV: projects, calculations,
+results, basis sets) plus the message broker (ActiveMQ) the ECCE windows use
+to notify each other. It is not the compute machine: calculations run on a
+workstation or cluster that the client reaches over ssh.
+
 ## Getting up and running
 
 Start here:

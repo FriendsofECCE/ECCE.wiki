@@ -1,5 +1,7 @@
 # Setting up a central ECCE server
 
+![Client, ECCE server and compute machine](https://raw.githubusercontent.com/FriendsofECCE/ECCE/main/docs/images/ecce-architecture.svg)
+
 ECCE can run two ways.
 
 **Per user (the default).** Each user gets their own data server and
