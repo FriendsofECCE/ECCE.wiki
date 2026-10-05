@@ -30,7 +30,7 @@ checked by hand on Debian 13 and with the teaching calculation set.
 | # | Item | Estimate |
 |---|---|---|
 | 1 | **Register Machines, remaining parts**: Codes tab (program, environment such as `g16root`, command line), queue defaults, a "Machine settings..." button in the Launcher and Machine Browser, site settings of a central server edited from a client over ssh; a help page for the window | ~3 days |
-| 2 | **A session identifier in place of `$DISPLAY`**: independent sessions on one display, `ssh -X` reconnects, groundwork for native clients | ~4 days |
+| 2 | **A session identifier in place of `$DISPLAY`** ([#233](https://github.com/FriendsofECCE/ECCE/issues/233)): independent sessions on one display, `ssh -X` reconnects, groundwork for native clients | ~4 days |
 | 3 | **Jobs followed by the ECCE server** ([#208](https://github.com/FriendsofECCE/ECCE/issues/208)), first version: either the server submits and follows jobs on machines it reaches directly, or a client that waits for the next login instead of reporting a failure; the choice depends on the open question in the issue | 2-6 days |
 | 4 | **Vibrational spectrum viewer** ([#214](https://github.com/FriendsofECCE/ECCE/issues/214)): wavenumber axis high to low, IR and Raman in separate panes, zoom along the wavenumber axis | 3-4 days |
 
