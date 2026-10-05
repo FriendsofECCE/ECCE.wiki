@@ -7,7 +7,7 @@ This wiki has developer-facing notes for working on the codebase.
 ![Client, ECCE server and compute machine](https://raw.githubusercontent.com/FriendsofECCE/ECCE/main/docs/images/ecce-architecture.svg)
 
 The "ECCE server" is the data server (Apache/WebDAV: projects, calculations,
-results, basis sets) plus the message broker (ActiveMQ) the ECCE windows use
+results, basis sets) plus the message broker (Mosquitto) the ECCE windows use
 to notify each other. It is not the compute machine: calculations run on a
 workstation or cluster that the client reaches over ssh.
 
@@ -29,15 +29,15 @@ modernized fork: current build system (CMake/CPack), current wxWidgets
 See the [latest release](https://github.com/FriendsofECCE/ECCE/releases/latest)
 for what changed.
 
-**Platforms**: CI builds this clean on Debian, Ubuntu, Fedora, and Rocky
-Linux (RHEL family) on every push. On Windows, use **WSL2** — it's a real
-Linux kernel/userland, so the normal Linux instructions apply directly;
-Cygwin and native Windows are both out of scope (see
-[#18](https://github.com/FriendsofECCE/ECCE/issues/18)). macOS isn't
-supported yet ([#3](https://github.com/FriendsofECCE/ECCE/issues/3)).
+**Platforms**: CI builds on Debian, Ubuntu, Fedora and Rocky Linux (RHEL
+family) on every push; Debian 13 is the tested platform. ECCE runs on Linux
+only for now. Native macOS and Windows clients are the goal
+([#133](https://github.com/FriendsofECCE/ECCE/issues/133),
+[#232](https://github.com/FriendsofECCE/ECCE/issues/232)).
 
 ## Useful pages
 
+* [Work plan](https://github.com/FriendsofECCE/ECCE/wiki/Work-plan) — what is being worked on now and what comes next, in order
 * [Where to find things in the code](https://github.com/FriendsofECCE/ECCE/wiki/Quick-introduction-to-where-to-find-things-(in-the-code)) — codebase orientation for anyone adding a feature or a new computational code
 * [Branches and releases](https://github.com/FriendsofECCE/ECCE/wiki/Welcome)
 * [Setting up a central ECCE server](https://github.com/FriendsofECCE/ECCE/wiki/Setting-up-a-central-ECCE-server) — one server for a group or a class, with many clients connecting to it, instead of a data server per user
