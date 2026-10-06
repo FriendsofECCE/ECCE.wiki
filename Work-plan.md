@@ -42,7 +42,7 @@ session identifier followed within a day.
 |---|---|
 | 1 | **Jobs followed by the ECCE server** ([#208](https://github.com/FriendsofECCE/ECCE/issues/208)), first version: the server submits and follows jobs on machines it reaches directly (so students can close their laptops), or a client that waits for the next login instead of reporting a failure. The choice depends on the open question in the issue. |
 | 2 | **Vibrational spectrum viewer** ([#214](https://github.com/FriendsofECCE/ECCE/issues/214)): wavenumber axis high to low, IR and Raman in separate panes, zoom along the wavenumber axis. |
-| 3 | **Native macOS client** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): the build compiles and links on CI (Homebrew, no XQuartz); next is running it on a Mac and packaging it. |
+| 3 | **Native macOS client** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): a full ECCE session runs on GitHub's macOS runner (local data folder, Organizer, Builder with a molecule in 3D); next are interactive tests on a real Mac and packaging (.app/.dmg). |
 | 4 | **Windows**: a CI build on GitHub's Windows runners, then a test machine. Once native macOS and Windows builds work, local data mode becomes the default. |
 
 ## Alongside, when there is room
