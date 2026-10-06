@@ -9,12 +9,10 @@ work, not a schedule.
 **8.x** (`stable-8`, latest [v8.18.6](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.6))
 receives bug fixes only. Everything below is 9.x work on `main`.
 
-## Now: 9.0.0-alpha.6
+## Released: [9.0.0-alpha.6](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-alpha.6)
 
-The next preview, being tested (teaching calculation set, application,
-session, launch and queue suites, and checks by hand on Debian 13). It
-replaces 9.0.0-alpha.5, which was tagged but not released, because the
-session identifier followed within a day.
+The latest preview. It replaces 9.0.0-alpha.5, which was tagged but not
+released.
 
 - **A session identifier in place of `$DISPLAY`** ([#233](https://github.com/FriendsofECCE/ECCE/issues/233)):
   two `ecce` on one display are independent sessions, an `ssh -X` reconnect
