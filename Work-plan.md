@@ -35,21 +35,38 @@ session identifier followed within a day.
   local shells follow the Terminal preference; distinct run-state colours.
 - **Groundwork for native clients** ([#232](https://github.com/FriendsofECCE/ECCE/issues/232)):
   no X Toolkit in the job store, X11 only on Linux.
+- **Builder panels in one column** to the right of the 3D view, with a
+  choice of layout (View > Panel layout) and a button that collapses the
+  column.
+- **Jobs followed after logout** ([#208](https://github.com/FriendsofECCE/ECCE/issues/208), first version):
+  a job whose monitor is lost waits for the next login and is then
+  picked up again.
+- **Vibrational spectrum viewer** ([#214](https://github.com/FriendsofECCE/ECCE/issues/214)) and shorter
+  displacement vectors.
+- **Queue editor** ([#212](https://github.com/FriendsofECCE/ECCE/issues/212)): discovers a cluster's queues, job-script
+  preview, test submission.
+- **ORCA import** ([#235](https://github.com/FriendsofECCE/ECCE/issues/235)): point group, multiplicity, basis set and ECPs
+  recorded from the output.
+- **`ecce --local`**: a session with a local data folder and no data server.
+- **Help in a window of its own** ([#219](https://github.com/FriendsofECCE/ECCE/issues/219)), from the installed pages.
+- **No passwords in request URLs**: the password-change and
+  account-creation requests are removed ([#236](https://github.com/FriendsofECCE/ECCE/issues/236), step 0).
 
 ## Next, in order
 
 | # | Item |
 |---|---|
-| 1 | **Jobs followed by the ECCE server** ([#208](https://github.com/FriendsofECCE/ECCE/issues/208)), first version: the server submits and follows jobs on machines it reaches directly (so students can close their laptops), or a client that waits for the next login instead of reporting a failure. The choice depends on the open question in the issue. |
-| 2 | **Vibrational spectrum viewer** ([#214](https://github.com/FriendsofECCE/ECCE/issues/214)): wavenumber axis high to low, IR and Raman in separate panes, zoom along the wavenumber axis. |
-| 3 | **Native macOS client** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): a full ECCE session runs on GitHub's macOS runner (local data folder, Organizer, Builder with a molecule in 3D); next are interactive tests on a real Mac and packaging (.app/.dmg). |
-| 4 | **Windows**: a CI build on GitHub's Windows runners, then a test machine. Once native macOS and Windows builds work, local data mode becomes the default. |
+| 1 | **Encrypted connections to a central server** ([#236](https://github.com/FriendsofECCE/ECCE/issues/236)): HTTPS for the data server and TLS for the broker, opt-in at first, with the server's certificate stored per installation. |
+| 2 | **Native macOS client** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): CI builds an ECCE.app in a .dmg that runs on GitHub's runner; next are older macOS versions and Intel Macs, and tests on real Macs. |
+| 3 | **Windows** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): native build under MSYS2 in a test machine; Perl and Python bundled at first. Once native macOS and Windows builds work, local data mode becomes the default. |
 
 ## Alongside, when there is room
 
 - **User help** ([#219](https://github.com/FriendsofECCE/ECCE/issues/219)):
-  the "Getting started" chapter, checked against the program.
-- **Bond visibility** ([#227](https://github.com/FriendsofECCE/ECCE/issues/227)).
+  the "Getting started" chapter, checked against the program; Help in
+  every window opens its own chapter.
+- **Bond visibility** ([#227](https://github.com/FriendsofECCE/ECCE/issues/227)), together with the look of the
+  program ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)).
 - **Removing the vendored SGI Open Inventor** now that Coin3D is the default
   ([#166](https://github.com/FriendsofECCE/ECCE/issues/166)).
 
@@ -57,6 +74,4 @@ session identifier followed within a day.
 
 - Jobs followed by the ECCE server for any machine, including centres
   with two-factor authentication ([#208](https://github.com/FriendsofECCE/ECCE/issues/208), options B-E).
-- A queue editor that discovers a cluster's queues, with a job-script
-  preview and a dry run ([#212](https://github.com/FriendsofECCE/ECCE/issues/212)).
 - A standalone MO diagram tool.
