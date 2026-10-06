@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-05.* This page lists what is being worked on now and
+*Last updated: 2026-10-06.* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates: this is a small effort,
@@ -37,8 +37,9 @@ checked by hand on Debian 13 and with the teaching calculation set.
 ## Alongside, when there is room
 
 - **Native macOS client** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)):
-  the macOS CI build is fixed one obstacle at a time. Once native macOS and
-  Windows builds work, local data mode becomes the default.
+  the macOS build compiles and links on CI (Homebrew, no XQuartz); next is
+  running it on a Mac. Once native macOS and Windows builds work, local data
+  mode becomes the default.
 - **User help** ([#219](https://github.com/FriendsofECCE/ECCE/issues/219)):
   the "Getting started" chapter, checked against the program.
 - **Bond visibility** ([#227](https://github.com/FriendsofECCE/ECCE/issues/227)).
