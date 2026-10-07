@@ -71,7 +71,7 @@ was [9.0.0-alpha.6](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-al
 
 | # | Item |
 |---|---|
-| 1 | **Windows native client** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): finish the native build on branch `wip/133-windows`, merge it to `main`, then the first package. Perl and Python are bundled at first. Once native macOS and Windows clients work, local data mode becomes the default ([#216](https://github.com/FriendsofECCE/ECCE/issues/216)). |
+| 1 | **Windows native client** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): finish the native build on branch `wip/133-windows`, merge it to `main`, then the first package. Perl and Python are bundled at first. A first start asks whether to work on this computer or connect to a server, instead of changing the default mode ([#240](https://github.com/FriendsofECCE/ECCE/issues/240)). |
 | 2 | **Review of finished work**: plots in the style of the vibrational spectrum viewer; the login dialog layout ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)); the MO diagram's central-atom placement for Hückel-fed diagrams ([#140](https://github.com/FriendsofECCE/ECCE/issues/140)); the audit of clipped controls. |
 | 3 | **Help screenshots** ([#219](https://github.com/FriendsofECCE/ECCE/issues/219)). |
 | 4 | **Site configuration from the server** ([#192](https://github.com/FriendsofECCE/ECCE/issues/192)): design done, decisions pending. |
@@ -79,12 +79,10 @@ was [9.0.0-alpha.6](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-al
 | 6 | **Create account in the login dialog** ([#203](https://github.com/FriendsofECCE/ECCE/issues/203)) when it runs as the data server's owner; hidden on central-server clients. |
 | 7 | **Vibrational spectra** ([#173](https://github.com/FriendsofECCE/ECCE/issues/173)): Raman activity converted to relative intensity, CSV and image export of the spectrum, depolarisation ratios in the table. |
 | 8 | **Contour maps** of density, spin density and MOs in a plane ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)). |
-| 9 | **"Machine settings..." in the Machine Browser**, as in the Launcher ([#234](https://github.com/FriendsofECCE/ECCE/issues/234)). |
 | 10 | **Initial guess from a completed job's MOs** ([#75](https://github.com/FriendsofECCE/ECCE/issues/75)), NWChem first. |
 | 11 | **TLS follow-ups** ([#236](https://github.com/FriendsofECCE/ECCE/issues/236)): local help pages in server mode (no browser certificate warning), TLS for the shared system broker, test of the installed packages with TLS. |
 | 12 | **ssh transport** ([#204](https://github.com/FriendsofECCE/ECCE/issues/204)): check the listed items against `main` and record what is done and open. |
 | 13 | **NWChem basis names** ([#118](https://github.com/FriendsofECCE/ECCE/issues/118)): energy check of the excluded families (`aug-*`, `d-aug-*`, IGLO-II). |
-| 14 | **Dock Floating Panels** ([#53](https://github.com/FriendsofECCE/ECCE/issues/53)): a headless test, then close. |
 | 15 | **CI GUI test job** ([#127](https://github.com/FriendsofECCE/ECCE/issues/127)): find why the X server stops answering in CI. |
 | 16 | **Removing the vendored SGI Open Inventor** ([#166](https://github.com/FriendsofECCE/ECCE/issues/166)): Coin3D has been the default since 9.0.0-alpha.4. |
 | 17 | **Basis library in server mode** ([#119](https://github.com/FriendsofECCE/ECCE/issues/119)): serve it from the install tree if the data server only reads it. |
@@ -95,6 +93,11 @@ was [9.0.0-alpha.6](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-al
   hardware.
 - **Bond visibility** ([#227](https://github.com/FriendsofECCE/ECCE/issues/227)), together with the look of the
   program ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)).
+
+## Codes planned
+
+- **GROMACS** ([#106](https://github.com/FriendsofECCE/ECCE/issues/106)): the MD workflow, a Force Field Tool ([#242](https://github.com/FriendsofECCE/ECCE/issues/242)) and the MINFF force field ([#241](https://github.com/FriendsofECCE/ECCE/issues/241)).
+- **CP2K** ([#130](https://github.com/FriendsofECCE/ECCE/issues/130)).
 
 ## Under consideration
 
