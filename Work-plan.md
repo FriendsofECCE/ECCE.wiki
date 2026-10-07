@@ -1,72 +1,100 @@
 # Work plan
 
-*Last updated: 2026-10-06.* This page lists what is being worked on now and
+*Last updated: 2026-10-07.* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
 work, not a schedule.
 
-**8.x** (`stable-8`, latest [v8.18.6](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.6))
-receives bug fixes only. Everything below is 9.x work on `main`.
+**8.x** (`stable-8`, latest [v8.18.8](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.8))
+receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
-## Released: [9.0.0-alpha.6](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-alpha.6)
+## Released: 8.18.7 and 8.18.8
 
-The latest preview. It replaces 9.0.0-alpha.5, which was tagged but not
-released.
+Bug fixes backported from 9.0.
 
-- **A session identifier in place of `$DISPLAY`** ([#233](https://github.com/FriendsofECCE/ECCE/issues/233)):
-  two `ecce` on one display are independent sessions, an `ssh -X` reconnect
-  keeps the session, and session liveness no longer needs `/proc`.
-- **Register Machines as a tabbed editor** ([#234](https://github.com/FriendsofECCE/ECCE/issues/234)):
-  Machine, Connection, Codes (program, environment such as `g16root`,
-  command line), Job script and Queues (limits and defaults); each setting
-  shows where it comes from; grey examples in empty fields; a help page
-  behind the window's Help button; a "Machine settings..." button in the
-  Launcher; an administrator can change a central server's site settings
-  from a client over ssh.
-- **CONFIG**: site and user settings merged per key in the applications, as
-  in the job script; `key: -` clears a site value; saving keeps hand edits.
-- **File dialog**: file-type filter, typed paths, layout.
-- **Builder**: File > New, Open..., Add Structure from File..., Close; Save
-  As a calculation into any local folder.
-- **Images without ImageMagick** ([#231](https://github.com/FriendsofECCE/ECCE/issues/231));
-  local shells follow the Terminal preference; distinct run-state colours.
-- **Groundwork for native clients** ([#232](https://github.com/FriendsofECCE/ECCE/issues/232)):
-  no X Toolkit in the job store, X11 only on Linux.
-- **Builder panels in one column** to the right of the 3D view, with a
-  choice of layout (View > Panel layout) and a button that collapses the
-  column.
-- **Jobs followed after logout** ([#208](https://github.com/FriendsofECCE/ECCE/issues/208), first version):
-  a job whose monitor is lost waits for the next login and is then
-  picked up again.
-- **Vibrational spectrum viewer** ([#214](https://github.com/FriendsofECCE/ECCE/issues/214)) and shorter
-  displacement vectors.
-- **Queue editor** ([#212](https://github.com/FriendsofECCE/ECCE/issues/212)): discovers a cluster's queues, job-script
-  preview, test submission.
-- **ORCA import** ([#235](https://github.com/FriendsofECCE/ECCE/issues/235)): point group, multiplicity, basis set and ECPs
-  recorded from the output.
-- **`ecce --local`**: a session with a local data folder and no data server.
-- **Help in a window of its own** ([#219](https://github.com/FriendsofECCE/ECCE/issues/219)), from the installed pages.
-- **No passwords in request URLs**: the password-change and
-  account-creation requests are removed ([#236](https://github.com/FriendsofECCE/ECCE/issues/236), step 0).
+- [**8.18.7**](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.7):
+  MD Prepare no longer shows garbage characters in the Orient panel and the
+  toolbox labels.
+- [**8.18.8**](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.8):
+  ORCA input with an explicitly written, generally contracted basis set
+  (cc-pV*Z, ANO) kept only the first contraction of each shell and gave
+  wrong energies ([#239](https://github.com/FriendsofECCE/ECCE/issues/239)). Such calculations should be rerun.
+
+## Released: [9.0.0-alpha.7](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-alpha.7)
+
+The latest preview. The release notes have the details; the previous preview
+was [9.0.0-alpha.6](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-alpha.6).
+
+- **Builder**: opening a structure file no longer crashes in the default
+  panel layout ([#238](https://github.com/FriendsofECCE/ECCE/issues/238)).
+- **Viewer on remote X servers** with the Fedora and RHEL packages no longer
+  crashes ([#237](https://github.com/FriendsofECCE/ECCE/issues/237)).
+- **ORCA explicit basis sets** fixed as in 8.18.8 ([#239](https://github.com/FriendsofECCE/ECCE/issues/239)).
+- **More basis sets by name** ([#118](https://github.com/FriendsofECCE/ECCE/issues/118), [#154](https://github.com/FriendsofECCE/ECCE/issues/154)): ORCA keywords for 82
+  sets and Gaussian 16 keywords for 67, each checked by running the program;
+  13 Gaussian sets added to the library.
+- **Windows fit small screens** ([#189](https://github.com/FriendsofECCE/ECCE/issues/189)): windows and dialogs taller than
+  the screen scroll, with their buttons visible.
+- **Normal-mode arrows** start on the drawn atom and have a fixed thickness
+  ([#228](https://github.com/FriendsofECCE/ECCE/issues/228)).
+- **Orbital surfaces** are built once, at the requested cutoff ([#226](https://github.com/FriendsofECCE/ECCE/issues/226)).
+- **MOs table** opens on the HOMO; **composition of an orbital** by atom and
+  shell, and `ecce-mocomp` on the command line ([#161](https://github.com/FriendsofECCE/ECCE/issues/161)).
+- **Help menus** open the built-in help at the application's chapter ([#219](https://github.com/FriendsofECCE/ECCE/issues/219)).
+- **Encrypted connections to a central server** ([#236](https://github.com/FriendsofECCE/ECCE/issues/236), optional): HTTPS
+  for the data server and TLS for the broker, with a pinned certificate or
+  one from a certificate authority; off by default.
+- **macOS: first packages** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): ECCE.app in a .dmg for Apple silicon
+  (macOS 11 and later) and Intel (macOS 10.15 and later), tested by the CI
+  start test; not yet used by a person on a Mac.
+- **Fixes**: numbers read and written with a decimal point in every locale;
+  a message window when a session cannot start; incomplete last blocks of a
+  stopped job's output are skipped ([#107](https://github.com/FriendsofECCE/ECCE/issues/107)); two crashes in geometry-trace
+  playback ([#217](https://github.com/FriendsofECCE/ECCE/issues/217)); less work per frame in Ball and Stick ([#224](https://github.com/FriendsofECCE/ECCE/issues/224));
+  Fedora 44 data server start.
+- **Tests**: per-run state for every suite ([#220](https://github.com/FriendsofECCE/ECCE/issues/220)); a container test of
+  the central-server deployment with two client accounts, TLS and the
+  systemd broker ([#213](https://github.com/FriendsofECCE/ECCE/issues/213)); package installs on Debian 13, Ubuntu 24.04,
+  Rocky 9 and Fedora 44 in containers ([#193](https://github.com/FriendsofECCE/ECCE/issues/193)).
+
+## On `main` since 9.0.0-alpha.7
+
+- **Job output cut off part-way** ([#107](https://github.com/FriendsofECCE/ECCE/issues/107), part B): every parser test
+  fixture is replayed cut off at each block through the real job monitor;
+  the parsers this found are fixed.
+- **Help** ([#219](https://github.com/FriendsofECCE/ECCE/issues/219), [#12](https://github.com/FriendsofECCE/ECCE/issues/12)): 18 of the 23 [TO CHECK] notes resolved
+  against the code; the Machines chapter follows the tabbed Register Machines
+  window.
 
 ## Next, in order
 
 | # | Item |
 |---|---|
-| 1 | **Encrypted connections to a central server** ([#236](https://github.com/FriendsofECCE/ECCE/issues/236)): HTTPS for the data server and TLS for the broker, opt-in at first, with the server's certificate stored per installation. |
-| 2 | **Native macOS client** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): CI builds an ECCE.app in a .dmg that runs on GitHub's runner; next are older macOS versions and Intel Macs, and tests on real Macs. |
-| 3 | **Windows** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): native build under MSYS2 in a test machine; Perl and Python bundled at first. Once native macOS and Windows builds work, local data mode becomes the default. |
+| 1 | **Windows native client** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): finish the native build on branch `wip/133-windows`, merge it to `main`, then the first package. Perl and Python are bundled at first. Once native macOS and Windows clients work, local data mode becomes the default ([#216](https://github.com/FriendsofECCE/ECCE/issues/216)). |
+| 2 | **Review of finished work**: plots in the style of the vibrational spectrum viewer; the login dialog layout ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)); the MO diagram's central-atom placement for Hückel-fed diagrams ([#140](https://github.com/FriendsofECCE/ECCE/issues/140)); the audit of clipped controls. |
+| 3 | **Help screenshots** ([#219](https://github.com/FriendsofECCE/ECCE/issues/219)). |
+| 4 | **Site configuration from the server** ([#192](https://github.com/FriendsofECCE/ECCE/issues/192)): design done, decisions pending. |
+| 5 | **Help notes** ([#219](https://github.com/FriendsofECCE/ECCE/issues/219), [#12](https://github.com/FriendsofECCE/ECCE/issues/12)): the remaining [TO CHECK] notes; then the tutorial issue [#12](https://github.com/FriendsofECCE/ECCE/issues/12) is closed. |
+| 6 | **Create account in the login dialog** ([#203](https://github.com/FriendsofECCE/ECCE/issues/203)) when it runs as the data server's owner; hidden on central-server clients. |
+| 7 | **Vibrational spectra** ([#173](https://github.com/FriendsofECCE/ECCE/issues/173)): Raman activity converted to relative intensity, CSV and image export of the spectrum, depolarisation ratios in the table. |
+| 8 | **Contour maps** of density, spin density and MOs in a plane ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)). |
+| 9 | **"Machine settings..." in the Machine Browser**, as in the Launcher ([#234](https://github.com/FriendsofECCE/ECCE/issues/234)). |
+| 10 | **Initial guess from a completed job's MOs** ([#75](https://github.com/FriendsofECCE/ECCE/issues/75)), NWChem first. |
+| 11 | **TLS follow-ups** ([#236](https://github.com/FriendsofECCE/ECCE/issues/236)): local help pages in server mode (no browser certificate warning), TLS for the shared system broker, test of the installed packages with TLS. |
+| 12 | **ssh transport** ([#204](https://github.com/FriendsofECCE/ECCE/issues/204)): check the listed items against `main` and record what is done and open. |
+| 13 | **NWChem basis names** ([#118](https://github.com/FriendsofECCE/ECCE/issues/118)): energy check of the excluded families (`aug-*`, `d-aug-*`, IGLO-II). |
+| 14 | **Dock Floating Panels** ([#53](https://github.com/FriendsofECCE/ECCE/issues/53)): a headless test, then close. |
+| 15 | **CI GUI test job** ([#127](https://github.com/FriendsofECCE/ECCE/issues/127)): find why the X server stops answering in CI. |
+| 16 | **Removing the vendored SGI Open Inventor** ([#166](https://github.com/FriendsofECCE/ECCE/issues/166)): Coin3D has been the default since 9.0.0-alpha.4. |
+| 17 | **Basis library in server mode** ([#119](https://github.com/FriendsofECCE/ECCE/issues/119)): serve it from the install tree if the data server only reads it. |
 
 ## Alongside, when there is room
 
-- **User help** ([#219](https://github.com/FriendsofECCE/ECCE/issues/219)):
-  the "Getting started" chapter, checked against the program; Help in
-  every window opens its own chapter.
+- **macOS** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): use of the apps on real Macs, including older
+  hardware.
 - **Bond visibility** ([#227](https://github.com/FriendsofECCE/ECCE/issues/227)), together with the look of the
   program ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)).
-- **Removing the vendored SGI Open Inventor** now that Coin3D is the default
-  ([#166](https://github.com/FriendsofECCE/ECCE/issues/166)).
 
 ## Under consideration
 
