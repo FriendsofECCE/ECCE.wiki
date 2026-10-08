@@ -44,11 +44,11 @@ The release notes have the details; the previous preview was
 | # | Item |
 |---|---|
 | 1 | **Bug reports on 9.0.0-alpha.8**, Windows and macOS first ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)). |
-| 2 | **ECCE-QM geometry optimisation**; frequencies later. |
-| 3 | **Windows and macOS clients against a central server**: a real two-machine test. |
-| 4 | **GROMACS** ([#106](https://github.com/FriendsofECCE/ECCE/issues/106)): the MD workflow beyond the first step, the MINFF force field ([#241](https://github.com/FriendsofECCE/ECCE/issues/241)) and a Force Field Tool ([#242](https://github.com/FriendsofECCE/ECCE/issues/242)). |
-| 5 | **Site configuration from the server** ([#192](https://github.com/FriendsofECCE/ECCE/issues/192)): stage 3. |
-| 6 | **ssh keys in Register Machines** ([#245](https://github.com/FriendsofECCE/ECCE/issues/245)): offer to create and copy a key, passphrase in the system keychain. |
+| 2 | **ssh keys in Register Machines** ([#245](https://github.com/FriendsofECCE/ECCE/issues/245)): offer to create and copy a key, passphrase in the system keychain. |
+| 3 | **ECCE-QM geometry optimisation**; frequencies later. |
+| 4 | **Windows and macOS clients against a central server**: a real two-machine test. |
+| 5 | **GROMACS** ([#106](https://github.com/FriendsofECCE/ECCE/issues/106)): the MD workflow beyond the first step, the MINFF force field ([#241](https://github.com/FriendsofECCE/ECCE/issues/241)) and a Force Field Tool ([#242](https://github.com/FriendsofECCE/ECCE/issues/242)). |
+| 6 | **Site configuration from the server** ([#192](https://github.com/FriendsofECCE/ECCE/issues/192)): stage 3. |
 | 7 | **Local broker with a remote data server** ([#246](https://github.com/FriendsofECCE/ECCE/issues/246)): investigate. |
 | 8 | **Look** ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)): more realistic icons. |
 | 9 | **Help screenshots and remaining notes** ([#219](https://github.com/FriendsofECCE/ECCE/issues/219), [#12](https://github.com/FriendsofECCE/ECCE/issues/12)). |
