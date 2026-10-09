@@ -15,6 +15,10 @@ Security fix backported from 9.0: with password login to a compute machine,
 the job monitor could send that password to the data server, and such jobs
 were not monitored ([#204](https://github.com/FriendsofECCE/ECCE/issues/204), [#138](https://github.com/FriendsofECCE/ECCE/issues/138)).
 
+## Released: [9.0.0-alpha.9](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-alpha.9)
+
+Bug fixes for alpha.8: Windows user names with a space ([#247](https://github.com/FriendsofECCE/ECCE/issues/247)); saving input from Windows to a data server; TLS server chosen at first start; Symmetry > Find showed extra atoms in the Calculation Editor (also in 8.x); the first-start question on Linux; "Use this computer instead…" in the login window; the MO diagram is built only when it is opened.
+
 ## Released: [9.0.0-alpha.8](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-alpha.8)
 
 The latest preview, released to collect bug reports from the new clients.
@@ -43,7 +47,7 @@ The release notes have the details; the previous preview was
 
 | # | Item |
 |---|---|
-| 1 | **Bug reports on 9.0.0-alpha.8**, Windows and macOS first ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)). |
+| 1 | **Bug reports on 9.0.0-alpha.9**, Windows and macOS first ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)). |
 | 2 | **ssh keys in Register Machines** ([#245](https://github.com/FriendsofECCE/ECCE/issues/245)): offer to create and copy a key, passphrase in the system keychain. |
 | 3 | **ECCE-QM** ([#248](https://github.com/FriendsofECCE/ECCE/issues/248)): geometry optimisation, then frequencies; size limits from laptop benchmarks. |
 | 4 | **Windows and macOS clients against a central server**: a real two-machine test. |
