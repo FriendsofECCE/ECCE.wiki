@@ -6,14 +6,15 @@ order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
 work, not a schedule.
 
-**8.x** (`stable-8`, latest [v8.18.9](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.9))
+**8.x** (`stable-8`, latest [v8.18.10](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.10))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
-## Released: [8.18.9](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.9)
+## Released: [8.18.9](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.9) and [8.18.10](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.10)
 
 Security fix backported from 9.0: with password login to a compute machine,
 the job monitor could send that password to the data server, and such jobs
 were not monitored ([#204](https://github.com/FriendsofECCE/ECCE/issues/204), [#138](https://github.com/FriendsofECCE/ECCE/issues/138)).
+8.18.10: after Symmetry > Find, the Calculation Editor no longer shows too many atoms and electrons.
 
 ## Released: [9.0.0-alpha.9](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-alpha.9)
 
