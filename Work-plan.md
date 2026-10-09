@@ -75,6 +75,7 @@ The release notes have the details; the previous preview was
 
 ## Under consideration
 
+- **Web** ([#249](https://github.com/FriendsofECCE/ECCE/issues/249)): results in a browser (for lectures), then ECCE-QM in the browser (WebAssembly) so small calculations need no installation.
 - Jobs followed by the ECCE server for any machine, including centres
   with two-factor authentication ([#208](https://github.com/FriendsofECCE/ECCE/issues/208), options B-E).
 - A standalone MO diagram tool.
