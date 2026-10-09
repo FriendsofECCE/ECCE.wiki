@@ -50,7 +50,7 @@ The release notes have the details; the previous preview was
 | 5 | **GROMACS** ([#106](https://github.com/FriendsofECCE/ECCE/issues/106)): the MD workflow beyond the first step, the MINFF force field ([#241](https://github.com/FriendsofECCE/ECCE/issues/241)) and a Force Field Tool ([#242](https://github.com/FriendsofECCE/ECCE/issues/242)). |
 | 6 | **Site configuration from the server** ([#192](https://github.com/FriendsofECCE/ECCE/issues/192)): stage 3. |
 | 7 | **Local broker with a remote data server** ([#246](https://github.com/FriendsofECCE/ECCE/issues/246)): investigate. |
-| 8 | **Look** ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)): more realistic icons; redesigned periodic table. |
+| 8 | **Look** ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)): more realistic icons; redesigned periodic table; white viewer background as default (to consider). |
 | 9 | **Help screenshots and remaining notes** ([#219](https://github.com/FriendsofECCE/ECCE/issues/219), [#12](https://github.com/FriendsofECCE/ECCE/issues/12)). |
 | 10 | **Create account in the login dialog** ([#203](https://github.com/FriendsofECCE/ECCE/issues/203)). |
 | 11 | **Vibrational spectra** ([#173](https://github.com/FriendsofECCE/ECCE/issues/173)) and **contour maps** ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)). |
