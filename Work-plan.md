@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-09.* This page lists what is being worked on now and
+*Last updated: 2026-10-11.* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -8,6 +8,10 @@ work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.10](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.10))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
+
+## Released: [9.0.0-beta.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-beta.2)
+
+ECCE-QM geometry optimisation, frequencies, IR intensities and thermochemistry ([#248](https://github.com/FriendsofECCE/ECCE/issues/248)); job progress in the Organizer for ECCE-QM, ORCA, Gaussian, NWChem, MOPAC, Quantum ESPRESSO and GROMACS, including jobs out of contact ([#284](https://github.com/FriendsofECCE/ECCE/issues/284)); thermochemistry and solvation terms for Gaussian and NWChem ([#176](https://github.com/FriendsofECCE/ECCE/issues/176)); grouped Energies panel ([#283](https://github.com/FriendsofECCE/ECCE/issues/283)); Jmol element colours, smoother atoms and new icons ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)); MO diagram fixes and more character tables ([#132](https://github.com/FriendsofECCE/ECCE/issues/132)); Windows fixes for the Builder, focus, redrawing and the installer ([#254](https://github.com/FriendsofECCE/ECCE/issues/254)–[#257](https://github.com/FriendsofECCE/ECCE/issues/257)).
 
 ## Released: [8.18.9](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.9) and [8.18.10](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.10)
 
@@ -48,9 +52,9 @@ The release notes have the details; the previous preview was
 
 | # | Item |
 |---|---|
-| 1 | **Bug reports on 9.0.0-alpha.9**, Windows and macOS first ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)). |
+| 1 | **Bug reports on 9.0.0-beta.2**, Windows and macOS first ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)). |
 | 2 | **ssh keys in Register Machines** ([#245](https://github.com/FriendsofECCE/ECCE/issues/245)): offer to create and copy a key, passphrase in the system keychain. |
-| 3 | **ECCE-QM** ([#248](https://github.com/FriendsofECCE/ECCE/issues/248)): geometry optimisation, then frequencies; size limits from laptop benchmarks. |
+| 3 | **ECCE-QM** ([#248](https://github.com/FriendsofECCE/ECCE/issues/248)): Raman intensities (optimisation and frequencies are in 9.0.0-beta.2). |
 | 4 | **Windows and macOS clients against a central server**: a real two-machine test. |
 | 5 | **GROMACS** ([#106](https://github.com/FriendsofECCE/ECCE/issues/106)): the MD workflow beyond the first step, the MINFF force field ([#241](https://github.com/FriendsofECCE/ECCE/issues/241)) and a Force Field Tool ([#242](https://github.com/FriendsofECCE/ECCE/issues/242)). |
 | 6 | **Site configuration from the server** ([#192](https://github.com/FriendsofECCE/ECCE/issues/192)): stage 3. |
