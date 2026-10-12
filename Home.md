@@ -33,10 +33,10 @@ See the [latest release](https://github.com/FriendsofECCE/ECCE/releases/latest)
 for what changed.
 
 **Platforms**: CI builds on Debian, Ubuntu, Fedora and Rocky Linux (RHEL
-family) on every push; Debian 13 is the tested platform. ECCE runs on Linux
-only for now. Native macOS and Windows clients are the goal
-([#133](https://github.com/FriendsofECCE/ECCE/issues/133),
-[#232](https://github.com/FriendsofECCE/ECCE/issues/232)).
+family) on every push; Debian 13 is the tested platform. ECCE 9 (the
+recommended version) also has native macOS and Windows clients, which are
+experimental ([#133](https://github.com/FriendsofECCE/ECCE/issues/133),
+[#232](https://github.com/FriendsofECCE/ECCE/issues/232)); 8.18.x is Linux only.
 
 ## Video tutorials
 
