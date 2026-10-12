@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-11.* This page lists what is being worked on now and
+*Last updated: 2026-10-13.* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -8,6 +8,10 @@ work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.10](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.10))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
+
+## Released: [9.0.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0)
+
+The first release of the 9 series. Partial charges from every scheme the codes provide, for ORCA, Gaussian 16 (with AIM and NBO 6/7), ECCE-QM (Löwdin, CHELPG, Merz–Kollman), NWChem and MOPAC ([#272](https://github.com/FriendsofECCE/ECCE/issues/272)); ECCE-QM 2–3.4 times faster for DFT; example calculations (File › Open Example Calculations); a Ligands folder in the Structure Library; dummy atoms ([#298](https://github.com/FriendsofECCE/ECCE/issues/298)); Progress plots kept after a job and built for older calculations ([#284](https://github.com/FriendsofECCE/ECCE/issues/284)); Preferences › Advanced ([#307](https://github.com/FriendsofECCE/ECCE/issues/307)); account creation on the user's own data server ([#203](https://github.com/FriendsofECCE/ECCE/issues/203)); many fixes from the release test on Linux and Windows.
 
 ## Released: [9.0.0-beta.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-beta.2)
 
@@ -50,23 +54,27 @@ The release notes have the details; the previous preview was
 
 ## Next, in order
 
-| # | Item |
-|---|---|
-| 1 | **Bug reports on 9.0.0-beta.2**, Windows and macOS first ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)). |
-| 2 | **ssh keys in Register Machines** ([#245](https://github.com/FriendsofECCE/ECCE/issues/245)): offer to create and copy a key, passphrase in the system keychain. |
-| 3 | **ECCE-QM** ([#248](https://github.com/FriendsofECCE/ECCE/issues/248)): Raman intensities (optimisation and frequencies are in 9.0.0-beta.2). |
-| 4 | **Windows and macOS clients against a central server**: a real two-machine test. |
-| 5 | **GROMACS** ([#106](https://github.com/FriendsofECCE/ECCE/issues/106)): the MD workflow beyond the first step, the MINFF force field ([#241](https://github.com/FriendsofECCE/ECCE/issues/241)) and a Force Field Tool ([#242](https://github.com/FriendsofECCE/ECCE/issues/242)). |
-| 6 | **Site configuration from the server** ([#192](https://github.com/FriendsofECCE/ECCE/issues/192)): stage 3. |
-| 7 | **Local broker with a remote data server** ([#246](https://github.com/FriendsofECCE/ECCE/issues/246)): investigate. |
-| 8 | **Look** ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)): more realistic icons; redesigned periodic table; white viewer background as default (to consider). |
-| 9 | **Help screenshots and remaining notes** ([#219](https://github.com/FriendsofECCE/ECCE/issues/219), [#12](https://github.com/FriendsofECCE/ECCE/issues/12)). |
-| 10 | **Create account in the login dialog** ([#203](https://github.com/FriendsofECCE/ECCE/issues/203)). |
-| 11 | **Vibrational spectra** ([#173](https://github.com/FriendsofECCE/ECCE/issues/173)) and **contour maps** ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)). |
-| 12 | **Initial guess from a completed job's MOs** ([#75](https://github.com/FriendsofECCE/ECCE/issues/75)). |
-| 13 | **TLS follow-ups** ([#236](https://github.com/FriendsofECCE/ECCE/issues/236)) and the **ssh transport** checklist ([#204](https://github.com/FriendsofECCE/ECCE/issues/204)). |
-| 14 | **NWChem basis names** ([#118](https://github.com/FriendsofECCE/ECCE/issues/118)), **basis library in server mode** ([#119](https://github.com/FriendsofECCE/ECCE/issues/119)). |
-| 15 | **Removing the vendored SGI Open Inventor** ([#166](https://github.com/FriendsofECCE/ECCE/issues/166)). |
+**9.0.1**
+- NWChem MP2 and coupled-cluster through TCE ([#297](https://github.com/FriendsofECCE/ECCE/issues/297)).
+- ECCE-QM: dummy atoms and geometry constraints ([#309](https://github.com/FriendsofECCE/ECCE/issues/309)); constraints and dummy atoms easier to use, including the order of picked atoms ([#306](https://github.com/FriendsofECCE/ECCE/issues/306)).
+- Resetting a forgotten password on the user's own data server ([#203](https://github.com/FriendsofECCE/ECCE/issues/203)).
+- Example calculations present from the first start ([#302](https://github.com/FriendsofECCE/ECCE/issues/302)); progress records for MOPAC and other codes ([#303](https://github.com/FriendsofECCE/ECCE/issues/303)); the Builder's element tool ([#304](https://github.com/FriendsofECCE/ECCE/issues/304)); smaller fixes ([#296](https://github.com/FriendsofECCE/ECCE/issues/296), [#308](https://github.com/FriendsofECCE/ECCE/issues/308)).
+
+**9.1.0**, in order
+1. The Builder opens with the periodic tools for periodic codes ([#300](https://github.com/FriendsofECCE/ECCE/issues/300)).
+2. MO diagrams with fragment orbitals computed on the fly by ECCE-QM ([#301](https://github.com/FriendsofECCE/ECCE/issues/301)).
+3. Builder panel heights ([#293](https://github.com/FriendsofECCE/ECCE/issues/293)).
+4. GROMACS: periodic molecules ([#262](https://github.com/FriendsofECCE/ECCE/issues/262)), force-field folders ([#260](https://github.com/FriendsofECCE/ECCE/issues/260)), defines, and a first-run walkthrough ([#106](https://github.com/FriendsofECCE/ECCE/issues/106)).
+5. Details dialogs in C++ instead of Python, one code at a time, ORCA first.
+
+**Later**
+- ssh keys in Register Machines ([#245](https://github.com/FriendsofECCE/ECCE/issues/245)).
+- ECCE-QM: Raman intensities, an analytic Hessian ([#248](https://github.com/FriendsofECCE/ECCE/issues/248)).
+- Windows and macOS clients against a central server: a real two-machine test.
+- Site configuration from the server ([#192](https://github.com/FriendsofECCE/ECCE/issues/192)); local broker with a remote data server ([#246](https://github.com/FriendsofECCE/ECCE/issues/246)).
+- Look ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)); help screenshots ([#219](https://github.com/FriendsofECCE/ECCE/issues/219), [#12](https://github.com/FriendsofECCE/ECCE/issues/12)); a reference manual as a PDF with each release.
+- Vibrational spectra ([#173](https://github.com/FriendsofECCE/ECCE/issues/173)), contour maps ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)), initial guess from a completed job ([#75](https://github.com/FriendsofECCE/ECCE/issues/75)).
+- TLS follow-ups ([#236](https://github.com/FriendsofECCE/ECCE/issues/236)), the ssh transport checklist ([#204](https://github.com/FriendsofECCE/ECCE/issues/204)), NWChem basis names ([#118](https://github.com/FriendsofECCE/ECCE/issues/118)), the basis library in server mode ([#119](https://github.com/FriendsofECCE/ECCE/issues/119)), removing the vendored SGI Open Inventor ([#166](https://github.com/FriendsofECCE/ECCE/issues/166)).
 
 ## Alongside, when there is room
 
@@ -79,7 +87,7 @@ The release notes have the details; the previous preview was
 
 ## Codes planned
 
-- **GROMACS**: see item 4 above.
+- **GROMACS**: see 9.1.0 above.
 - **CP2K**, after GROMACS ([#130](https://github.com/FriendsofECCE/ECCE/issues/130)).
 
 ## Under consideration
