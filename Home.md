@@ -40,6 +40,7 @@ only for now. Native macOS and Windows clients are the goal
 
 ## Video tutorials
 
+* [Your first calculation with ECCE-QM](https://youtu.be/HQarL7NbFjk) (3 minutes, with subtitles): water with the built-in program, nothing else to install
 * [Your first ORCA calculation with ECCE](https://youtu.be/8NzblPZJl5k) (4 minutes, with subtitles): a water molecule from the first start to the results
 
 ## Useful pages
