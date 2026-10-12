@@ -38,6 +38,10 @@ only for now. Native macOS and Windows clients are the goal
 ([#133](https://github.com/FriendsofECCE/ECCE/issues/133),
 [#232](https://github.com/FriendsofECCE/ECCE/issues/232)).
 
+## Video tutorials
+
+* [Your first ORCA calculation with ECCE](https://youtu.be/8NzblPZJl5k) (4 minutes, with subtitles): a water molecule from the first start to the results
+
 ## Useful pages
 
 * [Work plan](https://github.com/FriendsofECCE/ECCE/wiki/Work-plan) — what is being worked on now and what comes next, in order
