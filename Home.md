@@ -45,6 +45,7 @@ experimental ([#133](https://github.com/FriendsofECCE/ECCE/issues/133),
 
 ## Useful pages
 
+* [ECCE-QM](https://github.com/FriendsofECCE/ECCE/wiki/ECCE-QM) — the built-in Hartree–Fock/DFT program: code layout, adding a functional, a property or a run type, and its tests
 * [Work plan](https://github.com/FriendsofECCE/ECCE/wiki/Work-plan) — what is being worked on now and what comes next, in order
 * [Where to find things in the code](https://github.com/FriendsofECCE/ECCE/wiki/Quick-introduction-to-where-to-find-things-(in-the-code)) — codebase orientation for anyone adding a feature or a new computational code
 * [Branches and releases](https://github.com/FriendsofECCE/ECCE/wiki/Welcome)
