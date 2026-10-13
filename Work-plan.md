@@ -9,6 +9,10 @@ work, not a schedule.
 **8.x** (`stable-8`, latest [v8.18.10](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.10))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
+## Released: [9.0.1](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.1)
+
+NWChem MP2 and coupled-cluster again, open-shell CC through TCE ([#297](https://github.com/FriendsofECCE/ECCE/issues/297)); geometry constraints defined in the Builder with an atom-order check, dummy atoms attached at an open site or placed from a selection ([#306](https://github.com/FriendsofECCE/ECCE/issues/306)); ECCE-QM optimises with dummy atoms and constraints ([#309](https://github.com/FriendsofECCE/ECCE/issues/309)); password reset on the user's own data server ([#203](https://github.com/FriendsofECCE/ECCE/issues/203)); example calculations from the first start ([#302](https://github.com/FriendsofECCE/ECCE/issues/302)); MOPAC progress ([#303](https://github.com/FriendsofECCE/ECCE/issues/303)); the element selector ([#304](https://github.com/FriendsofECCE/ECCE/issues/304)); fixes [#296](https://github.com/FriendsofECCE/ECCE/issues/296), [#308](https://github.com/FriendsofECCE/ECCE/issues/308).
+
 ## Released: [9.0.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0)
 
 The first release of the 9 series. Partial charges from every scheme the codes provide, for ORCA, Gaussian 16 (with AIM and NBO 6/7), ECCE-QM (Löwdin, CHELPG, Merz–Kollman), NWChem and MOPAC ([#272](https://github.com/FriendsofECCE/ECCE/issues/272)); ECCE-QM 2–3.4 times faster for DFT; example calculations (File › Open Example Calculations); a Ligands folder in the Structure Library; dummy atoms ([#298](https://github.com/FriendsofECCE/ECCE/issues/298)); Progress plots kept after a job and built for older calculations ([#284](https://github.com/FriendsofECCE/ECCE/issues/284)); Preferences › Advanced ([#307](https://github.com/FriendsofECCE/ECCE/issues/307)); account creation on the user's own data server ([#203](https://github.com/FriendsofECCE/ECCE/issues/203)); many fixes from the release test on Linux and Windows.
@@ -53,12 +57,6 @@ The release notes have the details; the previous preview was
   screens; Ball and Stick default and 3 px wireframe ([#227](https://github.com/FriendsofECCE/ECCE/issues/227)).
 
 ## Next, in order
-
-**9.0.1**
-- NWChem MP2 and coupled-cluster through TCE ([#297](https://github.com/FriendsofECCE/ECCE/issues/297)).
-- ECCE-QM: dummy atoms and geometry constraints ([#309](https://github.com/FriendsofECCE/ECCE/issues/309)); constraints and dummy atoms easier to use, including the order of picked atoms ([#306](https://github.com/FriendsofECCE/ECCE/issues/306)).
-- Resetting a forgotten password on the user's own data server ([#203](https://github.com/FriendsofECCE/ECCE/issues/203)).
-- Example calculations present from the first start ([#302](https://github.com/FriendsofECCE/ECCE/issues/302)); progress records for MOPAC and other codes ([#303](https://github.com/FriendsofECCE/ECCE/issues/303)); the Builder's element tool ([#304](https://github.com/FriendsofECCE/ECCE/issues/304)); smaller fixes ([#296](https://github.com/FriendsofECCE/ECCE/issues/296), [#308](https://github.com/FriendsofECCE/ECCE/issues/308)).
 
 **9.1.0**, in order
 1. The Builder opens with the periodic tools for periodic codes ([#300](https://github.com/FriendsofECCE/ECCE/issues/300)).
