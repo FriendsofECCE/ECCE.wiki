@@ -38,6 +38,17 @@ recommended version) also has native macOS and Windows clients, which are
 experimental ([#133](https://github.com/FriendsofECCE/ECCE/issues/133),
 [#232](https://github.com/FriendsofECCE/ECCE/issues/232)); 8.18.x is Linux only.
 
+## First steps
+
+* At the first question, choose **Store data on this computer**.
+* **File > Open Example Calculations** gives finished calculations to look at.
+* Right-click **Local data** and choose **New... > Project...**. A project is
+  a folder. Right-click the project to create a calculation.
+* ECCE-QM is built in. Other codes: see Running codes on Linux, macOS or
+  Windows in the built-in help.
+* Register a code under **Tools > Register Machines...**.
+* **Help > on Organizer...** opens the help.
+
 ## Video tutorials
 
 * [Your first calculation with ECCE-QM](https://youtu.be/HQarL7NbFjk) (3 minutes, with subtitles): water with the built-in program, nothing else to install
@@ -54,7 +65,10 @@ experimental ([#133](https://github.com/FriendsofECCE/ECCE/issues/133),
 
 ## Getting help
 
-* **Something not working?** Run the session that goes wrong with
+* **Something not working?** In the program, **Help > Report a Problem...**
+  builds an archive with diagnostic data. It works on Linux, macOS and
+  Windows, with no terminal command.
+* On Linux, or from a terminal: run the session that goes wrong with
   `ecce --bug`, reproduce the problem, and close the Organizer. It turns
   diagnostic logging on and collects ECCE's logs, the service logs and
   `ecce-diagnose` output into one archive, `~/ecce-bug-<time>.zip`
