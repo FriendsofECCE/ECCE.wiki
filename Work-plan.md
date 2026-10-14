@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-13.* This page lists what is being worked on now and
+*Last updated: 2026-10-14.* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -8,6 +8,10 @@ work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.10](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.10))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
+
+## Released: [9.1.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.1.0)
+
+ECCE-QM static polarisabilities and Raman activities with depolarisation ratios, five more basis sets and frequency points computed side by side ([#248](https://github.com/FriendsofECCE/ECCE/issues/248)); the Builder opens Quantum ESPRESSO calculations with the Periodic Builder ([#300](https://github.com/FriendsofECCE/ECCE/issues/300)); resizable Builder tool panes ([#293](https://github.com/FriendsofECCE/ECCE/issues/293)); a start-up splash, message boxes in the desktop's style and Help › Report a Problem; example thumbnails; fixes from the 9.0.1 test round, among them vibration arrows ([#312](https://github.com/FriendsofECCE/ECCE/issues/312)), typing on Wayland ([#311](https://github.com/FriendsofECCE/ECCE/issues/311)) and the macOS icon ([#316](https://github.com/FriendsofECCE/ECCE/issues/316)).
 
 ## Released: [9.0.1](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.1)
 
@@ -58,16 +62,20 @@ The release notes have the details; the previous preview was
 
 ## Next, in order
 
-**9.1.0**, in order
-1. The Builder opens with the periodic tools for periodic codes ([#300](https://github.com/FriendsofECCE/ECCE/issues/300)).
-2. MO diagrams with fragment orbitals computed on the fly by ECCE-QM ([#301](https://github.com/FriendsofECCE/ECCE/issues/301)).
-3. Builder panel heights ([#293](https://github.com/FriendsofECCE/ECCE/issues/293)).
-4. GROMACS: periodic molecules ([#262](https://github.com/FriendsofECCE/ECCE/issues/262)), force-field folders ([#260](https://github.com/FriendsofECCE/ECCE/issues/260)), defines, and a first-run walkthrough ([#106](https://github.com/FriendsofECCE/ECCE/issues/106)).
-5. Details dialogs in C++ instead of Python, one code at a time, ORCA first.
+**8.18.11**: NWChem MP2 and coupled-cluster inputs, which 8.x has not generated since 8.12.0, and other 9.x fixes that apply to 8.x.
+
+**9.1.1**: Basis Set Tool on small screens ([#319](https://github.com/FriendsofECCE/ECCE/issues/319)); rotation in Select mode on macOS ([#320](https://github.com/FriendsofECCE/ECCE/issues/320)).
+
+**9.2.0**, in order
+1. MO diagrams with fragment orbitals computed on the fly by ECCE-QM ([#301](https://github.com/FriendsofECCE/ECCE/issues/301)).
+2. GROMACS: periodic molecules ([#262](https://github.com/FriendsofECCE/ECCE/issues/262)), force-field folders ([#260](https://github.com/FriendsofECCE/ECCE/issues/260)), defines, and a first-run walkthrough ([#106](https://github.com/FriendsofECCE/ECCE/issues/106)).
+3. Details dialogs in C++ instead of Python, one code at a time, ORCA first.
+4. ECCE-QM: implicit solvation ([#317](https://github.com/FriendsofECCE/ECCE/issues/317)).
+5. Register Machines: check that a code path is the code ([#318](https://github.com/FriendsofECCE/ECCE/issues/318)).
 
 **Later**
 - ssh keys in Register Machines ([#245](https://github.com/FriendsofECCE/ECCE/issues/245)).
-- ECCE-QM: Raman intensities, an analytic Hessian ([#248](https://github.com/FriendsofECCE/ECCE/issues/248)).
+- ECCE-QM: an analytic Hessian.
 - Windows and macOS clients against a central server: a real two-machine test.
 - Site configuration from the server ([#192](https://github.com/FriendsofECCE/ECCE/issues/192)); local broker with a remote data server ([#246](https://github.com/FriendsofECCE/ECCE/issues/246)).
 - Look ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)); help screenshots ([#219](https://github.com/FriendsofECCE/ECCE/issues/219), [#12](https://github.com/FriendsofECCE/ECCE/issues/12)); a reference manual as a PDF with each release.
@@ -85,7 +93,7 @@ The release notes have the details; the previous preview was
 
 ## Codes planned
 
-- **GROMACS**: see 9.1.0 above.
+- **GROMACS**: see 9.2.0 above.
 - **CP2K**, after GROMACS ([#130](https://github.com/FriendsofECCE/ECCE/issues/130)).
 
 ## Under consideration
