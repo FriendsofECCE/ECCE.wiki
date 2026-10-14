@@ -64,7 +64,7 @@ The release notes have the details; the previous preview was
 
 **8.18.11**: NWChem MP2 and coupled-cluster inputs, which 8.x has not generated since 8.12.0, and other 9.x fixes that apply to 8.x.
 
-**9.1.1**: Basis Set Tool on small screens ([#319](https://github.com/FriendsofECCE/ECCE/issues/319)); rotation in Select mode on macOS ([#320](https://github.com/FriendsofECCE/ECCE/issues/320)).
+**9.1.1**: rotation in Select mode on macOS ([#320](https://github.com/FriendsofECCE/ECCE/issues/320)); discoverability of first steps: help entry, codes, Register Machines, New Project/Calculation, examples imported at first start, Support ([#321](https://github.com/FriendsofECCE/ECCE/issues/321)); MO lobes drawn with bands on Wayland ([#322](https://github.com/FriendsofECCE/ECCE/issues/322)); Basis Set Tool on small screens ([#319](https://github.com/FriendsofECCE/ECCE/issues/319)).
 
 **9.2.0**, in order
 1. MO diagrams with fragment orbitals computed on the fly by ECCE-QM ([#301](https://github.com/FriendsofECCE/ECCE/issues/301)).
