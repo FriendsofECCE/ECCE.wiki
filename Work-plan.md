@@ -6,7 +6,7 @@ order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
 work, not a schedule.
 
-**8.x** (`stable-8`, latest [v8.18.10](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.10))
+**8.x** (`stable-8`, latest [v8.18.11](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.11))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 ## Released: [9.1.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.1.0)
@@ -25,12 +25,14 @@ The first release of the 9 series. Partial charges from every scheme the codes p
 
 ECCE-QM geometry optimisation, frequencies, IR intensities and thermochemistry ([#248](https://github.com/FriendsofECCE/ECCE/issues/248)); job progress in the Organizer for ECCE-QM, ORCA, Gaussian, NWChem, MOPAC, Quantum ESPRESSO and GROMACS, including jobs out of contact ([#284](https://github.com/FriendsofECCE/ECCE/issues/284)); thermochemistry and solvation terms for Gaussian and NWChem ([#176](https://github.com/FriendsofECCE/ECCE/issues/176)); grouped Energies panel ([#283](https://github.com/FriendsofECCE/ECCE/issues/283)); Jmol element colours, smoother atoms and new icons ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)); MO diagram fixes and more character tables ([#132](https://github.com/FriendsofECCE/ECCE/issues/132)); Windows fixes for the Builder, focus, redrawing and the installer ([#254](https://github.com/FriendsofECCE/ECCE/issues/254)–[#257](https://github.com/FriendsofECCE/ECCE/issues/257)).
 
-## Released: [8.18.9](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.9) and [8.18.10](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.10)
+## Released: [8.18.9](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.9), [8.18.10](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.10) and [8.18.11](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.11)
 
 Security fix backported from 9.0: with password login to a compute machine,
 the job monitor could send that password to the data server, and such jobs
 were not monitored ([#204](https://github.com/FriendsofECCE/ECCE/issues/204), [#138](https://github.com/FriendsofECCE/ECCE/issues/138)).
 8.18.10: after Symmetry > Find, the Calculation Editor no longer shows too many atoms and electrons.
+
+8.18.11: NWChem MP2 and coupled-cluster inputs, which 8.x had not generated since 8.12.0; constraints with a fixed atom; vibrations on NWChem's geometry; ORCA and NWChem imports; an Organizer crash on a second close; green-tinted atoms.
 
 ## Released: [9.0.0-alpha.9](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.0.0-alpha.9)
 
@@ -61,8 +63,6 @@ The release notes have the details; the previous preview was
   screens; Ball and Stick default and 3 px wireframe ([#227](https://github.com/FriendsofECCE/ECCE/issues/227)).
 
 ## Next, in order
-
-**8.18.11**: NWChem MP2 and coupled-cluster inputs, which 8.x has not generated since 8.12.0, and other 9.x fixes that apply to 8.x.
 
 **9.1.1**: rotation in Select mode on macOS ([#320](https://github.com/FriendsofECCE/ECCE/issues/320)); discoverability of first steps: help entry, codes, Register Machines, New Project/Calculation, examples imported at first start, Support ([#321](https://github.com/FriendsofECCE/ECCE/issues/321)); MO lobes drawn with bands on Wayland ([#322](https://github.com/FriendsofECCE/ECCE/issues/322)); Basis Set Tool on small screens ([#319](https://github.com/FriendsofECCE/ECCE/issues/319)).
 
