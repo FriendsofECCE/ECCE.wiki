@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-14.* This page lists what is being worked on now and
+*Last updated: 2026-10-15.* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -64,14 +64,19 @@ The release notes have the details; the previous preview was
 
 ## Next, in order
 
-**9.1.1**: rotation in Select mode on macOS ([#320](https://github.com/FriendsofECCE/ECCE/issues/320)); discoverability of first steps: help entry, codes, Register Machines, New Project/Calculation, examples imported at first start, Support ([#321](https://github.com/FriendsofECCE/ECCE/issues/321)); MO lobes drawn with bands on Wayland ([#322](https://github.com/FriendsofECCE/ECCE/issues/322)); Basis Set Tool on small screens ([#319](https://github.com/FriendsofECCE/ECCE/issues/319)).
+**Order of work:** support for the codes first, then the MO diagram work, then new functionality.
+
+**9.1.1**: a hint for rotating in Select mode, which on a Mac trackpad is Ctrl + drag ([#320](https://github.com/FriendsofECCE/ECCE/issues/320)); discoverability of first steps ([#321](https://github.com/FriendsofECCE/ECCE/issues/321)); MO lobes drawn with bands on Wayland ([#322](https://github.com/FriendsofECCE/ECCE/issues/322)); Basis Set Tool on small screens ([#319](https://github.com/FriendsofECCE/ECCE/issues/319)); Register Machines checks that a code path is the code ([#318](https://github.com/FriendsofECCE/ECCE/issues/318)); Builder icons and organometallic attachment ([#323](https://github.com/FriendsofECCE/ECCE/issues/323), [#325](https://github.com/FriendsofECCE/ECCE/issues/325)); Builder panes ([#328](https://github.com/FriendsofECCE/ECCE/issues/328)); dialogs that do not draw typed text or scroll under Wayland, and a Builder pane resize that froze ([#339](https://github.com/FriendsofECCE/ECCE/issues/339), [#332](https://github.com/FriendsofECCE/ECCE/issues/332)); names with spaces ([#333](https://github.com/FriendsofECCE/ECCE/issues/333)); fixes [#336](https://github.com/FriendsofECCE/ECCE/issues/336), [#337](https://github.com/FriendsofECCE/ECCE/issues/337), [#338](https://github.com/FriendsofECCE/ECCE/issues/338).
 
 **9.2.0**, in order
-1. MO diagrams with fragment orbitals computed on the fly by ECCE-QM ([#301](https://github.com/FriendsofECCE/ECCE/issues/301)).
-2. GROMACS: periodic molecules ([#262](https://github.com/FriendsofECCE/ECCE/issues/262)), force-field folders ([#260](https://github.com/FriendsofECCE/ECCE/issues/260)), defines, and a first-run walkthrough ([#106](https://github.com/FriendsofECCE/ECCE/issues/106)).
-3. Details dialogs in C++ instead of Python, one code at a time, ORCA first.
-4. ECCE-QM: implicit solvation ([#317](https://github.com/FriendsofECCE/ECCE/issues/317)).
-5. Register Machines: check that a code path is the code ([#318](https://github.com/FriendsofECCE/ECCE/issues/318)).
+1. NWChem molecular dynamics run end to end (prepare, minimise, equilibrate, dynamics), as the reference for the MD work below.
+2. Initial guess from a completed job ([#75](https://github.com/FriendsofECCE/ECCE/issues/75)).
+3. GROMACS: reading .gro files with the box as the cell, periodic molecules ([#262](https://github.com/FriendsofECCE/ECCE/issues/262)), what a minimisation shows ([#334](https://github.com/FriendsofECCE/ECCE/issues/334)); preparing a system inside ECCE: proteins with GROMACS's own force fields, then minerals with MINFF ([#241](https://github.com/FriendsofECCE/ECCE/issues/241)). Topologies made elsewhere (e.g. on web services) remain supported.
+4. Quantum ESPRESSO: molecular dynamics, DFT+U and dispersion; then CP2K ([#329](https://github.com/FriendsofECCE/ECCE/issues/329)).
+5. MO diagrams with fragment orbitals ([#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#301](https://github.com/FriendsofECCE/ECCE/issues/301)).
+6. New plots throughout ([#335](https://github.com/FriendsofECCE/ECCE/issues/335)).
+7. Workflows: linked computations per field, first redox potentials ([#341](https://github.com/FriendsofECCE/ECCE/issues/341)).
+8. ECCE-QM implicit solvation ([#317](https://github.com/FriendsofECCE/ECCE/issues/317)); Details dialogs in C++.
 
 **Later**
 - ssh keys in Register Machines ([#245](https://github.com/FriendsofECCE/ECCE/issues/245)).
@@ -79,7 +84,7 @@ The release notes have the details; the previous preview was
 - Windows and macOS clients against a central server: a real two-machine test.
 - Site configuration from the server ([#192](https://github.com/FriendsofECCE/ECCE/issues/192)); local broker with a remote data server ([#246](https://github.com/FriendsofECCE/ECCE/issues/246)).
 - Look ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)); help screenshots ([#219](https://github.com/FriendsofECCE/ECCE/issues/219), [#12](https://github.com/FriendsofECCE/ECCE/issues/12)); a reference manual as a PDF with each release.
-- Vibrational spectra ([#173](https://github.com/FriendsofECCE/ECCE/issues/173)), contour maps ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)), initial guess from a completed job ([#75](https://github.com/FriendsofECCE/ECCE/issues/75)).
+- Vibrational spectra ([#173](https://github.com/FriendsofECCE/ECCE/issues/173)), contour maps ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)).
 - TLS follow-ups ([#236](https://github.com/FriendsofECCE/ECCE/issues/236)), the ssh transport checklist ([#204](https://github.com/FriendsofECCE/ECCE/issues/204)), NWChem basis names ([#118](https://github.com/FriendsofECCE/ECCE/issues/118)), the basis library in server mode ([#119](https://github.com/FriendsofECCE/ECCE/issues/119)), removing the vendored SGI Open Inventor ([#166](https://github.com/FriendsofECCE/ECCE/issues/166)).
 
 ## Alongside, when there is room
@@ -93,8 +98,7 @@ The release notes have the details; the previous preview was
 
 ## Codes planned
 
-- **GROMACS**: see 9.2.0 above.
-- **CP2K**, after GROMACS ([#130](https://github.com/FriendsofECCE/ECCE/issues/130)).
+- **GROMACS** and **Quantum ESPRESSO/CP2K**: see 9.2.0 above ([#130](https://github.com/FriendsofECCE/ECCE/issues/130)).
 
 ## Under consideration
 
