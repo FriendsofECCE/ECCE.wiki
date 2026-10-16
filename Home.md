@@ -51,8 +51,7 @@ experimental ([#133](https://github.com/FriendsofECCE/ECCE/issues/133),
 
 ## Video tutorials
 
-* [Your first calculation with ECCE-QM](https://youtu.be/HQarL7NbFjk) (3 minutes, with subtitles): water with the built-in program, nothing else to install
-* [Your first ORCA calculation with ECCE](https://youtu.be/8NzblPZJl5k) (4 minutes, with subtitles): a water molecule from the first start to the results
+* The [chem4eva YouTube channel](https://www.youtube.com/@chem4eva): installing ECCE on Windows and macOS, a first calculation with ECCE-QM and with ORCA, and more (with English and Swedish subtitles).
 
 ## Useful pages
 
