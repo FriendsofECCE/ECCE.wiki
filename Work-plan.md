@@ -1,13 +1,17 @@
 # Work plan
 
-*Last updated: 2026-10-16.* This page lists what is being worked on now and
+*Last updated: 2026-10-16 (9.2.1).* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
 work, not a schedule.
 
-**8.x** (`stable-8`, latest [v8.18.11](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.11))
+**8.x** (`stable-8`, latest [v8.18.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.12))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
+
+## Released: [9.2.1](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.2.1) and [8.18.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.12)
+
+The Viewer no longer crashes opening the MOs of larger calculations (ECCE-QM above about 120 basis functions, ORCA above about 245 orbitals): parsed results longer than 2048 bytes per line were cut when stored. def2 basis sets are named correctly for ECCE-QM (9.2.1 only).
 
 ## Released: [9.2.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.2.0)
 
@@ -75,7 +79,8 @@ The release notes have the details; the previous preview was
 2. What a minimisation and a dynamics run show: plots and the trajectory ([#334](https://github.com/FriendsofECCE/ECCE/issues/334), [#336](https://github.com/FriendsofECCE/ECCE/issues/336)).
 3. Initial guess from a completed job ([#75](https://github.com/FriendsofECCE/ECCE/issues/75)).
 4. Quantum ESPRESSO: a full Verify and automatic k-points and cutoff ([#349](https://github.com/FriendsofECCE/ECCE/issues/349)).
-5. Windows that fit small screens ([#337](https://github.com/FriendsofECCE/ECCE/issues/337), [#351](https://github.com/FriendsofECCE/ECCE/issues/351)); no Basis Set box for MOPAC and Quantum ESPRESSO ([#348](https://github.com/FriendsofECCE/ECCE/issues/348)).
+5. A contour map of the electron density in a plane ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)); ECCE-QM basis menu grouped (STO-3G, Pople, Dunning, Karlsruhe) with def2-TZVP.
+6. Windows that fit small screens ([#337](https://github.com/FriendsofECCE/ECCE/issues/337), [#351](https://github.com/FriendsofECCE/ECCE/issues/351)); no Basis Set box for MOPAC and Quantum ESPRESSO ([#348](https://github.com/FriendsofECCE/ECCE/issues/348)).
 
 **9.4.0**, in order
 1. Gaps for a quantum-chemistry teaching lab: relaxed scans with an energy plot, transition states with QST3, IRC checks.
