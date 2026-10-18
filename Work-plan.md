@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-16 (9.2.1).* This page lists what is being worked on now and
+*Last updated: 2026-10-18 (9.2.2).* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -8,6 +8,10 @@ work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.12))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
+
+## Released: [9.2.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.2.2)
+
+Under XWayland with NVIDIA, the molecule no longer jumps to an offset position when the MO panel takes focus ([#360](https://github.com/FriendsofECCE/ECCE/issues/360)); property commands no longer re-centre the view; the Builder column keeps its width and the Log pane stays folded.
 
 ## Released: [9.2.1](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.2.1) and [8.18.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.12)
 
@@ -81,6 +85,8 @@ The release notes have the details; the previous preview was
 4. Quantum ESPRESSO: a full Verify and automatic k-points and cutoff ([#349](https://github.com/FriendsofECCE/ECCE/issues/349)).
 5. A contour map of the electron density in a plane ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)); ECCE-QM basis menu grouped (STO-3G, Pople, Dunning, Karlsruhe) with def2-TZVP.
 6. Windows that fit small screens ([#337](https://github.com/FriendsofECCE/ECCE/issues/337), [#351](https://github.com/FriendsofECCE/ECCE/issues/351)); no Basis Set box for MOPAC and Quantum ESPRESSO ([#348](https://github.com/FriendsofECCE/ECCE/issues/348)).
+7. Periodic Builder: a layer builder for stacked layers with interlayer ions and water ([#357](https://github.com/FriendsofECCE/ECCE/issues/357)); GROMACS run settings (index groups, position restraints, pressure coupling, extra .mdp lines); fixes from testing, among them a crash when a GROMACS Equilibrate task is selected.
+8. The MO diagram as an explanation of the calculation: an extended Hückel fragment diagram (the textbook model) with the calculation's own orbitals beside it, a line saying how well the two agree, and a ligand-field view for complexes ([#301](https://github.com/FriendsofECCE/ECCE/issues/301)). It stays marked experimental.
 
 **9.4.0**, in order
 1. Gaps for a quantum-chemistry teaching lab: relaxed scans with an energy plot, transition states with QST3, IRC checks.
@@ -89,7 +95,7 @@ The release notes have the details; the previous preview was
 
 **After that**
 1. NWChem molecular dynamics run end to end, as a reference for the MD work.
-2. MO diagrams with fragment orbitals ([#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#301](https://github.com/FriendsofECCE/ECCE/issues/301)).
+2. Quantitative fragment analysis: fragment calculations in the parent basis, overlap populations and OPDOS ([#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#171](https://github.com/FriendsofECCE/ECCE/issues/171)).
 3. New plots throughout ([#335](https://github.com/FriendsofECCE/ECCE/issues/335)).
 4. Workflows: linked computations per field, first redox potentials and battery voltages ([#341](https://github.com/FriendsofECCE/ECCE/issues/341), [#181](https://github.com/FriendsofECCE/ECCE/issues/181)).
 5. ECCE-QM implicit solvation ([#317](https://github.com/FriendsofECCE/ECCE/issues/317)); Details dialogs in C++.
