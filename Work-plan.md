@@ -13,9 +13,9 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 | What | Who | Branch | Issue |
 |---|---|---|---|
-| GROMACS trajectory in the Builder (frames capped) | Andy / Claude | wip/930-xtc | — |
-| GROMACS: Dynamics continues from Equilibrate by default | Andy / Claude | wip/930-small | — |
-| GROMACS importer for example calculations | Andy / Claude | — | — |
+| GROMACS trajectory in the Builder (frames capped) | Andy / Claude | wip/930-xtc | [#373](https://github.com/FriendsofECCE/ECCE/issues/373) |
+| GROMACS: Dynamics continues from Equilibrate by default | Andy / Claude | wip/930-small | [#374](https://github.com/FriendsofECCE/ECCE/issues/374) |
+| GROMACS importer for example calculations | Andy / Claude | — | [#375](https://github.com/FriendsofECCE/ECCE/issues/375) |
 | 9.3 release | Andy | wip/930-small | — |
 
 Please claim an issue before starting; see
