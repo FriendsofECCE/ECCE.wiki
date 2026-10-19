@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-18 (9.2.2).* This page lists what is being worked on now and
+*Last updated: 2026-10-19 (9.2.2).* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -8,6 +8,18 @@ work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.12))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
+
+## In progress now (updated 2026-10-19)
+
+| What | Who | Branch | Issue |
+|---|---|---|---|
+| GROMACS trajectory in the Builder (frames capped) | Andy / Claude | wip/930-xtc | — |
+| GROMACS: Dynamics continues from Equilibrate by default | Andy / Claude | wip/930-small | — |
+| GROMACS importer for example calculations | Andy / Claude | — | — |
+| 9.3 release | Andy | wip/930-small | — |
+
+Please claim an issue before starting; see
+[Working alongside others](https://github.com/FriendsofECCE/ECCE/blob/main/CONTRIBUTING.md#working-alongside-others).
 
 ## Released: [9.2.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.2.2)
 
