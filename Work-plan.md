@@ -24,6 +24,8 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Accessibility-bus wait; apps-suite own D-Bus | Andy / Claude | — | [#372](https://github.com/FriendsofECCE/ECCE/issues/372) |
 | MOs panel compact on laptops | Andy / Claude | — | [#379](https://github.com/FriendsofECCE/ECCE/issues/379) |
 
+**Middle term:** Geometry Constraints as a Builder tool panel ([#381](https://github.com/FriendsofECCE/ECCE/issues/381)).
+
 **Next, in this order** (claimed; issues filed when started): teaching features — spectrum export (.csv), relaxed scans (G16, ORCA) with plot, QST2/QST3 input, IRC path plot, GROMACS umbrella sampling (pull, windows, WHAM); then CP2K — installed basis sets and potentials, CELL_OPT and MD, a first-calculation walk-through, a cluster run.
 
 Please claim an issue before starting; see
