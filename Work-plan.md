@@ -14,9 +14,16 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | What | Who | Branch | Issue |
 |---|---|---|---|
 | GROMACS trajectory in the Builder (frames capped) — done, in 9.3 | Andy / Claude | wip/930-small | [#373](https://github.com/FriendsofECCE/ECCE/issues/373) |
-| GROMACS: Dynamics continues from Equilibrate by default | Andy / Claude | wip/930-small | [#374](https://github.com/FriendsofECCE/ECCE/issues/374) |
+| GROMACS: Dynamics continues from Equilibrate by default | Andy / Claude | wip/930-374 | [#374](https://github.com/FriendsofECCE/ECCE/issues/374) |
 | GROMACS importer for example calculations | Andy / Claude | — | [#375](https://github.com/FriendsofECCE/ECCE/issues/375) |
-| 9.3 release | Andy | wip/930-small | — |
+| 9.3 release | Andy | main | — |
+| Builder plots open on energy | Andy / Claude | — | [#376](https://github.com/FriendsofECCE/ECCE/issues/376) |
+| Organizer NWChem registration note | Andy / Claude | — | [#377](https://github.com/FriendsofECCE/ECCE/issues/377) |
+| QE walk-through Theory window | Andy / Claude | — | [#378](https://github.com/FriendsofECCE/ECCE/issues/378) |
+| Accessibility-bus wait; apps-suite own D-Bus | Andy / Claude | — | [#372](https://github.com/FriendsofECCE/ECCE/issues/372) |
+| MOs panel compact on laptops | Andy / Claude | — | [#379](https://github.com/FriendsofECCE/ECCE/issues/379) |
+
+**Next, in this order** (claimed; issues filed when started): teaching features — spectrum export (.csv), relaxed scans (G16, ORCA) with plot, QST2/QST3 input, IRC path plot, GROMACS umbrella sampling (pull, windows, WHAM); then CP2K — installed basis sets and potentials, CELL_OPT and MD, a first-calculation walk-through, a cluster run.
 
 Please claim an issue before starting; see
 [Working alongside others](https://github.com/FriendsofECCE/ECCE/blob/main/CONTRIBUTING.md#working-alongside-others).
