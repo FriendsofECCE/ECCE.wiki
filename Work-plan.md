@@ -16,14 +16,17 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | GROMACS trajectory in the Builder (frames capped) — done, on main | Andy / Claude | main | [#373](https://github.com/FriendsofECCE/ECCE/issues/373) |
 | GROMACS: Dynamics continues from Equilibrate by default — done, on main | Andy / Claude | main | [#374](https://github.com/FriendsofECCE/ECCE/issues/374) |
 | NWChem MD walk-through as a regression test — done, on main | Andy / Claude | main | [#380](https://github.com/FriendsofECCE/ECCE/issues/380) |
-| GROMACS importer for example calculations — design, waiting for a decision | Andy / Claude | — | [#375](https://github.com/FriendsofECCE/ECCE/issues/375) |
+| GROMACS run importer (File > Import GROMACS Run...) and the protein example from a real run — done, on main; Windows check open | Andy / Claude | main | [#375](https://github.com/FriendsofECCE/ECCE/issues/375) |
 | 9.3 release | Andy | main | — |
 | Builder plots open on energy — done, on main | Andy / Claude | main | [#376](https://github.com/FriendsofECCE/ECCE/issues/376) |
-| Organizer NWChem registration note | Andy / Claude | — | [#377](https://github.com/FriendsofECCE/ECCE/issues/377) |
+| First start registers every code on the PATH — done, on main | Andy / Claude | main | [#377](https://github.com/FriendsofECCE/ECCE/issues/377) |
 | QE walk-through Theory window — investigated, parked | Andy / Claude | wip/378-qe-theory | [#378](https://github.com/FriendsofECCE/ECCE/issues/378) |
 | Accessibility-bus wait; apps-suite own D-Bus | Andy / Claude | — | [#372](https://github.com/FriendsofECCE/ECCE/issues/372) |
 | Broker file lost during parallel launch tests — done, on main | Andy / Claude | main | [#382](https://github.com/FriendsofECCE/ECCE/issues/382) |
-| MOs panel compact on laptops | Andy / Claude | — | [#379](https://github.com/FriendsofECCE/ECCE/issues/379) |
+| MOs panel compact on laptops — done, on main | Andy / Claude | main | [#379](https://github.com/FriendsofECCE/ECCE/issues/379) |
+
+| Windows test findings: example import hang, slow launch, swallowed clicks, dotted arrow, 150 % scale | Andy / Claude | — | [#386](https://github.com/FriendsofECCE/ECCE/issues/386) [#387](https://github.com/FriendsofECCE/ECCE/issues/387) [#388](https://github.com/FriendsofECCE/ECCE/issues/388) [#389](https://github.com/FriendsofECCE/ECCE/issues/389) [#391](https://github.com/FriendsofECCE/ECCE/issues/391) |
+| UV-vis from TD-DFT: editor options, parsing, broadened plot | Andy / Claude | — | [#383](https://github.com/FriendsofECCE/ECCE/issues/383) |
 
 **Middle term:** Geometry Constraints as a Builder tool panel ([#381](https://github.com/FriendsofECCE/ECCE/issues/381)).
 
