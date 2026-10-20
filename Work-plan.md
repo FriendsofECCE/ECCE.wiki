@@ -9,20 +9,20 @@ work, not a schedule.
 **8.x** (`stable-8`, latest [v8.18.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.12))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
-## In progress now (updated 2026-10-19)
+## In progress now (updated 2026-10-20)
 
 | What | Who | Branch | Issue |
 |---|---|---|---|
 | GROMACS trajectory in the Builder (frames capped) — done, on main | Andy / Claude | main | [#373](https://github.com/FriendsofECCE/ECCE/issues/373) |
 | GROMACS: Dynamics continues from Equilibrate by default — done, on main | Andy / Claude | main | [#374](https://github.com/FriendsofECCE/ECCE/issues/374) |
 | NWChem MD walk-through as a regression test — done, on main | Andy / Claude | main | [#380](https://github.com/FriendsofECCE/ECCE/issues/380) |
-| GROMACS importer for example calculations | Andy / Claude | — | [#375](https://github.com/FriendsofECCE/ECCE/issues/375) |
+| GROMACS importer for example calculations — design, waiting for a decision | Andy / Claude | — | [#375](https://github.com/FriendsofECCE/ECCE/issues/375) |
 | 9.3 release | Andy | main | — |
-| Builder plots open on energy | Andy / Claude | — | [#376](https://github.com/FriendsofECCE/ECCE/issues/376) |
+| Builder plots open on energy — done, on main | Andy / Claude | main | [#376](https://github.com/FriendsofECCE/ECCE/issues/376) |
 | Organizer NWChem registration note | Andy / Claude | — | [#377](https://github.com/FriendsofECCE/ECCE/issues/377) |
-| QE walk-through Theory window | Andy / Claude | — | [#378](https://github.com/FriendsofECCE/ECCE/issues/378) |
+| QE walk-through Theory window — investigated, parked | Andy / Claude | wip/378-qe-theory | [#378](https://github.com/FriendsofECCE/ECCE/issues/378) |
 | Accessibility-bus wait; apps-suite own D-Bus | Andy / Claude | — | [#372](https://github.com/FriendsofECCE/ECCE/issues/372) |
-| Broker file lost during parallel launch tests | Andy / Claude | — | [#382](https://github.com/FriendsofECCE/ECCE/issues/382) |
+| Broker file lost during parallel launch tests — done, on main | Andy / Claude | main | [#382](https://github.com/FriendsofECCE/ECCE/issues/382) |
 | MOs panel compact on laptops | Andy / Claude | — | [#379](https://github.com/FriendsofECCE/ECCE/issues/379) |
 
 **Middle term:** Geometry Constraints as a Builder tool panel ([#381](https://github.com/FriendsofECCE/ECCE/issues/381)).
