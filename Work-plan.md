@@ -119,15 +119,14 @@ The release notes have the details; the previous preview was
 3. CP2K ([#329](https://github.com/FriendsofECCE/ECCE/issues/329)).
 
 **After that**
-1. NWChem molecular dynamics run end to end, as a reference for the MD work.
-2. Quantitative fragment analysis: fragment calculations in the parent basis, overlap populations and OPDOS ([#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#171](https://github.com/FriendsofECCE/ECCE/issues/171)).
-3. New plots throughout ([#335](https://github.com/FriendsofECCE/ECCE/issues/335)).
-4. Workflows: linked computations per field, first redox potentials and battery voltages ([#341](https://github.com/FriendsofECCE/ECCE/issues/341), [#181](https://github.com/FriendsofECCE/ECCE/issues/181)).
-5. ECCE-QM implicit solvation ([#317](https://github.com/FriendsofECCE/ECCE/issues/317)); Details dialogs in C++.
+1. Quantitative fragment analysis: fragment calculations in the parent basis, overlap populations and OPDOS ([#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#171](https://github.com/FriendsofECCE/ECCE/issues/171)).
+2. New plots throughout ([#335](https://github.com/FriendsofECCE/ECCE/issues/335)).
+3. Workflows: linked computations per field, first redox potentials and battery voltages ([#341](https://github.com/FriendsofECCE/ECCE/issues/341), [#181](https://github.com/FriendsofECCE/ECCE/issues/181)).
+4. ECCE-QM implicit solvation ([#317](https://github.com/FriendsofECCE/ECCE/issues/317)); Details dialogs in C++.
 
 **Later**
 - ssh keys in Register Machines ([#245](https://github.com/FriendsofECCE/ECCE/issues/245)).
-- ECCE-QM: an analytic Hessian.
+- ECCE-QM: an analytic Hessian ([#394](https://github.com/FriendsofECCE/ECCE/issues/394)).
 - Windows and macOS clients against a central server: a real two-machine test.
 - Site configuration from the server ([#192](https://github.com/FriendsofECCE/ECCE/issues/192)); local broker with a remote data server ([#246](https://github.com/FriendsofECCE/ECCE/issues/246)).
 - Look ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)); help screenshots ([#219](https://github.com/FriendsofECCE/ECCE/issues/219), [#12](https://github.com/FriendsofECCE/ECCE/issues/12)); a reference manual as a PDF with each release.
@@ -136,10 +135,7 @@ The release notes have the details; the previous preview was
 
 ## Alongside, when there is room
 
-- **macOS** ([#133](https://github.com/FriendsofECCE/ECCE/issues/133)): use of the apps on real Macs, including older
-  hardware.
-- **Quantum ESPRESSO**: energy plot of the geometry trace, valence electron
-  count in the Calculation Editor, bond lengths of added hydrogens.
+- **Quantum ESPRESSO**: valence electron count in the Calculation Editor, bond lengths of added hydrogens ([#395](https://github.com/FriendsofECCE/ECCE/issues/395)).
 - **Bond visibility** ([#227](https://github.com/FriendsofECCE/ECCE/issues/227)), together with the look of the
   program ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)).
 
