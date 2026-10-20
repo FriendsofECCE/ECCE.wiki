@@ -24,7 +24,6 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Accessibility-bus wait; apps-suite own D-Bus | Andy / Claude | — | [#372](https://github.com/FriendsofECCE/ECCE/issues/372) |
 | Broker file lost during parallel launch tests — done, on main | Andy / Claude | main | [#382](https://github.com/FriendsofECCE/ECCE/issues/382) |
 | MOs panel compact on laptops — done, on main | Andy / Claude | main | [#379](https://github.com/FriendsofECCE/ECCE/issues/379) |
-
 | Windows test findings: example import hang, slow launch, swallowed clicks, dotted arrow, 150 % scale | Andy / Claude | — | [#386](https://github.com/FriendsofECCE/ECCE/issues/386) [#387](https://github.com/FriendsofECCE/ECCE/issues/387) [#388](https://github.com/FriendsofECCE/ECCE/issues/388) [#389](https://github.com/FriendsofECCE/ECCE/issues/389) [#391](https://github.com/FriendsofECCE/ECCE/issues/391) |
 | UV-vis from TD-DFT: editor options, parsing, broadened plot | Andy / Claude | — | [#383](https://github.com/FriendsofECCE/ECCE/issues/383) |
 
