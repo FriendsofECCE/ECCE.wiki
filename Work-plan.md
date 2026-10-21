@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-19 (9.2.2).* This page lists what is being worked on now and
+*Last updated: 2026-10-21 (9.3.0).* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -17,7 +17,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | GROMACS: Dynamics continues from Equilibrate by default — done, on main | Andy / Claude | main | [#374](https://github.com/FriendsofECCE/ECCE/issues/374) |
 | NWChem MD walk-through as a regression test — done, on main | Andy / Claude | main | [#380](https://github.com/FriendsofECCE/ECCE/issues/380) |
 | GROMACS run importer (File > Import GROMACS Run...) and the protein example from a real run — done, on main; Windows check open | Andy / Claude | main | [#375](https://github.com/FriendsofECCE/ECCE/issues/375) |
-| 9.3 release | Andy | main | — |
+| 9.3.0 release — done | Andy | main | — |
 | Builder plots open on energy — done, on main | Andy / Claude | main | [#376](https://github.com/FriendsofECCE/ECCE/issues/376) |
 | First start registers every code on the PATH — done, on main | Andy / Claude | main | [#377](https://github.com/FriendsofECCE/ECCE/issues/377) |
 | QE walk-through Theory window — investigated, parked | Andy / Claude | wip/378-qe-theory | [#378](https://github.com/FriendsofECCE/ECCE/issues/378) |
@@ -33,6 +33,10 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 Please claim an issue before starting; see
 [Working alongside others](https://github.com/FriendsofECCE/ECCE/blob/main/CONTRIBUTING.md#working-alongside-others).
+
+## Released: [9.3.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.3.0)
+
+GROMACS from preparation to dynamics (proteins, MINFF and ClayFF minerals, the run importer, MD Summary, trajectories, boxes drawn as simulated), CP2K as a new code, the Gaussian 16 relaxed scan, ORCA calculations started from a previous job's orbitals, copying values from property panels, the Classic ECCE toolbar icons as scalable images, every plot on one canvas, and fixes from the 9.3 test round. Gaussian 09 is no longer offered for new calculations.
 
 ## Released: [9.2.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.2.2)
 
@@ -103,20 +107,11 @@ The release notes have the details; the previous preview was
 
 **Order of work:** support for the codes first, then the MO diagram work, then new functionality.
 
-**9.3.0**: GROMACS from start to finish
-1. Preparing a system inside ECCE: proteins with GROMACS's own force fields (`pdb2gmx`), then minerals with MINFF ([#241](https://github.com/FriendsofECCE/ECCE/issues/241)), then small molecules with AmberTools. Topologies made elsewhere remain supported.
-2. What a minimisation and a dynamics run show: plots and the trajectory ([#334](https://github.com/FriendsofECCE/ECCE/issues/334), [#336](https://github.com/FriendsofECCE/ECCE/issues/336)).
-3. Initial guess from a completed job ([#75](https://github.com/FriendsofECCE/ECCE/issues/75)).
-4. Quantum ESPRESSO: a full Verify and automatic k-points and cutoff ([#349](https://github.com/FriendsofECCE/ECCE/issues/349)).
-5. A contour map of the electron density in a plane ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)); ECCE-QM basis menu grouped (STO-3G, Pople, Dunning, Karlsruhe) with def2-TZVP.
-6. Windows that fit small screens ([#337](https://github.com/FriendsofECCE/ECCE/issues/337), [#351](https://github.com/FriendsofECCE/ECCE/issues/351)); no Basis Set box for MOPAC and Quantum ESPRESSO ([#348](https://github.com/FriendsofECCE/ECCE/issues/348)).
-7. Periodic Builder: a layer builder for stacked layers with interlayer ions and water ([#357](https://github.com/FriendsofECCE/ECCE/issues/357)); GROMACS run settings (index groups, position restraints, pressure coupling, extra .mdp lines); fixes from testing, among them a crash when a GROMACS Equilibrate task is selected.
-8. The MO diagram as an explanation of the calculation: an extended Hückel fragment diagram (the textbook model) with the calculation's own orbitals beside it, a line saying how well the two agree, and a ligand-field view for complexes ([#301](https://github.com/FriendsofECCE/ECCE/issues/301)). It stays marked experimental.
-
 **9.4.0**, in order
-1. Gaps for a quantum-chemistry teaching lab: relaxed scans with an energy plot, transition states with QST3, IRC checks.
-2. Quantum ESPRESSO for battery work: magnetic moments and Löwdin charges, NEB barriers ([#182](https://github.com/FriendsofECCE/ECCE/issues/182)), DOS/PDOS and band structures, then phonons ([#153](https://github.com/FriendsofECCE/ECCE/issues/153)); the multi-step jobs these need.
-3. CP2K ([#329](https://github.com/FriendsofECCE/ECCE/issues/329)).
+1. Gaps for a quantum-chemistry teaching lab: transition states with QST3, IRC checks; the relaxed scan for ORCA.
+2. Geometry Constraints as a docked Builder panel ([#406](https://github.com/FriendsofECCE/ECCE/issues/406)); starting from a previous job's orbitals for Gaussian 16, NWChem and ECCE-QM, then MOPAC and CP2K ([#407](https://github.com/FriendsofECCE/ECCE/issues/407)); copying from tables ([#408](https://github.com/FriendsofECCE/ECCE/issues/408)); a pass over all help pages ([#403](https://github.com/FriendsofECCE/ECCE/issues/403)).
+3. Quantum ESPRESSO for battery work: magnetic moments and Löwdin charges, NEB barriers ([#182](https://github.com/FriendsofECCE/ECCE/issues/182)), DOS/PDOS and band structures, then phonons ([#153](https://github.com/FriendsofECCE/ECCE/issues/153)); the multi-step jobs these need.
+4. CP2K ([#329](https://github.com/FriendsofECCE/ECCE/issues/329)).
 
 **After that**
 1. Quantitative fragment analysis: fragment calculations in the parent basis, overlap populations and OPDOS ([#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#171](https://github.com/FriendsofECCE/ECCE/issues/171)).
