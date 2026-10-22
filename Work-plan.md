@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-21 (9.3.0).* This page lists what is being worked on now and
+*Last updated: 2026-10-22 (9.3.1).* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -9,30 +9,27 @@ work, not a schedule.
 **8.x** (`stable-8`, latest [v8.18.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.12))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
-## In progress now (updated 2026-10-20)
+## In progress now (updated 2026-10-22)
 
 | What | Who | Branch | Issue |
 |---|---|---|---|
-| GROMACS trajectory in the Builder (frames capped) — done, on main | Andy / Claude | main | [#373](https://github.com/FriendsofECCE/ECCE/issues/373) |
-| GROMACS: Dynamics continues from Equilibrate by default — done, on main | Andy / Claude | main | [#374](https://github.com/FriendsofECCE/ECCE/issues/374) |
-| NWChem MD walk-through as a regression test — done, on main | Andy / Claude | main | [#380](https://github.com/FriendsofECCE/ECCE/issues/380) |
-| GROMACS run importer (File > Import GROMACS Run...) and the protein example from a real run — done, on main; Windows check open | Andy / Claude | main | [#375](https://github.com/FriendsofECCE/ECCE/issues/375) |
-| 9.3.0 release — done | Andy | main | — |
-| Builder plots open on energy — done, on main | Andy / Claude | main | [#376](https://github.com/FriendsofECCE/ECCE/issues/376) |
-| First start registers every code on the PATH — done, on main | Andy / Claude | main | [#377](https://github.com/FriendsofECCE/ECCE/issues/377) |
-| QE walk-through Theory window — investigated, parked | Andy / Claude | wip/378-qe-theory | [#378](https://github.com/FriendsofECCE/ECCE/issues/378) |
-| Accessibility-bus wait; apps-suite own D-Bus | Andy / Claude | — | [#372](https://github.com/FriendsofECCE/ECCE/issues/372) |
-| Broker file lost during parallel launch tests — done, on main | Andy / Claude | main | [#382](https://github.com/FriendsofECCE/ECCE/issues/382) |
-| MOs panel compact on laptops — done, on main | Andy / Claude | main | [#379](https://github.com/FriendsofECCE/ECCE/issues/379) |
-| Windows test findings: example import hang, slow launch, swallowed clicks, dotted arrow, 150 % scale | Andy / Claude | — | [#386](https://github.com/FriendsofECCE/ECCE/issues/386) [#387](https://github.com/FriendsofECCE/ECCE/issues/387) [#388](https://github.com/FriendsofECCE/ECCE/issues/388) [#389](https://github.com/FriendsofECCE/ECCE/issues/389) [#391](https://github.com/FriendsofECCE/ECCE/issues/391) |
-| UV-vis from TD-DFT: editor options, parsing, broadened plot | Andy / Claude | — | [#383](https://github.com/FriendsofECCE/ECCE/issues/383) |
+| 9.3.1 release — done | Andy / Claude | release/9.3.1 | — |
+| Transition states from two calculations, redesigned: a TS job that refers to the reactant and product calculations, with barrier and reaction energies | Andy / Claude | — | [#419](https://github.com/FriendsofECCE/ECCE/issues/419) |
+| Calculation Editor settings box: one layout for every code — candidate, awaiting review | Andy / Claude | wip/calced-layout | — |
+| Details windows in C++ (ORCA on main as a preview; Gaussian 16 next) | Andy / Claude | wip/411-g16-dlg | [#411](https://github.com/FriendsofECCE/ECCE/issues/411) |
+| Symmetry programs from Fortran to C++, checked against the reference test on main | — | — | [#422](https://github.com/FriendsofECCE/ECCE/issues/422) |
+| Launcher stays responsive while a launch step waits | Andy / Claude | — | [#424](https://github.com/FriendsofECCE/ECCE/issues/424) |
 
-**Middle term:** Geometry Constraints as a Builder tool panel ([#381](https://github.com/FriendsofECCE/ECCE/issues/381)).
+**Middle term:** Geometry Constraints as a Builder tool panel ([#381](https://github.com/FriendsofECCE/ECCE/issues/381)); the Builder's new periodic table, opt-in until it works with the keyboard ([#222](https://github.com/FriendsofECCE/ECCE/issues/222)).
 
-**Next, in this order** (claimed; issues filed when started): teaching features — spectrum export (.csv), relaxed scans (G16, ORCA) with plot, QST2/QST3 input, IRC path plot, GROMACS umbrella sampling (pull, windows, WHAM); then CP2K — installed basis sets and potentials, CELL_OPT and MD, a first-calculation walk-through, a cluster run.
+**Next, in this order** (claimed; issues filed when started): GROMACS umbrella sampling (windows from the pull trajectory, WHAM); TD-DFT options in the theory editors ([#383](https://github.com/FriendsofECCE/ECCE/issues/383)); then CP2K — installed basis sets and potentials, CELL_OPT and MD, a first-calculation walk-through, a cluster run.
 
 Please claim an issue before starting; see
 [Working alongside others](https://github.com/FriendsofECCE/ECCE/blob/main/CONTRIBUTING.md#working-alongside-others).
+
+## Released: [9.3.1](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.3.1)
+
+Fixes from testing 9.3.0 — Windows jobs on this computer failed and the client was slow on domain-joined computers; Builder clicks stopped selecting after Save; 74 space groups could not be built — and the features finished since: UV-vis spectra from TD-DFT, IRC paths, ORCA relaxed scans with per-point structures and New calculation from this point, Compare spectra, GROMACS per-chain restraints, box centre and centre-of-mass pulling, and the new Manipulator and Measure icons.
 
 ## Released: [9.3.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.3.0)
 
