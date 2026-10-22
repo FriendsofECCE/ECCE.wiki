@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-22 (9.3.2 in preparation).* This page lists what is being worked on now and
+*Last updated: 2026-10-23 (9.3.2 released).* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -9,20 +9,16 @@ work, not a schedule.
 **8.x** (`stable-8`, latest [v8.18.13](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.13))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
-## In progress now (updated 2026-10-22)
-
-**9.3.2**, fixes from the Windows test of 9.3.1 ([#446](https://github.com/FriendsofECCE/ECCE/issues/446) has the checklist):
+## In progress now (updated 2026-10-23)
 
 | What | Who | Branch | Issue |
 |---|---|---|---|
-| Vibration spectrum drawn twice on Windows; peaks could not be picked | Andy / Claude | wip/445-spectrum-paint | [#445](https://github.com/FriendsofECCE/ECCE/issues/445) |
-| Windows installer: Repair shows progress at once, no placeholder text, fewer pages | Andy / Claude | wip/431-msi-ui | [#431](https://github.com/FriendsofECCE/ECCE/issues/431) |
-| First start: example calculations in sets, only five imported at first start, progress shown — done | Andy / Claude | — | [#447](https://github.com/FriendsofECCE/ECCE/issues/447), [#444](https://github.com/FriendsofECCE/ECCE/issues/444) |
-| Example calculations shipped already read in, so an import is a copy | Andy / Claude | — | [#448](https://github.com/FriendsofECCE/ECCE/issues/448) |
+| ECCE-QM relaxed scans, including bond dissociation with RHF and UHF | Andy / Claude | wip/450-ecceqm-scan | [#450](https://github.com/FriendsofECCE/ECCE/issues/450) |
+| ECCE-QM analytic Hessian: closed-shell RHF done (on main); DFT and UHF next | Andy / Claude | — | [#394](https://github.com/FriendsofECCE/ECCE/issues/394) |
 
-Done on `main` since 9.3.1: Launcher responsive while a launch step waits ([#424](https://github.com/FriendsofECCE/ECCE/issues/424)); one Calculation Editor settings layout for every code; Builder bond orders, box selection and multiple bonds in Ball and Stick ([#432](https://github.com/FriendsofECCE/ECCE/issues/432)–[#434](https://github.com/FriendsofECCE/ECCE/issues/434)); vibration animation without Start/Stop and shorter slider ranges ([#443](https://github.com/FriendsofECCE/ECCE/issues/443), [#435](https://github.com/FriendsofECCE/ECCE/issues/435)); multipole moments as surfaces ([#428](https://github.com/FriendsofECCE/ECCE/issues/428)); MOPAC thermochemistry on by default ([#441](https://github.com/FriendsofECCE/ECCE/issues/441)); transition states from two calculations, behind `ECCE_EXPERIMENTAL_TS` until tested ([#419](https://github.com/FriendsofECCE/ECCE/issues/419)).
+**Next, in this order:** electron density contour maps in a plane ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)); ECCE-QM transition-state search and IRC ([#452](https://github.com/FriendsofECCE/ECCE/issues/452)); TD-DFT options in the ORCA and Gaussian 16 editors with transitions labelled by orbital ([#383](https://github.com/FriendsofECCE/ECCE/issues/383)); example sets for teaching, materials and the codes ([#447](https://github.com/FriendsofECCE/ECCE/issues/447)); then ECCE-QM dispersion ([#453](https://github.com/FriendsofECCE/ECCE/issues/453)) and excited states ([#454](https://github.com/FriendsofECCE/ECCE/issues/454)).
 
-**After 9.3.2:** example sets for teaching (primitive cubic, fcc and bcc crystals with Quantum ESPRESSO; molecules for valence-bond and MO theory), materials (QE, CP2K) and the codes ([#447](https://github.com/FriendsofECCE/ECCE/issues/447)); Details windows in C++ for Gaussian 16 ([#411](https://github.com/FriendsofECCE/ECCE/issues/411)); symmetry programs in C++ ([#422](https://github.com/FriendsofECCE/ECCE/issues/422)).
+**Also queued:** example calculations shipped already read in ([#448](https://github.com/FriendsofECCE/ECCE/issues/448)); a Reactions example set ([#449](https://github.com/FriendsofECCE/ECCE/issues/449)); a line in the Calculation Editor when a Geometry run will be a relaxed scan ([#456](https://github.com/FriendsofECCE/ECCE/issues/456)); MO diagram labels for fragments with several orbitals of one symmetry ([#458](https://github.com/FriendsofECCE/ECCE/issues/458)).
 
 **Middle term:** Geometry Constraints as a Builder tool panel ([#381](https://github.com/FriendsofECCE/ECCE/issues/381)); the Builder's new periodic table, opt-in until it works with the keyboard ([#222](https://github.com/FriendsofECCE/ECCE/issues/222)).
 
@@ -30,6 +26,10 @@ Done on `main` since 9.3.1: Launcher responsive while a launch step waits ([#424
 
 Please claim an issue before starting; see
 [Working alongside others](https://github.com/FriendsofECCE/ECCE/blob/main/CONTRIBUTING.md#working-alongside-others).
+
+## Released: [9.3.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.3.2)
+
+Bonds are built from atom geometries without bond orders, and Clean reports the orders it assumed; a shorter Build panel with a new periodic-table icon; example calculations in sets, five imported at first start with progress shown; vibration animation without Start and Stop; the Progress box follows relaxed scans point by point; Windows fixes for the spectrum plot, the slider, the Geometry list and the installer pages; Relaxed Scan and IRC playback when the Viewer was open during the run.
 
 ## Released: [9.3.1](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.3.1)
 
