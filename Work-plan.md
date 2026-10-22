@@ -1,24 +1,28 @@
 # Work plan
 
-*Last updated: 2026-10-22 (9.3.1).* This page lists what is being worked on now and
+*Last updated: 2026-10-22 (9.3.2 in preparation).* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
 work, not a schedule.
 
-**8.x** (`stable-8`, latest [v8.18.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.12))
+**8.x** (`stable-8`, latest [v8.18.13](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.13))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 ## In progress now (updated 2026-10-22)
 
+**9.3.2**, fixes from the Windows test of 9.3.1 ([#446](https://github.com/FriendsofECCE/ECCE/issues/446) has the checklist):
+
 | What | Who | Branch | Issue |
 |---|---|---|---|
-| 9.3.1 release — done | Andy / Claude | release/9.3.1 | — |
-| Transition states from two calculations, redesigned: a TS job that refers to the reactant and product calculations, with barrier and reaction energies | Andy / Claude | — | [#419](https://github.com/FriendsofECCE/ECCE/issues/419) |
-| Calculation Editor settings box: one layout for every code — candidate, awaiting review | Andy / Claude | wip/calced-layout | — |
-| Details windows in C++ (ORCA on main as a preview; Gaussian 16 next) | Andy / Claude | wip/411-g16-dlg | [#411](https://github.com/FriendsofECCE/ECCE/issues/411) |
-| Symmetry programs from Fortran to C++, checked against the reference test on main | — | — | [#422](https://github.com/FriendsofECCE/ECCE/issues/422) |
-| Launcher stays responsive while a launch step waits | Andy / Claude | — | [#424](https://github.com/FriendsofECCE/ECCE/issues/424) |
+| Vibration spectrum drawn twice on Windows; peaks could not be picked | Andy / Claude | wip/445-spectrum-paint | [#445](https://github.com/FriendsofECCE/ECCE/issues/445) |
+| Windows installer: Repair shows progress at once, no placeholder text, fewer pages | Andy / Claude | wip/431-msi-ui | [#431](https://github.com/FriendsofECCE/ECCE/issues/431) |
+| First start: example calculations in sets, only five imported at first start, progress shown — done | Andy / Claude | — | [#447](https://github.com/FriendsofECCE/ECCE/issues/447), [#444](https://github.com/FriendsofECCE/ECCE/issues/444) |
+| Example calculations shipped already read in, so an import is a copy | Andy / Claude | — | [#448](https://github.com/FriendsofECCE/ECCE/issues/448) |
+
+Done on `main` since 9.3.1: Launcher responsive while a launch step waits ([#424](https://github.com/FriendsofECCE/ECCE/issues/424)); one Calculation Editor settings layout for every code; Builder bond orders, box selection and multiple bonds in Ball and Stick ([#432](https://github.com/FriendsofECCE/ECCE/issues/432)–[#434](https://github.com/FriendsofECCE/ECCE/issues/434)); vibration animation without Start/Stop and shorter slider ranges ([#443](https://github.com/FriendsofECCE/ECCE/issues/443), [#435](https://github.com/FriendsofECCE/ECCE/issues/435)); multipole moments as surfaces ([#428](https://github.com/FriendsofECCE/ECCE/issues/428)); MOPAC thermochemistry on by default ([#441](https://github.com/FriendsofECCE/ECCE/issues/441)); transition states from two calculations, behind `ECCE_EXPERIMENTAL_TS` until tested ([#419](https://github.com/FriendsofECCE/ECCE/issues/419)).
+
+**After 9.3.2:** example sets for teaching (primitive cubic, fcc and bcc crystals with Quantum ESPRESSO; molecules for valence-bond and MO theory), materials (QE, CP2K) and the codes ([#447](https://github.com/FriendsofECCE/ECCE/issues/447)); Details windows in C++ for Gaussian 16 ([#411](https://github.com/FriendsofECCE/ECCE/issues/411)); symmetry programs in C++ ([#422](https://github.com/FriendsofECCE/ECCE/issues/422)).
 
 **Middle term:** Geometry Constraints as a Builder tool panel ([#381](https://github.com/FriendsofECCE/ECCE/issues/381)); the Builder's new periodic table, opt-in until it works with the keyboard ([#222](https://github.com/FriendsofECCE/ECCE/issues/222)).
 
