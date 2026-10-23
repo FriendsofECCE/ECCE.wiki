@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-23 (9.4.0 in preparation).* This page lists what is being worked on now and
+*Last updated: 2026-10-23 afternoon (9.4.0 in preparation).* This page lists what is being worked on now and
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -11,19 +11,20 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 ## Done on main since 9.3.2 (for 9.4.0)
 
-ECCE-QM relaxed scans ([#450](https://github.com/FriendsofECCE/ECCE/issues/450)), transition-state search from one structure with frequencies after ([#452](https://github.com/FriendsofECCE/ECCE/issues/452), first stage) and the analytic closed-shell RHF Hessian ([#394](https://github.com/FriendsofECCE/ECCE/issues/394), first stage); TD-DFT options in the ORCA and Gaussian 16 editors, with UV-vis transitions labelled HOMO/LUMO and weighted ([#383](https://github.com/FriendsofECCE/ECCE/issues/383)); transition states from two calculations offered without a switch ([#419](https://github.com/FriendsofECCE/ECCE/issues/419)); a failed job keeps its output, status and progress ([#470](https://github.com/FriendsofECCE/ECCE/issues/470), [#467](https://github.com/FriendsofECCE/ECCE/issues/467)); MO diagram levels classified by their own overlap population ([#458](https://github.com/FriendsofECCE/ECCE/issues/458)).
+ECCE-QM relaxed scans ([#450](https://github.com/FriendsofECCE/ECCE/issues/450)), transition-state search from one structure with frequencies after ([#452](https://github.com/FriendsofECCE/ECCE/issues/452), first stage) and the analytic closed-shell RHF Hessian ([#394](https://github.com/FriendsofECCE/ECCE/issues/394), first stage); TD-DFT options in the ORCA and Gaussian 16 editors, with UV-vis transitions labelled HOMO/LUMO and weighted ([#383](https://github.com/FriendsofECCE/ECCE/issues/383)); transition states from two calculations offered without a switch ([#419](https://github.com/FriendsofECCE/ECCE/issues/419)); a failed job keeps its output, status and progress ([#470](https://github.com/FriendsofECCE/ECCE/issues/470), [#467](https://github.com/FriendsofECCE/ECCE/issues/467)); MO diagram levels classified by their own overlap population ([#458](https://github.com/FriendsofECCE/ECCE/issues/458)); electron density and orbital contour maps on a plane ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)); the Calculation Editor reports constraints and scans for every run type ([#456](https://github.com/FriendsofECCE/ECCE/issues/456), [#461](https://github.com/FriendsofECCE/ECCE/issues/461)).
 
 ## In progress now (updated 2026-10-23)
 
 | What | Who | Branch | Issue |
 |---|---|---|---|
-| Electron density and orbital contour maps on a plane; fixes from the first test | Andy / Claude | wip/215-density-map | [#215](https://github.com/FriendsofECCE/ECCE/issues/215), [#472](https://github.com/FriendsofECCE/ECCE/issues/472) |
+| Density map: fixes from the first test, Help pages | Andy / Claude | wip/472-density-fixes | [#472](https://github.com/FriendsofECCE/ECCE/issues/472) |
 | MO diagram: construction labels (σ2s, σ*(B 2p), δ) left, symmetry labels right; lines weighted by share | Andy / Claude | wip/458-labels | [#458](https://github.com/FriendsofECCE/ECCE/issues/458) |
 | Job start date kept on a monitor restart; times to the second | Andy / Claude | wip/463-job-times | [#463](https://github.com/FriendsofECCE/ECCE/issues/463) |
-| Calculation Editor: constraints and scan line for every run type | Andy / Claude | wip/456-461-constraints | [#456](https://github.com/FriendsofECCE/ECCE/issues/456), [#461](https://github.com/FriendsofECCE/ECCE/issues/461) |
+| GROMACS: atoms kept inside a dodecahedral box, Progress plots for minimisation and dynamics, ensemble choice (NVE/NVT/NPT) | Andy / Claude | wip/476-478-gromacs | [#476](https://github.com/FriendsofECCE/ECCE/issues/476), [#477](https://github.com/FriendsofECCE/ECCE/issues/477), [#478](https://github.com/FriendsofECCE/ECCE/issues/478) |
+| Bond button in the Builder toolbar | Andy / Claude | wip/462-bond-button | [#462](https://github.com/FriendsofECCE/ECCE/issues/462) |
 | Transition-state atom mapping without a Save; warnings for end points at another level or a linear path | Andy / Claude | wip/464-basis-ready, wip/468-ts-warnings | [#464](https://github.com/FriendsofECCE/ECCE/issues/464), [#468](https://github.com/FriendsofECCE/ECCE/issues/468) |
 
-**Next, in this order, for 9.4.0:** Bond button in the Builder toolbar ([#462](https://github.com/FriendsofECCE/ECCE/issues/462)); teaching example set with density maps of the diatomics ([#447](https://github.com/FriendsofECCE/ECCE/issues/447)); NEB progress in the Progress box ([#466](https://github.com/FriendsofECCE/ECCE/issues/466)); if they go smoothly, ECCE-QM IRC ([#452](https://github.com/FriendsofECCE/ECCE/issues/452), second stage) and the Reactions example set at B3LYP/def2-TZVP ([#449](https://github.com/FriendsofECCE/ECCE/issues/449)); then the 9.4.0 release.
+**Next, in this order, for 9.4.0:** teaching example set with density maps of the diatomics ([#447](https://github.com/FriendsofECCE/ECCE/issues/447)); NEB progress in the Progress box ([#466](https://github.com/FriendsofECCE/ECCE/issues/466)); if they go smoothly, ECCE-QM IRC ([#452](https://github.com/FriendsofECCE/ECCE/issues/452), second stage) and the Reactions example set at B3LYP/def2-TZVP ([#449](https://github.com/FriendsofECCE/ECCE/issues/449)); then the 9.4.0 release.
 
 **After 9.4.0:** docking with AutoDock Vina as a code, with a Docking panel and hand-off to GROMACS ([#455](https://github.com/FriendsofECCE/ECCE/issues/455)); guided tours in Help, one short demonstration per discipline ([#473](https://github.com/FriendsofECCE/ECCE/issues/473)); ORCA NEB and NEB-CI run types with the path shown like an IRC ([#471](https://github.com/FriendsofECCE/ECCE/issues/471)); mock-ups of a split viewer, molecule and plot side by side ([#469](https://github.com/FriendsofECCE/ECCE/issues/469)); partial charges as a section of their own in Runtype Details ([#465](https://github.com/FriendsofECCE/ECCE/issues/465)); example calculations shipped already read in ([#448](https://github.com/FriendsofECCE/ECCE/issues/448)); ECCE-QM dispersion ([#453](https://github.com/FriendsofECCE/ECCE/issues/453)) and excited states ([#454](https://github.com/FriendsofECCE/ECCE/issues/454)).
 
