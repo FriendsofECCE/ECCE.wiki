@@ -1,0 +1,46 @@
+*Last updated: 2026-10-23 evening.* Hand checks waiting for a person at the screen. An item is added when a fix
+is merged and removed when it has been checked; anything that fails goes back to its issue. The build under
+test is named in each section.
+
+## On main (364365f4 and later)
+
+| Check | What to look for | Issue |
+|---|---|---|
+| Copy numbers | Organizer and Calculation Summary values (e.g. final energy) can be selected with the mouse and copied; table cells open a read-only field on double-click | [#408](https://github.com/FriendsofECCE/ECCE/issues/408) |
+| Builder box selection | Dragging from empty space draws a box and selects; atoms move only when the drag starts on a selected atom | [#433](https://github.com/FriendsofECCE/ECCE/issues/433) |
+| Builder zoom | After Add H or new atoms outside the view, the view zooms out to show them | [#409](https://github.com/FriendsofECCE/ECCE/issues/409) |
+| Builder bonds | No bond-order choice while building; the atom geometry decides the bonds | [#439](https://github.com/FriendsofECCE/ECCE/issues/439) |
+| Bond button | New Bond button on the Builder toolbar bonds two selected atoms | [#462](https://github.com/FriendsofECCE/ECCE/issues/462) |
+| Launcher cores | Launcher on "this computer" offers the machine's real core count | [#436](https://github.com/FriendsofECCE/ECCE/issues/436) |
+| Failed job | A job that fails keeps its output file, status and the progress it had shown | [#470](https://github.com/FriendsofECCE/ECCE/issues/470), [#467](https://github.com/FriendsofECCE/ECCE/issues/467) |
+| Job times | Start and end times show seconds | [#463](https://github.com/FriendsofECCE/ECCE/issues/463) |
+| Constraints in the Calculation Editor | Geometry constraints are listed for every run type; a Geometry run with scan constraints says it is a relaxed scan | [#456](https://github.com/FriendsofECCE/ECCE/issues/456), [#461](https://github.com/FriendsofECCE/ECCE/issues/461) |
+| TS from two calculations | Show mapping works without a Save first; a warning when reactant/product were optimised at another level | [#464](https://github.com/FriendsofECCE/ECCE/issues/464), [#468](https://github.com/FriendsofECCE/ECCE/issues/468) |
+| ECCE-QM TS search | TS search from one structure, frequencies after, one imaginary mode | [#452](https://github.com/FriendsofECCE/ECCE/issues/452) |
+| UV-vis | TD-DFT options in the ORCA and Gaussian 16 editors; spectrum plotted, transitions labelled HOMO/LUMO | [#383](https://github.com/FriendsofECCE/ECCE/issues/383) |
+| Density map | Density / orbital contour map on a plane: layout, plane choice, plane shown in the viewer; Help page | [#215](https://github.com/FriendsofECCE/ECCE/issues/215), [#472](https://github.com/FriendsofECCE/ECCE/issues/472) |
+| MO diagram labels | Ethane (CH3 + CH3): construction labels left, symmetry labels right, lines weighted by share, bond effect in the hover | [#458](https://github.com/FriendsofECCE/ECCE/issues/458) |
+| GROMACS box | After Optimize, atoms drawn inside a dodecahedral box | [#476](https://github.com/FriendsofECCE/ECCE/issues/476) |
+| GROMACS progress | Progress box plots during minimisation and dynamics | [#477](https://github.com/FriendsofECCE/ECCE/issues/477) |
+| GROMACS ensemble | Dynamics: NVE / NVT / NPT choice is easy to find | [#478](https://github.com/FriendsofECCE/ECCE/issues/478) |
+| GROMACS MD plots | Geometry Trace / Step plots in the new style, x axis in time, running average | [#480](https://github.com/FriendsofECCE/ECCE/issues/480) |
+| GROMACS groups | COM groups: a clear message in the window, input generation does not stop silently | [#482](https://github.com/FriendsofECCE/ECCE/issues/482) |
+| Selection styles | Select Solvent/Ions works on a GROMACS system; a style after Select Molecule changes only the selection | [#479](https://github.com/FriendsofECCE/ECCE/issues/479) |
+
+## Windows / macOS
+
+| Check | What to look for | Issue |
+|---|---|---|
+| Vibrations spectrum (Windows 11) | Spectrum shows one curve; peaks can be picked at once | [#445](https://github.com/FriendsofECCE/ECCE/issues/445) |
+
+## Clusters
+
+| Check | What to look for | Issue |
+|---|---|---|
+| Gaussian 16 Cartesian optimisation | Theory 'Use Cartesian Coordinates' gives `Opt=(Cartesian)` in the route (seen in the input) and the job converges | [#488](https://github.com/FriendsofECCE/ECCE/issues/488) |
+
+## Installs
+
+| Check | What to look for | Issue |
+|---|---|---|
+| Install from scratch | RHEL 9, Ubuntu 24.04, Debian trixie: client, server, each deployment mode | [#193](https://github.com/FriendsofECCE/ECCE/issues/193) |
