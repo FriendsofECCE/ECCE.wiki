@@ -8,7 +8,7 @@ latest [CI run](https://github.com/FriendsofECCE/ECCE/actions) on `main`, or bui
 try the check, and comment on the linked issue: what you did, what you saw, operating system and version, and a
 screenshot if something looks wrong. Items are taken off this page once someone has reported them as working.
 
-## On main (04f8576e and later)
+## On main (43123b43 and later)
 
 | Check | What to look for | Issue |
 |---|---|---|
@@ -31,6 +31,10 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | GROMACS ensemble | Dynamics: NVE / NVT / NPT choice is easy to find | [#478](https://github.com/FriendsofECCE/ECCE/issues/478) |
 | GROMACS MD plots | Geometry Trace / Step plots in the new style, x axis in time, running average | [#480](https://github.com/FriendsofECCE/ECCE/issues/480) |
 | GROMACS groups | COM groups: a clear message in the window, input generation does not stop silently | [#482](https://github.com/FriendsofECCE/ECCE/issues/482) |
+| Password asked once | Submit two jobs to a password-only cluster in one session: the second Launcher has the password filled in (local mode) | [#487](https://github.com/FriendsofECCE/ECCE/issues/487) |
+| Launch Selected | Select several Ready calculations, Run Mgmt > Launch Selected: one summary table, one Launch, progress, results | [#492](https://github.com/FriendsofECCE/ECCE/issues/492) |
+| Gaussian 16 with CPCM, larger molecule | A running optimisation shows its Geometry Trace growing; frequencies stored at the end | [#491](https://github.com/FriendsofECCE/ECCE/issues/491) |
+| Machine Browser, Slurm | Machine Status runs sinfo for the machine's queue (no '##queue##') | — |
 | NEB progress (ORCA NEB-TS) | During an ORCA NEB-TS run the Progress box shows an NEB stage: iteration, highest-image energy, forces against their limits, plot | [#466](https://github.com/FriendsofECCE/ECCE/issues/466) |
 | Duplicate with Final Orbitals, ECCE-QM | Run an ECCE-QM energy, then Duplicate with Final Orbitals: the copy converges in about 2 SCF iterations; with another basis set the Calculation Editor warns | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) |
 | Duplicate with Final Orbitals, NWChem | Run an NWChem SCF or DFT job, then Duplicate with Final Orbitals: the copy reads guess.movecsin and converges in a few iterations; with another basis set the Calculation Editor warns | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) |
