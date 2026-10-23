@@ -2,6 +2,12 @@
 is merged and removed when it has been checked; anything that fails goes back to its issue. The build under
 test is named in each section.
 
+
+**How to help:** anyone can take an item. Build or install the version named in the section (packages from the
+latest [CI run](https://github.com/FriendsofECCE/ECCE/actions) on `main`, or build as in `GETTING_STARTED.md`),
+try the check, and comment on the linked issue: what you did, what you saw, operating system and version, and a
+screenshot if something looks wrong. Items are taken off this page once someone has reported them as working.
+
 ## On main (364365f4 and later)
 
 | Check | What to look for | Issue |
