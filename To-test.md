@@ -33,6 +33,12 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | GROMACS groups | COM groups: a clear message in the window, input generation does not stop silently | [#482](https://github.com/FriendsofECCE/ECCE/issues/482) |
 | Selection styles | Select Solvent/Ions works on a GROMACS system; a style after Select Molecule changes only the selection | [#479](https://github.com/FriendsofECCE/ECCE/issues/479) |
 
+## Branches waiting for review
+
+| Check | What to look for | Issue |
+|---|---|---|
+| Polyoxometalates library (branch `wip/405-pom`) | Builder → Structure Library → Polyoxometalates: each entry opens, looks like the named ion, bonds sensible; the list of missing species is on the issue | [#405](https://github.com/FriendsofECCE/ECCE/issues/405) |
+
 ## Windows / macOS
 
 | Check | What to look for | Issue |
