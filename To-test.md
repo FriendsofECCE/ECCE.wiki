@@ -8,7 +8,7 @@ latest [CI run](https://github.com/FriendsofECCE/ECCE/actions) on `main`, or bui
 try the check, and comment on the linked issue: what you did, what you saw, operating system and version, and a
 screenshot if something looks wrong. Items are taken off this page once someone has reported them as working.
 
-## On main (1c3f0e03 and later)
+## On main (31bfff51 and later)
 
 | Check | What to look for | Issue |
 |---|---|---|
@@ -31,6 +31,7 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | GROMACS ensemble | Dynamics: NVE / NVT / NPT choice is easy to find | [#478](https://github.com/FriendsofECCE/ECCE/issues/478) |
 | GROMACS MD plots | Geometry Trace / Step plots in the new style, x axis in time, running average | [#480](https://github.com/FriendsofECCE/ECCE/issues/480) |
 | GROMACS groups | COM groups: a clear message in the window, input generation does not stop silently | [#482](https://github.com/FriendsofECCE/ECCE/issues/482) |
+| Duplicate with Final Orbitals, NWChem | Run an NWChem SCF or DFT job, then Duplicate with Final Orbitals: the copy reads guess.movecsin and converges in a few iterations; with another basis set the Calculation Editor warns | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) |
 | Duplicate with Final Orbitals, Gaussian 16 | Run a G16 job, then Duplicate with Final Orbitals: the copy's input has %OldChk and Guess=Read, and its SCF needs only a few cycles; also with a remote machine | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) |
 | Selection styles | Select Solvent/Ions works on a GROMACS system; a style after Select Molecule changes only the selection | [#479](https://github.com/FriendsofECCE/ECCE/issues/479) |
 
