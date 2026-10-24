@@ -57,3 +57,5 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | Failed submit reason | A failed submit (e.g. wrong run directory) leaves the reason in the Organizer status line of the Ready calculation; a good relaunch clears it | [#516](https://github.com/FriendsofECCE/ECCE/issues/516) |
 | MD averages | GROMACS dynamics: Progress box and summary show average ± SD (minimisation: last value) | [#517](https://github.com/FriendsofECCE/ECCE/issues/517) |
 | Rerun clears progress | Rerun + Launch: the old plots do not flash before the new run | [#519](https://github.com/FriendsofECCE/ECCE/issues/519) |
+| MD energy plot | Geometry Trace of a GROMACS run: Plot: choice lists all terms; moving average (window in legend) follows the data; Time (ps) label not clipped | [#518](https://github.com/FriendsofECCE/ECCE/issues/518) |
+| Dynamics tab | Ensemble row and hint on their own lines, no overlap with Data Collection Steps | [#515](https://github.com/FriendsofECCE/ECCE/issues/515) |
