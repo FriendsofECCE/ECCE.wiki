@@ -12,6 +12,7 @@ screenshot if something looks wrong.
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
 | Mode composition | Open a finished frequency calculation (e.g. one with C=O) > Vibrations > Composition...; then select the C=O bond (two atoms) in the viewer and open Spectrum... | Table lists the main contributions per mode; the C=O-dominated peak is drawn in amber with "highlight: C..-O.. stretch" in the key | [#486](https://github.com/FriendsofECCE/ECCE/issues/486) | bf12589a |
+| Localised orbitals | ECCE-QM calculation of ethene (HF/6-31G*), then Viewer > MOs: choose "Localised MO" instead of "MO", pick an orbital, Compute; switch back to MO | Table shows labelled orbitals (core, sigma C-C, pi C-C, sigma C-H); the pi orbital draws as the familiar pi lobes; switching back to MO works | [#533](https://github.com/FriendsofECCE/ECCE/issues/533) | c1386974 |
 
 ## Branches waiting for review (review package)
 
