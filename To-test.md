@@ -53,14 +53,10 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | Check | What to look for | Issue |
 |---|---|---|
 | Install from scratch | RHEL 9, Ubuntu 24.04, Debian trixie: client, server, each deployment mode | [#193](https://github.com/FriendsofECCE/ECCE/issues/193) |
-| GROMACS live plots | Progress box plots grow while a GROMACS minimisation/dynamics runs (local and Kebnekaise) | [#513](https://github.com/FriendsofECCE/ECCE/issues/513) |
 | Failed submit reason | A failed submit (e.g. wrong run directory) leaves the reason in the Organizer status line of the Ready calculation; a good relaunch clears it | [#516](https://github.com/FriendsofECCE/ECCE/issues/516) |
 | MD averages | GROMACS dynamics: Progress box and summary show average ± SD (minimisation: last value) | [#517](https://github.com/FriendsofECCE/ECCE/issues/517) |
 | Rerun clears progress | Rerun + Launch: the old plots do not flash before the new run | [#519](https://github.com/FriendsofECCE/ECCE/issues/519) |
 | Dynamics tab | Ensemble row and hint on their own lines, no overlap with Data Collection Steps | [#515](https://github.com/FriendsofECCE/ECCE/issues/515) |
-| GROMACS rerun progress | Rerun a GROMACS task (same run directory): the Progress box follows the NEW run from the start | [#513](https://github.com/FriendsofECCE/ECCE/issues/513) |
-| Plot list + key | Geometry Trace Plot: lists only the series the run has; Step Plots legend wraps in a narrow panel | [#518](https://github.com/FriendsofECCE/ECCE/issues/518) |
-| Old GROMACS calc wrapped | Open a GROMACS calculation made before 9.3.3: final structure and trajectory inside the box | [#512](https://github.com/FriendsofECCE/ECCE/issues/512) |
-| Duplicate study task | Right-click a GROMACS study task > Duplicate for Rerun: copy appears in the study, Ready | [#514](https://github.com/FriendsofECCE/ECCE/issues/514) |
-| Steps as time | Dynamics tab: (N ps / ns) beside Data Collection and Equilibration Steps; no grompp nstcalcenergy error at Launch | [#527](https://github.com/FriendsofECCE/ECCE/issues/527) |
 | ssh dir message | No "ssh control directory not used" message during a session | [#487](https://github.com/FriendsofECCE/ECCE/issues/487) |
+| Optimize live plots | Run a NEW GROMACS Optimize (e.g. Duplicate for Rerun): energy/force plots grow during the run (older runs keep their old record without plots) | [#513](https://github.com/FriendsofECCE/ECCE/issues/513) |
+| Launcher messages | Enlarging the Launcher makes the message pane taller, no empty area | [#529](https://github.com/FriendsofECCE/ECCE/issues/529) |
