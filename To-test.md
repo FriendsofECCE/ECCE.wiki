@@ -13,6 +13,7 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 |---|---|---|
 | Failed submit reason | A failed submit (e.g. wrong run directory) leaves the reason in the Organizer status line of the Ready calculation; a good relaunch clears it | [#516](https://github.com/FriendsofECCE/ECCE/issues/516) |
 | No black flash | Click a GROMACS study, delete a study task: the Organizer window never goes black | [#523](https://github.com/FriendsofECCE/ECCE/issues/523) |
+| Progress box axes | Every Progress box plot has x ticks (ps for MD, step/cycle otherwise, spanning the run) and min/max on y | [#530](https://github.com/FriendsofECCE/ECCE/issues/530) |
 
 ## Branches waiting for review (all in one test package: build-cmake/debs-review, branch wip/review-1024)
 
