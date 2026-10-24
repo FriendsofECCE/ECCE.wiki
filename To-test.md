@@ -11,6 +11,7 @@ screenshot if something looks wrong.
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
+| Mode composition | Open a finished frequency calculation (e.g. one with C=O) > Vibrations > Composition...; then select the C=O bond (two atoms) in the viewer and open Spectrum... | Table lists the main contributions per mode; the C=O-dominated peak is drawn in amber with "highlight: C..-O.. stretch" in the key | [#486](https://github.com/FriendsofECCE/ECCE/issues/486) | bf12589a |
 
 ## Branches waiting for review (review package)
 
