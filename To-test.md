@@ -25,7 +25,6 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | GROMACS ensemble | Dynamics: NVE / NVT / NPT choice is easy to find | [#478](https://github.com/FriendsofECCE/ECCE/issues/478) |
 | GROMACS MD plots | Geometry Trace / Step plots in the new style, x axis in time, running average | [#480](https://github.com/FriendsofECCE/ECCE/issues/480) |
 | GROMACS groups | COM groups: a clear message in the window, input generation does not stop silently | [#482](https://github.com/FriendsofECCE/ECCE/issues/482) |
-| Launch Selected | Select several Ready calculations, Run Mgmt > Launch Selected: one summary table, one Launch, progress, results | [#492](https://github.com/FriendsofECCE/ECCE/issues/492) |
 | QM step plots | Geometry Trace: energy relative to step 1 in kJ/mol, final energy in the title, whole-number steps; Step plots: Energy change on log scale; zoom out with the wheel stops at the data, pan stays inside | [#495](https://github.com/FriendsofECCE/ECCE/issues/495) |
 | Gaussian trace, one frame per step | Reconnect a G16 optimisation: number of trace points = number of steps; clicking point n shows step n | [#498](https://github.com/FriendsofECCE/ECCE/issues/498) |
 | Allocation in the Machine Browser | Machine settings > Kebnekaise > Connection: Allocation command = projinfo, Save; Machine Browser > Kebnekaise > Allocation shows projinfo's output | [#494](https://github.com/FriendsofECCE/ECCE/issues/494) |
