@@ -23,11 +23,7 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | Duplicate with Final Orbitals, NWChem | Run an NWChem SCF or DFT job, then Duplicate with Final Orbitals: the copy reads guess.movecsin and converges in a few iterations; with another basis set the Calculation Editor warns | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) |
 | Failed submit reason | A failed submit (e.g. wrong run directory) leaves the reason in the Organizer status line of the Ready calculation; a good relaunch clears it | [#516](https://github.com/FriendsofECCE/ECCE/issues/516) |
 | MD averages | GROMACS dynamics: Progress box and summary show average ± SD (minimisation: last value) | [#517](https://github.com/FriendsofECCE/ECCE/issues/517) |
-| Rerun clears progress | Rerun + Launch: the old plots do not flash before the new run | [#519](https://github.com/FriendsofECCE/ECCE/issues/519) |
 | Dynamics tab | Ensemble row and hint on their own lines, no overlap with Data Collection Steps | [#515](https://github.com/FriendsofECCE/ECCE/issues/515) |
-| ssh dir message | No "ssh control directory not used" message during a session | [#487](https://github.com/FriendsofECCE/ECCE/issues/487) |
-| Optimize live plots | Run a NEW GROMACS Optimize (e.g. Duplicate for Rerun): energy/force plots grow during the run (older runs keep their old record without plots) | [#513](https://github.com/FriendsofECCE/ECCE/issues/513) |
-| Launcher messages | Enlarging the Launcher makes the message pane taller, no empty area | [#529](https://github.com/FriendsofECCE/ECCE/issues/529) |
 
 ## Branches waiting for review (test packages on request)
 
