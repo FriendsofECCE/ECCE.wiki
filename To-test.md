@@ -24,11 +24,14 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | MD averages | GROMACS dynamics: Progress box and summary show average ± SD (minimisation: last value) | [#517](https://github.com/FriendsofECCE/ECCE/issues/517) |
 | Dynamics tab | Ensemble row and hint on their own lines, no overlap with Data Collection Steps | [#515](https://github.com/FriendsofECCE/ECCE/issues/515) |
 
-## Branches waiting for review (test packages on request)
+## Branches waiting for review (all in one test package: build-cmake/debs-review, branch wip/review-1024)
 
 | Check | What to look for | Issue |
 |---|---|---|
 | Polyoxometalates library (branch `wip/405-pom`) | Builder → Structure Library → Polyoxometalates: each entry opens, looks like the named ion, bonds sensible; the list of missing species is on the issue | [#405](https://github.com/FriendsofECCE/ECCE/issues/405) |
+| Teaching examples + QE import (branch `wip/447-qe-import`) | File > Open Example Calculations > Teaching: seven diatomics and three QE crystals import and open; File > Import Calculation of a pw.x output gives cell, atoms, energy | [#447](https://github.com/FriendsofECCE/ECCE/issues/447) |
+| ECCE-QM IRC (branch `wip/452-irc`) | From a converged ECCE-QM TS with frequencies: New calculation, run type IRC, both directions; IRC pane shows the path and energies | [#452](https://github.com/FriendsofECCE/ECCE/issues/452) |
+| Pre-parsed examples (branch `wip/448-preparsed-examples`) | Open Example Calculations: sets import in seconds, results the same as before | [#448](https://github.com/FriendsofECCE/ECCE/issues/448) |
 
 ## Windows / macOS (checked on the maintainers' test machines)
 
