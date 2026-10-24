@@ -13,13 +13,8 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | Check | What to look for | Issue |
 |---|---|---|
 | Copy numbers | Organizer and Calculation Summary values (e.g. final energy) can be selected with the mouse and copied; table cells open a read-only field on double-click | [#408](https://github.com/FriendsofECCE/ECCE/issues/408) |
-| Builder box selection | Dragging from empty space draws a box and selects; atoms move only when the drag starts on a selected atom | [#433](https://github.com/FriendsofECCE/ECCE/issues/433) |
-| Builder zoom | After Add H or new atoms outside the view, the view zooms out to show them | [#409](https://github.com/FriendsofECCE/ECCE/issues/409) |
-| Builder bonds | No bond-order choice while building; the atom geometry decides the bonds | [#439](https://github.com/FriendsofECCE/ECCE/issues/439) |
 | Bond button | New Bond button on the Builder toolbar bonds two selected atoms | [#462](https://github.com/FriendsofECCE/ECCE/issues/462) |
 | Launcher cores | Launcher on "this computer" offers the machine's real core count | [#436](https://github.com/FriendsofECCE/ECCE/issues/436) |
-| Failed job | A job that fails keeps its output file, status and the progress it had shown | [#470](https://github.com/FriendsofECCE/ECCE/issues/470), [#467](https://github.com/FriendsofECCE/ECCE/issues/467) |
-| Job times | Start and end times show seconds | [#463](https://github.com/FriendsofECCE/ECCE/issues/463) |
 | Constraints in the Calculation Editor | Geometry constraints are listed for every run type; a Geometry run with scan constraints says it is a relaxed scan | [#456](https://github.com/FriendsofECCE/ECCE/issues/456), [#461](https://github.com/FriendsofECCE/ECCE/issues/461) |
 | TS from two calculations | Show mapping works without a Save first; a warning when reactant/product were optimised at another level | [#464](https://github.com/FriendsofECCE/ECCE/issues/464), [#468](https://github.com/FriendsofECCE/ECCE/issues/468) |
 | ECCE-QM TS search | TS search from one structure, frequencies after, one imaginary mode | [#452](https://github.com/FriendsofECCE/ECCE/issues/452) |
