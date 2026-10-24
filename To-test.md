@@ -20,6 +20,7 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | Allocation in the Machine Browser | Machine settings > Kebnekaise > Connection: Allocation command = projinfo, Save; Machine Browser > Kebnekaise > Allocation shows projinfo's output | [#494](https://github.com/FriendsofECCE/ECCE/issues/494) |
 | Duplicate with Final Orbitals, NWChem | Run an NWChem SCF or DFT job, then Duplicate with Final Orbitals: the copy reads guess.movecsin and converges in a few iterations; with another basis set the Calculation Editor warns | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) |
 | Failed submit reason | A failed submit (e.g. wrong run directory) leaves the reason in the Organizer status line of the Ready calculation; a good relaunch clears it | [#516](https://github.com/FriendsofECCE/ECCE/issues/516) |
+| No black flash | Click a GROMACS study, delete a study task: the Organizer window never goes black | [#523](https://github.com/FriendsofECCE/ECCE/issues/523) |
 
 ## Branches waiting for review (all in one test package: build-cmake/debs-review, branch wip/review-1024)
 
