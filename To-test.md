@@ -20,7 +20,6 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | ECCE-QM TS search | TS search from one structure, frequencies after, one imaginary mode | [#452](https://github.com/FriendsofECCE/ECCE/issues/452) |
 | UV-vis | TD-DFT options in the ORCA and Gaussian 16 editors; spectrum plotted, transitions labelled HOMO/LUMO | [#383](https://github.com/FriendsofECCE/ECCE/issues/383) |
 | Density map | Density / orbital contour map on a plane: layout, plane choice, plane shown in the viewer; Help page | [#215](https://github.com/FriendsofECCE/ECCE/issues/215), [#472](https://github.com/FriendsofECCE/ECCE/issues/472) |
-| MO diagram labels | Ethane (CH3 + CH3): construction labels left, symmetry labels right, lines weighted by share, bond effect in the hover | [#458](https://github.com/FriendsofECCE/ECCE/issues/458) |
 | GROMACS box | After Optimize, atoms drawn inside a dodecahedral box | [#476](https://github.com/FriendsofECCE/ECCE/issues/476) |
 | GROMACS progress | Progress box plots during minimisation and dynamics | [#477](https://github.com/FriendsofECCE/ECCE/issues/477) |
 | GROMACS ensemble | Dynamics: NVE / NVT / NPT choice is easy to find | [#478](https://github.com/FriendsofECCE/ECCE/issues/478) |
