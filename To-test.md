@@ -25,20 +25,8 @@ screenshot if something looks wrong.
 | Pre-parsed examples | File > Open Example Calculations, any set. | Imports in seconds; results the same as before. | [#448](https://github.com/FriendsofECCE/ECCE/issues/448) | review deb |
 | ECCE-QM IRC | From a converged ECCE-QM TS with frequencies: New calculation, run type IRC; Launch. | Both directions run; the IRC pane shows the path and energies. | [#452](https://github.com/FriendsofECCE/ECCE/issues/452) | review deb |
 
-## Windows / macOS (maintainers' test machines)
-
-| Check | How to test | What to look for | Issue | In build |
-|---|---|---|---|---|
-| Vibrations spectrum (Windows 11) | Maintainer test bed (caesium/NerdEgg), not for the Linux deb. | Spectrum shows one curve; peaks can be picked at once. | [#445](https://github.com/FriendsofECCE/ECCE/issues/445) | 9.3.3 |
-
 ## Clusters
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
 | Gaussian 16 Cartesian optimisation | Kebnekaise: Theory > Use Cartesian Coordinates, Save, Final Edit, Launch. | Route has Opt=(Cartesian); the job converges. | [#488](https://github.com/FriendsofECCE/ECCE/issues/488) | 9.3.3 |
-
-## Installs
-
-| Check | How to test | What to look for | Issue | In build |
-|---|---|---|---|---|
-| Install from scratch | Clean RHEL 9, Ubuntu 24.04, Debian trixie: client and server packages, each deployment mode. | Installs and first start work. | [#193](https://github.com/FriendsofECCE/ECCE/issues/193) | 9.3.3 |
