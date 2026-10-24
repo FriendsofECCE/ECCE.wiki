@@ -11,7 +11,6 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 
 | Check | What to look for | Issue |
 |---|---|---|
-| Copy numbers | Organizer and Calculation Summary values (e.g. final energy) can be selected with the mouse and copied; table cells open a read-only field on double-click | [#408](https://github.com/FriendsofECCE/ECCE/issues/408) |
 | Constraints in the Calculation Editor | Geometry constraints are listed for every run type; a Geometry run with scan constraints says it is a relaxed scan | [#456](https://github.com/FriendsofECCE/ECCE/issues/456), [#461](https://github.com/FriendsofECCE/ECCE/issues/461) |
 | TS from two calculations | Show mapping works without a Save first; a warning when reactant/product were optimised at another level | [#464](https://github.com/FriendsofECCE/ECCE/issues/464), [#468](https://github.com/FriendsofECCE/ECCE/issues/468) |
 | ECCE-QM TS search | TS search from one structure, frequencies after, one imaginary mode | [#452](https://github.com/FriendsofECCE/ECCE/issues/452) |
@@ -21,8 +20,6 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | Allocation in the Machine Browser | Machine settings > Kebnekaise > Connection: Allocation command = projinfo, Save; Machine Browser > Kebnekaise > Allocation shows projinfo's output | [#494](https://github.com/FriendsofECCE/ECCE/issues/494) |
 | Duplicate with Final Orbitals, NWChem | Run an NWChem SCF or DFT job, then Duplicate with Final Orbitals: the copy reads guess.movecsin and converges in a few iterations; with another basis set the Calculation Editor warns | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) |
 | Failed submit reason | A failed submit (e.g. wrong run directory) leaves the reason in the Organizer status line of the Ready calculation; a good relaunch clears it | [#516](https://github.com/FriendsofECCE/ECCE/issues/516) |
-| MD averages | GROMACS dynamics: Progress box and summary show average ± SD (minimisation: last value) | [#517](https://github.com/FriendsofECCE/ECCE/issues/517) |
-| Dynamics tab | Ensemble row and hint on their own lines, no overlap with Data Collection Steps | [#515](https://github.com/FriendsofECCE/ECCE/issues/515) |
 
 ## Branches waiting for review (all in one test package: build-cmake/debs-review, branch wip/review-1024)
 
