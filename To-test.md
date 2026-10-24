@@ -24,9 +24,3 @@ screenshot if something looks wrong.
 | Teaching examples + QE import | File > Open Example Calculations > Teaching. File > Import Calculation, choose a pw.x output. | Sets import; the pw.x import gives cell, atoms, energy. | [#447](https://github.com/FriendsofECCE/ECCE/issues/447) | review deb |
 | Pre-parsed examples | File > Open Example Calculations, any set. | Imports in seconds; results the same as before. | [#448](https://github.com/FriendsofECCE/ECCE/issues/448) | review deb |
 | ECCE-QM IRC | From a converged ECCE-QM TS with frequencies: New calculation, run type IRC; Launch. | Both directions run; the IRC pane shows the path and energies. | [#452](https://github.com/FriendsofECCE/ECCE/issues/452) | review deb |
-
-## Clusters
-
-| Check | How to test | What to look for | Issue | In build |
-|---|---|---|---|---|
-| Gaussian 16 Cartesian optimisation | Kebnekaise: Theory > Use Cartesian Coordinates, Save, Final Edit, Launch. | Route has Opt=(Cartesian); the job converges. | [#488](https://github.com/FriendsofECCE/ECCE/issues/488) | 9.3.3 |
