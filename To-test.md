@@ -57,3 +57,5 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | Launch Selected wall time | localhost calculations with no stored wall time: Launch is active; the table shows the Launcher default (2:00 h or the queue default) | [#492](https://github.com/FriendsofECCE/ECCE/issues/492) |
 | GROMACS live plots | Progress box plots grow while a GROMACS minimisation/dynamics runs (local and Kebnekaise) | [#513](https://github.com/FriendsofECCE/ECCE/issues/513) |
 | Failed submit reason | A failed submit (e.g. wrong run directory) leaves the reason in the Organizer status line of the Ready calculation; a good relaunch clears it | [#516](https://github.com/FriendsofECCE/ECCE/issues/516) |
+| MD averages | GROMACS dynamics: Progress box and summary show average ± SD (minimisation: last value) | [#517](https://github.com/FriendsofECCE/ECCE/issues/517) |
+| Rerun clears progress | Rerun + Launch: the old plots do not flash before the new run | [#519](https://github.com/FriendsofECCE/ECCE/issues/519) |
