@@ -18,7 +18,6 @@ ECCE-QM relaxed scans ([#450](https://github.com/FriendsofECCE/ECCE/issues/450))
 | What | Who | Branch | Issue |
 |---|---|---|---|
 | Example calculations shipped already read in | Andy / Claude | wip/448-preparsed-examples | [#448](https://github.com/FriendsofECCE/ECCE/issues/448) |
-| Patch releases 9.3.3 and 8.18.14 (failed jobs keep their output, GROMACS fixes, selection) | Andy / Claude | release/9.3.3, release/8.18.14 | [#470](https://github.com/FriendsofECCE/ECCE/issues/470) |
 | Structure Library: Polyoxometalates folder (computed geometries from published SI, crystal structures, built models; waiting for review) | Andy / Claude | wip/405-pom | [#405](https://github.com/FriendsofECCE/ECCE/issues/405) |
 | Teaching example set: diatomics (ECCE-QM) and QE crystals, with a Quantum ESPRESSO output importer; testing | Andy / Claude | wip/447-qe-import | [#447](https://github.com/FriendsofECCE/ECCE/issues/447) |
 | ECCE-QM IRC (second stage of the transition-state work) | Andy / Claude | wip/452-irc | [#452](https://github.com/FriendsofECCE/ECCE/issues/452) |
