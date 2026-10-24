@@ -21,6 +21,7 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | Polyoxometalates library (branch `wip/405-pom`) | Builder → Structure Library → Polyoxometalates: each entry opens, looks like the named ion, bonds sensible; the list of missing species is on the issue | [#405](https://github.com/FriendsofECCE/ECCE/issues/405) |
 | Teaching examples + QE import (branch `wip/447-qe-import`) | File > Open Example Calculations > Teaching: seven diatomics and three QE crystals import and open; File > Import Calculation of a pw.x output gives cell, atoms, energy | [#447](https://github.com/FriendsofECCE/ECCE/issues/447) |
 | Pre-parsed examples (branch `wip/448-preparsed-examples`) | Open Example Calculations: sets import in seconds, results the same as before | [#448](https://github.com/FriendsofECCE/ECCE/issues/448) |
+| ECCE-QM IRC (branch `wip/452-irc`) | From a converged ECCE-QM TS with frequencies: New calculation, run type IRC, both directions; IRC pane shows the path and energies | [#452](https://github.com/FriendsofECCE/ECCE/issues/452) |
 
 ## Windows / macOS (checked on the maintainers' test machines)
 
