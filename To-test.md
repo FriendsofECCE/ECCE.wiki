@@ -53,5 +53,4 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | Check | What to look for | Issue |
 |---|---|---|
 | Install from scratch | RHEL 9, Ubuntu 24.04, Debian trixie: client, server, each deployment mode | [#193](https://github.com/FriendsofECCE/ECCE/issues/193) |
-| GROMACS on a cluster | Resubmit Optimize-3 on Kebnekaise: mdrun starts (no OMP_NUM_THREADS error) | [#524](https://github.com/FriendsofECCE/ECCE/issues/524) |
 | Launch Selected (again) | Several calculations selected in the table: all are listed; a localhost one without wall time is submitted, not skipped | [#492](https://github.com/FriendsofECCE/ECCE/issues/492) |
