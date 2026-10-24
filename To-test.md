@@ -54,3 +54,6 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 |---|---|---|
 | Install from scratch | RHEL 9, Ubuntu 24.04, Debian trixie: client, server, each deployment mode | [#193](https://github.com/FriendsofECCE/ECCE/issues/193) |
 | Launch Selected (again) | Several calculations selected in the table: all are listed; a localhost one without wall time is submitted, not skipped | [#492](https://github.com/FriendsofECCE/ECCE/issues/492) |
+| Launch Selected wall time | localhost calculations with no stored wall time: Launch is active; the table shows the Launcher default (2:00 h or the queue default) | [#492](https://github.com/FriendsofECCE/ECCE/issues/492) |
+| GROMACS live plots | Progress box plots grow while a GROMACS minimisation/dynamics runs (local and Kebnekaise) | [#513](https://github.com/FriendsofECCE/ECCE/issues/513) |
+| Failed submit reason | A failed submit (e.g. wrong run directory) leaves the reason in the Organizer status line of the Ready calculation; a good relaunch clears it | [#516](https://github.com/FriendsofECCE/ECCE/issues/516) |
