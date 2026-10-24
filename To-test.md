@@ -25,24 +25,11 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 | GROMACS ensemble | Dynamics: NVE / NVT / NPT choice is easy to find | [#478](https://github.com/FriendsofECCE/ECCE/issues/478) |
 | GROMACS MD plots | Geometry Trace / Step plots in the new style, x axis in time, running average | [#480](https://github.com/FriendsofECCE/ECCE/issues/480) |
 | GROMACS groups | COM groups: a clear message in the window, input generation does not stop silently | [#482](https://github.com/FriendsofECCE/ECCE/issues/482) |
-| Password asked once | Submit two jobs to a password-only cluster in one session: the second Launcher has the password filled in (local mode) | [#487](https://github.com/FriendsofECCE/ECCE/issues/487) |
 | Launch Selected | Select several Ready calculations, Run Mgmt > Launch Selected: one summary table, one Launch, progress, results | [#492](https://github.com/FriendsofECCE/ECCE/issues/492) |
-| Gaussian 16 with CPCM, larger molecule | A running optimisation shows its Geometry Trace growing; frequencies stored at the end | [#491](https://github.com/FriendsofECCE/ECCE/issues/491) |
-| Machine Browser, Slurm | Machine Status runs sinfo for the machine's queue (no '##queue##') | — |
 | QM step plots | Geometry Trace: energy relative to step 1 in kJ/mol, final energy in the title, whole-number steps; Step plots: Energy change on log scale; zoom out with the wheel stops at the data, pan stays inside | [#495](https://github.com/FriendsofECCE/ECCE/issues/495) |
-| Play from a selected step | Geometry Trace: click a point, press Play: animation continues from that step | [#496](https://github.com/FriendsofECCE/ECCE/issues/496) |
-| Spectrum legend | Vibrations, Compare with a second calc: names do not run under the IR/Raman switch; long names end in … with tooltip | [#493](https://github.com/FriendsofECCE/ECCE/issues/493) |
 | Gaussian trace, one frame per step | Reconnect a G16 optimisation: number of trace points = number of steps; clicking point n shows step n | [#498](https://github.com/FriendsofECCE/ECCE/issues/498) |
-| MOs of the Kebnekaise calcs | Open an MO of B04 (TS): it draws (no 246/492 basis-function message) | [#497](https://github.com/FriendsofECCE/ECCE/issues/497) |
-| Calc Summary wrap | Narrow the Builder side panel: Run Directory wraps; select + copy gives the whole path | [#490](https://github.com/FriendsofECCE/ECCE/issues/490) |
-| Organizer with an incomplete calculation | A calculation whose .ecce-meta lacks the property collection opens (warning in the log) instead of closing the Organizer | [#489](https://github.com/FriendsofECCE/ECCE/issues/489) |
-| Log in once per session (Linux/macOS) | Comment out the ControlMaster block for kebnekaise in ~/.ssh/config, start ECCE, submit two jobs to Kebnekaise: the password is asked once; the jobs' progress updates without new prompts | [#487](https://github.com/FriendsofECCE/ECCE/issues/487) |
 | Allocation in the Machine Browser | Machine settings > Kebnekaise > Connection: Allocation command = projinfo, Save; Machine Browser > Kebnekaise > Allocation shows projinfo's output | [#494](https://github.com/FriendsofECCE/ECCE/issues/494) |
-| NEB progress (ORCA NEB-TS) | During an ORCA NEB-TS run the Progress box shows an NEB stage: iteration, highest-image energy, forces against their limits, plot | [#466](https://github.com/FriendsofECCE/ECCE/issues/466) |
-| Duplicate with Final Orbitals, ECCE-QM | Run an ECCE-QM energy, then Duplicate with Final Orbitals: the copy converges in about 2 SCF iterations; with another basis set the Calculation Editor warns | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) |
 | Duplicate with Final Orbitals, NWChem | Run an NWChem SCF or DFT job, then Duplicate with Final Orbitals: the copy reads guess.movecsin and converges in a few iterations; with another basis set the Calculation Editor warns | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) |
-| Duplicate with Final Orbitals, Gaussian 16 | Run a G16 job, then Duplicate with Final Orbitals: the copy's input has %OldChk and Guess=Read, and its SCF needs only a few cycles; also with a remote machine | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) |
-| Selection styles | Select Solvent/Ions works on a GROMACS system; a style after Select Molecule changes only the selection | [#479](https://github.com/FriendsofECCE/ECCE/issues/479) |
 
 ## Branches waiting for review
 
