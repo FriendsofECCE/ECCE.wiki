@@ -11,14 +11,6 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 
 | Check | What to look for | Issue |
 |---|---|---|
-| Constraints in the Calculation Editor | Geometry constraints are listed for every run type; a Geometry run with scan constraints says it is a relaxed scan | [#456](https://github.com/FriendsofECCE/ECCE/issues/456), [#461](https://github.com/FriendsofECCE/ECCE/issues/461) |
-| TS from two calculations | Show mapping works without a Save first; a warning when reactant/product were optimised at another level | [#464](https://github.com/FriendsofECCE/ECCE/issues/464), [#468](https://github.com/FriendsofECCE/ECCE/issues/468) |
-| ECCE-QM TS search | TS search from one structure, frequencies after, one imaginary mode | [#452](https://github.com/FriendsofECCE/ECCE/issues/452) |
-| UV-vis | TD-DFT options in the ORCA and Gaussian 16 editors; spectrum plotted, transitions labelled HOMO/LUMO | [#383](https://github.com/FriendsofECCE/ECCE/issues/383) |
-| QM step plots | Geometry Trace: energy relative to step 1 in kJ/mol, final energy in the title, whole-number steps; Step plots: Energy change on log scale; zoom out with the wheel stops at the data, pan stays inside | [#495](https://github.com/FriendsofECCE/ECCE/issues/495) |
-| Gaussian trace, one frame per step | Reconnect a G16 optimisation: number of trace points = number of steps; clicking point n shows step n | [#498](https://github.com/FriendsofECCE/ECCE/issues/498) |
-| Allocation in the Machine Browser | Machine settings > Kebnekaise > Connection: Allocation command = projinfo, Save; Machine Browser > Kebnekaise > Allocation shows projinfo's output | [#494](https://github.com/FriendsofECCE/ECCE/issues/494) |
-| Duplicate with Final Orbitals, NWChem | Run an NWChem SCF or DFT job, then Duplicate with Final Orbitals: the copy reads guess.movecsin and converges in a few iterations; with another basis set the Calculation Editor warns | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) |
 | Failed submit reason | A failed submit (e.g. wrong run directory) leaves the reason in the Organizer status line of the Ready calculation; a good relaunch clears it | [#516](https://github.com/FriendsofECCE/ECCE/issues/516) |
 | No black flash | Click a GROMACS study, delete a study task: the Organizer window never goes black | [#523](https://github.com/FriendsofECCE/ECCE/issues/523) |
 
@@ -28,7 +20,6 @@ screenshot if something looks wrong. Items are taken off this page once someone 
 |---|---|---|
 | Polyoxometalates library (branch `wip/405-pom`) | Builder → Structure Library → Polyoxometalates: each entry opens, looks like the named ion, bonds sensible; the list of missing species is on the issue | [#405](https://github.com/FriendsofECCE/ECCE/issues/405) |
 | Teaching examples + QE import (branch `wip/447-qe-import`) | File > Open Example Calculations > Teaching: seven diatomics and three QE crystals import and open; File > Import Calculation of a pw.x output gives cell, atoms, energy | [#447](https://github.com/FriendsofECCE/ECCE/issues/447) |
-| ECCE-QM IRC (branch `wip/452-irc`) | From a converged ECCE-QM TS with frequencies: New calculation, run type IRC, both directions; IRC pane shows the path and energies | [#452](https://github.com/FriendsofECCE/ECCE/issues/452) |
 | Pre-parsed examples (branch `wip/448-preparsed-examples`) | Open Example Calculations: sets import in seconds, results the same as before | [#448](https://github.com/FriendsofECCE/ECCE/issues/448) |
 
 ## Windows / macOS (checked on the maintainers' test machines)
