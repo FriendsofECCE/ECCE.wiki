@@ -1,4 +1,4 @@
-*Last updated: 2026-10-25 23:20.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-10-25 23:50.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -11,8 +11,7 @@ screenshot if something looks wrong.
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
-| New examples | Spectroscopy > Sulfate coordination: co_en2_cl_oso3; Organic > Conformations: the four scans | Spectra and MOs; Relaxed Scan plots (NMA forward and reverse differ) | [#485](https://github.com/FriendsofECCE/ECCE/issues/485) | 4e6e7557 |
-| GROMACS launch messages | GROMACS Dynamics with a setting grompp warns about (e.g. a very short energy interval), Launch | The message names the editor's tab and field, with the .mdp key in brackets | [#527](https://github.com/FriendsofECCE/ECCE/issues/527) | 169c1982 |
+| GROMACS launch messages | GROMACS Dynamics: Dynamics tab, constant pressure on, pressure relaxation time 0.5 ps; Run settings, barostat interval 100; time step 2 fs (the default). Launch | The launch check stops on grompp's warning; the message says 'Dynamics tab, pressure relaxation time (tau-p)' and 'Run settings, barostat interval (nstpcouple)' instead of bare .mdp keys, and suggests a larger relaxation time | [#527](https://github.com/FriendsofECCE/ECCE/issues/527) | 169c1982 |
 
 ## Windows
 
