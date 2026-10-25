@@ -18,7 +18,6 @@ ECCE-QM relaxed scans ([#450](https://github.com/FriendsofECCE/ECCE/issues/450))
 | What | Who | Branch | Issue |
 |---|---|---|---|
 | Spectroscopy set complete: frequencies, Raman and MOs for every calculation (ORCA reruns on two machines), then the set rebuilt | Andy / Claude | wip/a04-en-example | [#485](https://github.com/FriendsofECCE/ECCE/issues/485) |
-| IRC structures for the ORCA examples; excited-state optimisation trace | Andy / Claude | wip/535-521 | [#535](https://github.com/FriendsofECCE/ECCE/issues/535), [#521](https://github.com/FriendsofECCE/ECCE/issues/521) |
 | ECCE-QM: constraints with optimise+frequencies; TS search mode following, exact start Hessian, trust radius | Andy / Claude | wip/500-509 | [#500](https://github.com/FriendsofECCE/ECCE/issues/500), [#509](https://github.com/FriendsofECCE/ECCE/issues/509) |
 | Density Map collapse and fixed contour levels; MO Diagram text overlap; taller docked panels on small screens | Andy / Claude | wip/510-532-536 | [#510](https://github.com/FriendsofECCE/ECCE/issues/510), [#532](https://github.com/FriendsofECCE/ECCE/issues/532), [#536](https://github.com/FriendsofECCE/ECCE/issues/536) |
 | Organic set: relaxed torsion scans of ethane, butane and N-methylacetamide (ECCE-QM) | Andy / Claude | — | [#447](https://github.com/FriendsofECCE/ECCE/issues/447) |
@@ -28,7 +27,7 @@ Already on main since 9.3.3: example sets Organic Chemistry and Spectroscopy, sh
 **Agreed order (2026-10-25).** Sizes: S small, M medium, L large. Each phase keeps one large item moving while small ones are done around it; new bugs from testing go into the next bug-swat.
 
 *For 9.4.0:*
-1. Running bug batches: IRC structures for ORCA examples and the TD-optimisation trace ([#535](https://github.com/FriendsofECCE/ECCE/issues/535), [#521](https://github.com/FriendsofECCE/ECCE/issues/521)); ECCE-QM constraints and TS search ([#500](https://github.com/FriendsofECCE/ECCE/issues/500), [#509](https://github.com/FriendsofECCE/ECCE/issues/509)); Density Map, MO Diagram text, small-screen panels ([#510](https://github.com/FriendsofECCE/ECCE/issues/510), [#532](https://github.com/FriendsofECCE/ECCE/issues/532), [#536](https://github.com/FriendsofECCE/ECCE/issues/536)) — M
+1. Running bug batches: IRC ECCE-QM constraints and TS search ([#500](https://github.com/FriendsofECCE/ECCE/issues/500), [#509](https://github.com/FriendsofECCE/ECCE/issues/509)); Density Map, MO Diagram text, small-screen panels ([#510](https://github.com/FriendsofECCE/ECCE/issues/510), [#532](https://github.com/FriendsofECCE/ECCE/issues/532), [#536](https://github.com/FriendsofECCE/ECCE/issues/536)) — M
 2. Spectroscopy set complete, with MOs ([#485](https://github.com/FriendsofECCE/ECCE/issues/485)) — M
 3. Spin density check; MO diagram of an atom with the density map — S
 4. Organic torsion scans (ethane, butane, N-methylacetamide) — S
