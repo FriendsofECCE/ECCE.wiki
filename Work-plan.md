@@ -6,10 +6,10 @@ order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
 work, not a schedule.
 
-**8.x** (`stable-8`, latest [v8.18.13](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.13))
+**8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
-## Done on main since 9.3.2 (for 9.4.0)
+## Done on main since 9.3.3 (for 9.4.0)
 
 ECCE-QM relaxed scans ([#450](https://github.com/FriendsofECCE/ECCE/issues/450)), transition-state search from one structure with frequencies after ([#452](https://github.com/FriendsofECCE/ECCE/issues/452), first stage) and the analytic closed-shell RHF Hessian ([#394](https://github.com/FriendsofECCE/ECCE/issues/394), first stage); TD-DFT options in the ORCA and Gaussian 16 editors, with UV-vis transitions labelled HOMO/LUMO and weighted ([#383](https://github.com/FriendsofECCE/ECCE/issues/383)); transition states from two calculations offered without a switch ([#419](https://github.com/FriendsofECCE/ECCE/issues/419)); a failed job keeps its output, status and progress ([#470](https://github.com/FriendsofECCE/ECCE/issues/470), [#467](https://github.com/FriendsofECCE/ECCE/issues/467)); MO diagram levels classified by their own overlap population ([#458](https://github.com/FriendsofECCE/ECCE/issues/458)); electron density and orbital contour maps on a plane ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)); the Calculation Editor reports constraints and scans for every run type ([#456](https://github.com/FriendsofECCE/ECCE/issues/456), [#461](https://github.com/FriendsofECCE/ECCE/issues/461)); the transition-state atom mapping no longer needs a Save ([#464](https://github.com/FriendsofECCE/ECCE/issues/464)), and TS Search warns about end points at another level or a straight path that cannot bend ([#468](https://github.com/FriendsofECCE/ECCE/issues/468)); GROMACS: structures wrapped into the compact cell, Progress plots, ensemble choice, time axis and running average on MD plots ([#476](https://github.com/FriendsofECCE/ECCE/issues/476), [#477](https://github.com/FriendsofECCE/ECCE/issues/477), [#478](https://github.com/FriendsofECCE/ECCE/issues/478), [#480](https://github.com/FriendsofECCE/ECCE/issues/480)); density map fixes and Help pages ([#472](https://github.com/FriendsofECCE/ECCE/issues/472)); Bond button ([#462](https://github.com/FriendsofECCE/ECCE/issues/462)); Select Solvent/Ions and styles on the selection ([#479](https://github.com/FriendsofECCE/ECCE/issues/479)); job start date and seconds ([#463](https://github.com/FriendsofECCE/ECCE/issues/463)).
 
@@ -47,6 +47,10 @@ Already on main since 9.3.3: example sets Organic Chemistry and Spectroscopy, sh
 
 Please claim an issue before starting; see
 [Working alongside others](https://github.com/FriendsofECCE/ECCE/blob/main/CONTRIBUTING.md#working-alongside-others).
+
+## Released: [9.3.3](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.3.3) and [8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)
+
+Bug fixes: a failed job keeps its output, status and progress ([#470](https://github.com/FriendsofECCE/ECCE/issues/470), [#467](https://github.com/FriendsofECCE/ECCE/issues/467)); GROMACS dodecahedral boxes shown wrapped into the compact cell ([#476](https://github.com/FriendsofECCE/ECCE/issues/476)), Progress plots for minimisation and dynamics ([#477](https://github.com/FriendsofECCE/ECCE/issues/477)); job start date kept on a monitor restart ([#463](https://github.com/FriendsofECCE/ECCE/issues/463)); Builder selections and styles ([#479](https://github.com/FriendsofECCE/ECCE/issues/479)); Gaussian 16 with PCM/CPCM keeps its properties for larger molecules ([#491](https://github.com/FriendsofECCE/ECCE/issues/491)); XML parse errors show line and column again. 8.18.14: a failed job keeps its output and status.
 
 ## Released: [9.3.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.3.2)
 
