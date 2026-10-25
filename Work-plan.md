@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-25 08:00 (9.4.0 in preparation).* This page lists what is being worked on now and Hand checks waiting to be done: [To test](To-test).
+*Last updated: 2026-10-25 10:00 (9.4.0 in preparation).* This page lists what is being worked on now and Hand checks waiting to be done: [To test](To-test).
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -17,7 +17,10 @@ ECCE-QM relaxed scans ([#450](https://github.com/FriendsofECCE/ECCE/issues/450))
 
 | What | Who | Branch | Issue |
 |---|---|---|---|
-| Spectroscopy set: the bridging-sulfate complex [(en)2Co(μ-OH)(μ-SO4)Co(en)2]3+ (ORCA, IR and Raman) | Andy / Claude | wip/a04-en-example | [#485](https://github.com/FriendsofECCE/ECCE/issues/485) |
+| Spectroscopy set complete: frequencies, Raman and MOs for every calculation (ORCA reruns on two machines), then the set rebuilt | Andy / Claude | wip/a04-en-example | [#485](https://github.com/FriendsofECCE/ECCE/issues/485) |
+| IRC structures for the ORCA examples; excited-state optimisation trace | Andy / Claude | wip/535-521 | [#535](https://github.com/FriendsofECCE/ECCE/issues/535), [#521](https://github.com/FriendsofECCE/ECCE/issues/521) |
+| ECCE-QM: constraints with optimise+frequencies; TS search mode following, exact start Hessian, trust radius | Andy / Claude | wip/500-509 | [#500](https://github.com/FriendsofECCE/ECCE/issues/500), [#509](https://github.com/FriendsofECCE/ECCE/issues/509) |
+| Organic set: relaxed torsion scans of ethane, butane and N-methylacetamide (ECCE-QM) | Andy / Claude | — | [#447](https://github.com/FriendsofECCE/ECCE/issues/447) |
 
 Already on main since 9.3.3: example sets Organic Chemistry and Spectroscopy, shipped already read in ([#447](https://github.com/FriendsofECCE/ECCE/issues/447), [#485](https://github.com/FriendsofECCE/ECCE/issues/485), [#448](https://github.com/FriendsofECCE/ECCE/issues/448)); vibration mode composition ([#486](https://github.com/FriendsofECCE/ECCE/issues/486), first stage); localised orbitals stay selected in the MOs panel ([#533](https://github.com/FriendsofECCE/ECCE/issues/533)); Relaxed Scan no longer listed for Gaussian 16 optimisations; fixed-size 3D viewer labels; ECCE-QM IRC run type, IRC Path row selection and Graph/Table choice ([#452](https://github.com/FriendsofECCE/ECCE/issues/452)); Å, Löwdin and Hückel written properly, units on viewer labels ([#539](https://github.com/FriendsofECCE/ECCE/issues/539)); Structure Library Polyoxometalates folder ([#405](https://github.com/FriendsofECCE/ECCE/issues/405)) ([#538](https://github.com/FriendsofECCE/ECCE/issues/538)).
 
