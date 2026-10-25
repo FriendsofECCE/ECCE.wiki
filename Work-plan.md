@@ -17,8 +17,7 @@ ECCE-QM relaxed scans ([#450](https://github.com/FriendsofECCE/ECCE/issues/450))
 
 | What | Who | Branch | Issue |
 |---|---|---|---|
-| Spectroscopy set complete: frequencies, Raman and MOs for every calculation (ORCA reruns on two machines), then the set rebuilt | Andy / Claude | wip/485-spectroscopy | [#485](https://github.com/FriendsofECCE/ECCE/issues/485) |
-| Radial distribution of orbitals and total density about an atom (new Orbitals panel) | Andy / Claude | wip/radial-distribution | — |
+| Line profile: orbital or density along a line through the molecule (or through an atom), plotted | Andy / Claude | wip/radial-distribution | — |
 | Organic set: relaxed torsion scans of ethane, butane and N-methylacetamide (ECCE-QM) | Andy / Claude | — | [#447](https://github.com/FriendsofECCE/ECCE/issues/447) |
 
 Already on main since 9.3.3: example sets Organic Chemistry and Spectroscopy, shipped already read in ([#447](https://github.com/FriendsofECCE/ECCE/issues/447), [#485](https://github.com/FriendsofECCE/ECCE/issues/485), [#448](https://github.com/FriendsofECCE/ECCE/issues/448)); vibration mode composition ([#486](https://github.com/FriendsofECCE/ECCE/issues/486), first stage); localised orbitals stay selected in the MOs panel ([#533](https://github.com/FriendsofECCE/ECCE/issues/533)); Relaxed Scan no longer listed for Gaussian 16 optimisations; fixed-size 3D viewer labels; ECCE-QM IRC run type, IRC Path row selection and Graph/Table choice ([#452](https://github.com/FriendsofECCE/ECCE/issues/452)); Å, Löwdin and Hückel written properly, units on viewer labels ([#539](https://github.com/FriendsofECCE/ECCE/issues/539)); Structure Library Polyoxometalates folder ([#405](https://github.com/FriendsofECCE/ECCE/issues/405)) ([#538](https://github.com/FriendsofECCE/ECCE/issues/538)).
@@ -27,13 +26,13 @@ Already on main since 9.3.3: example sets Organic Chemistry and Spectroscopy, sh
 
 *For 9.4.0:*
 1. Done on main: IRC structures for the ORCA examples and the TD trace (#535, #521), ECCE-QM constraints test and TS search (#500, #509), Density Map, MO Diagram text and small-screen panels (#510, #532, #536) — M
-2. Spectroscopy set complete, with MOs ([#485](https://github.com/FriendsofECCE/ECCE/issues/485)) — M
+2. Done on main: Spectroscopy set complete, with MOs ([#485](https://github.com/FriendsofECCE/ECCE/issues/485)) — M
 3. Spin density check; MO diagram of an atom with the density map — S
 4. Organic torsion scans (ethane, butane, N-methylacetamide) — S
 5. Example tests, MOPAC import and backfill ([#534](https://github.com/FriendsofECCE/ECCE/issues/534), [#531](https://github.com/FriendsofECCE/ECCE/issues/531), [#525](https://github.com/FriendsofECCE/ECCE/issues/525)) — S/M
 6. Editor and launch messages ([#502](https://github.com/FriendsofECCE/ECCE/issues/502), [#503](https://github.com/FriendsofECCE/ECCE/issues/503), [#519](https://github.com/FriendsofECCE/ECCE/issues/519), [#527](https://github.com/FriendsofECCE/ECCE/issues/527)); GROMACS rerun viewer ([#528](https://github.com/FriendsofECCE/ECCE/issues/528)); CalcFC for Gaussian 16 ([#537](https://github.com/FriendsofECCE/ECCE/issues/537)) — S each
 7. Notes row ([#461](https://github.com/FriendsofECCE/ECCE/issues/461)); gradient plot in Progress ([#530](https://github.com/FriendsofECCE/ECCE/issues/530)) — S each
-8. Radial distribution of orbitals — M
+8. Line profile of orbitals and density along a line — M
 9. Hybrids: pick an atom, see its localised orbitals ([#533](https://github.com/FriendsofECCE/ECCE/issues/533)) — M
 10. Organic set in ECCE-QM: benzene, Diels–Alder, SN2, SN1, E1, E2 ([#447](https://github.com/FriendsofECCE/ECCE/issues/447)) — L, mostly computing
 11. IRC Runtype Details and play controls ([#452](https://github.com/FriendsofECCE/ECCE/issues/452)) — M
