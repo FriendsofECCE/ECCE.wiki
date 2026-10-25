@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-25 10:30 (9.4.0 in preparation).* This page lists what is being worked on now and Hand checks waiting to be done: [To test](To-test).
+*Last updated: 2026-10-25 13:40 (9.4.0 in preparation).* This page lists what is being worked on now and Hand checks waiting to be done: [To test](To-test).
 the order of what comes next. It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -17,25 +17,26 @@ ECCE-QM relaxed scans ([#450](https://github.com/FriendsofECCE/ECCE/issues/450))
 
 | What | Who | Branch | Issue |
 |---|---|---|---|
-| Organic set: relaxed torsion scans of ethane, butane and N-methylacetamide (ECCE-QM) | Andy / Claude | — | [#447](https://github.com/FriendsofECCE/ECCE/issues/447) |
+| Calculation Editor Notes row; gradient plot in Progress | Claude | `wip/461-530` | [#461](https://github.com/FriendsofECCE/ECCE/issues/461), [#530](https://github.com/FriendsofECCE/ECCE/issues/530) |
+| Editor and launch messages | Claude | `wip/502-527` | [#502](https://github.com/FriendsofECCE/ECCE/issues/502), [#503](https://github.com/FriendsofECCE/ECCE/issues/503), [#519](https://github.com/FriendsofECCE/ECCE/issues/519), [#527](https://github.com/FriendsofECCE/ECCE/issues/527) |
 
 Already on main since 9.3.3: example sets Organic Chemistry and Spectroscopy, shipped already read in ([#447](https://github.com/FriendsofECCE/ECCE/issues/447), [#485](https://github.com/FriendsofECCE/ECCE/issues/485), [#448](https://github.com/FriendsofECCE/ECCE/issues/448)); vibration mode composition ([#486](https://github.com/FriendsofECCE/ECCE/issues/486), first stage); localised orbitals stay selected in the MOs panel ([#533](https://github.com/FriendsofECCE/ECCE/issues/533)); Relaxed Scan no longer listed for Gaussian 16 optimisations; fixed-size 3D viewer labels; ECCE-QM IRC run type, IRC Path row selection and Graph/Table choice ([#452](https://github.com/FriendsofECCE/ECCE/issues/452)); Å, Löwdin and Hückel written properly, units on viewer labels ([#539](https://github.com/FriendsofECCE/ECCE/issues/539)); Structure Library Polyoxometalates folder ([#405](https://github.com/FriendsofECCE/ECCE/issues/405)) ([#538](https://github.com/FriendsofECCE/ECCE/issues/538)).
 
 **Agreed order (2026-10-25).** Sizes: S small, M medium, L large. Each phase keeps one large item moving while small ones are done around it; new bugs from testing go into the next bug-swat.
 
-*For 9.4.0:*
+*For 9.4.0 (order of 2026-10-25 13:30):*
 1. Done on main: IRC structures for the ORCA examples and the TD trace (#535, #521), ECCE-QM constraints test and TS search (#500, #509), Density Map, MO Diagram text and small-screen panels (#510, #532, #536) — M
 2. Done on main: Spectroscopy set complete, with MOs ([#485](https://github.com/FriendsofECCE/ECCE/issues/485)) — M
-3. Spin density check; MO diagram of an atom with the density map — S
-4. Organic torsion scans (ethane, butane, N-methylacetamide) — S
-5. Done on main: example tests, MOPAC import and backfill ([#534](https://github.com/FriendsofECCE/ECCE/issues/534), [#531](https://github.com/FriendsofECCE/ECCE/issues/531), [#525](https://github.com/FriendsofECCE/ECCE/issues/525)) — S/M
+3. Done on main: example tests, MOPAC import and backfill ([#534](https://github.com/FriendsofECCE/ECCE/issues/534), [#531](https://github.com/FriendsofECCE/ECCE/issues/531), [#525](https://github.com/FriendsofECCE/ECCE/issues/525)) — S/M
+4. Done on main: Density Profile — orbitals and density along a line or around an atom — M
+5. Notes row ([#461](https://github.com/FriendsofECCE/ECCE/issues/461)); gradient plot in Progress ([#530](https://github.com/FriendsofECCE/ECCE/issues/530)) — S each
 6. Editor and launch messages ([#502](https://github.com/FriendsofECCE/ECCE/issues/502), [#503](https://github.com/FriendsofECCE/ECCE/issues/503), [#519](https://github.com/FriendsofECCE/ECCE/issues/519), [#527](https://github.com/FriendsofECCE/ECCE/issues/527)); GROMACS rerun viewer ([#528](https://github.com/FriendsofECCE/ECCE/issues/528)); CalcFC for Gaussian 16 ([#537](https://github.com/FriendsofECCE/ECCE/issues/537)) — S each
-7. Notes row ([#461](https://github.com/FriendsofECCE/ECCE/issues/461)); gradient plot in Progress ([#530](https://github.com/FriendsofECCE/ECCE/issues/530)) — S each
-8. Done on main: Density Profile — orbitals and density along a line or around an atom — M
-9. Hybrids: pick an atom, see its localised orbitals ([#533](https://github.com/FriendsofECCE/ECCE/issues/533)) — M
-10. Organic set in ECCE-QM: benzene, Diels–Alder, SN2, SN1, E1, E2 ([#447](https://github.com/FriendsofECCE/ECCE/issues/447)) — L, mostly computing
-11. IRC Runtype Details and play controls ([#452](https://github.com/FriendsofECCE/ECCE/issues/452)) — M
-12. Windows start-up and installer ([#522](https://github.com/FriendsofECCE/ECCE/issues/522), [#444](https://github.com/FriendsofECCE/ECCE/issues/444), [#431](https://github.com/FriendsofECCE/ECCE/issues/431)) — M
+7. Hybrids: pick an atom, see its localised orbitals ([#533](https://github.com/FriendsofECCE/ECCE/issues/533)) — M
+8. Spin density check; MO diagram of an atom with the density map — S
+9. IRC Runtype Details and play controls ([#452](https://github.com/FriendsofECCE/ECCE/issues/452)) — M
+10. Windows start-up and installer ([#522](https://github.com/FriendsofECCE/ECCE/issues/522), [#444](https://github.com/FriendsofECCE/ECCE/issues/444), [#431](https://github.com/FriendsofECCE/ECCE/issues/431)) — M
+11. Organic torsion scans (ethane, butane, N-methylacetamide) — S
+12. Organic set in ECCE-QM: benzene, Diels–Alder, SN2, SN1, E1, E2 ([#447](https://github.com/FriendsofECCE/ECCE/issues/447)) — L, mostly computing
 13. Release 9.4.0
 
 *After 9.4.0:* electric field switch in GROMACS Dynamics ([#484](https://github.com/FriendsofECCE/ECCE/issues/484), first part) — S; GROMACS on GPUs ([#526](https://github.com/FriendsofECCE/ECCE/issues/526)) — M; examples fetched on demand — M; docking ([#455](https://github.com/FriendsofECCE/ECCE/issues/455)) with small-molecule topologies ([#540](https://github.com/FriendsofECCE/ECCE/issues/540)) — L; drop-in code support: a code added or removed by installing a folder (code packs, [#475](https://github.com/FriendsofECCE/ECCE/issues/475)) — L; Structure Library search, periodic folder, ice cell ([#405](https://github.com/FriendsofECCE/ECCE/issues/405)) — M; MD teaching examples (speed and displacement plots, Ar/He, water vs chains, ice to steam, NaCl dissolving) — L; vibrational composition as a proper PED ([#486](https://github.com/FriendsofECCE/ECCE/issues/486)) — L; smooth rotation for large systems ([#420](https://github.com/FriendsofECCE/ECCE/issues/420)) — M/L; General Chemistry example set and teaching material — L; TD-DFT difference densities, thermodynamics and kinetics examples — L; transport analysis for applied fields ([#484](https://github.com/FriendsofECCE/ECCE/issues/484), second part) — L.
