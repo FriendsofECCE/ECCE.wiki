@@ -18,7 +18,6 @@ ECCE-QM relaxed scans ([#450](https://github.com/FriendsofECCE/ECCE/issues/450))
 | What | Who | Branch | Issue |
 |---|---|---|---|
 | Spectroscopy set: the bridging-sulfate complex [(en)2Co(μ-OH)(μ-SO4)Co(en)2]3+ (ORCA, IR and Raman) | Andy / Claude | wip/a04-en-example | [#485](https://github.com/FriendsofECCE/ECCE/issues/485) |
-| MOs panel: table order, label columns, header, layout for localised orbitals | Andy / Claude | wip/533-mo-table | [#533](https://github.com/FriendsofECCE/ECCE/issues/533) |
 
 Already on main since 9.3.3: example sets Organic Chemistry and Spectroscopy, shipped already read in ([#447](https://github.com/FriendsofECCE/ECCE/issues/447), [#485](https://github.com/FriendsofECCE/ECCE/issues/485), [#448](https://github.com/FriendsofECCE/ECCE/issues/448)); vibration mode composition ([#486](https://github.com/FriendsofECCE/ECCE/issues/486), first stage); localised orbitals stay selected in the MOs panel ([#533](https://github.com/FriendsofECCE/ECCE/issues/533)); Relaxed Scan no longer listed for Gaussian 16 optimisations; fixed-size 3D viewer labels; ECCE-QM IRC run type, IRC Path row selection and Graph/Table choice ([#452](https://github.com/FriendsofECCE/ECCE/issues/452)); Å, Löwdin and Hückel written properly, units on viewer labels ([#539](https://github.com/FriendsofECCE/ECCE/issues/539)); Structure Library Polyoxometalates folder ([#405](https://github.com/FriendsofECCE/ECCE/issues/405)) ([#538](https://github.com/FriendsofECCE/ECCE/issues/538)).
 
