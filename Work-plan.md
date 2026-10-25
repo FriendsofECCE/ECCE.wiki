@@ -25,7 +25,7 @@ Already on main since 9.3.3: example sets Organic Chemistry and Spectroscopy, sh
 **Agreed order (2026-10-25).** Sizes: S small, M medium, L large. Each phase keeps one large item moving while small ones are done around it; new bugs from testing go into the next bug-swat.
 
 *For 9.4.0:*
-1. Running bug batches: IRC Density Map, MO Diagram text, small-screen panels ([#510](https://github.com/FriendsofECCE/ECCE/issues/510), [#532](https://github.com/FriendsofECCE/ECCE/issues/532), [#536](https://github.com/FriendsofECCE/ECCE/issues/536)) — M
+1. Done on main: IRC structures for the ORCA examples and the TD trace (#535, #521), ECCE-QM constraints test and TS search (#500, #509), Density Map, MO Diagram text and small-screen panels (#510, #532, #536) — M
 2. Spectroscopy set complete, with MOs ([#485](https://github.com/FriendsofECCE/ECCE/issues/485)) — M
 3. Spin density check; MO diagram of an atom with the density map — S
 4. Organic torsion scans (ethane, butane, N-methylacetamide) — S
