@@ -11,26 +11,28 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 ## Done on main since 9.4.0
 
-Nothing yet.
+- ECCE-QM solvation for optimisations, frequencies, TS, IRC and scans: analytic CPCM gradients ([#317](https://github.com/FriendsofECCE/ECCE/issues/317))
 
 ## In progress now (updated 2026-10-26)
 
 | What | Who | Branch | Issue |
 |---|---|---|---|
-| ECCE-QM solvation for optimisations and frequencies: analytic CPCM gradients | Claude (agent) | wip/317-cpcm-grad | [#317](https://github.com/FriendsofECCE/ECCE/issues/317) |
+| Example sets: reopening or upgrading a set adds its new topics and examples | Claude (agent) | wip/571-example-topup | [#571](https://github.com/FriendsofECCE/ECCE/issues/571) |
+| Atom orbital names for open-shell atoms (F: 2p, not 3p) | Claude | wip/572-atom-names | [#572](https://github.com/FriendsofECCE/ECCE/issues/572) |
 
 **Agreed order (2026-10-25).** Sizes: S small, M medium, L large. Each phase keeps one large item moving while small ones are done around it; new bugs from testing go into the next bug-swat.
 
 *For 9.5.0 and after, in order (2026-10-26), one item at a time:*
-1. ECCE-QM solvation for optimisations and frequencies: analytic CPCM gradients ([#317](https://github.com/FriendsofECCE/ECCE/issues/317)) — M
+1. 9.4.1 fixes from the 9.4.0 install test: example sets top up ([#571](https://github.com/FriendsofECCE/ECCE/issues/571)), atom orbital names ([#572](https://github.com/FriendsofECCE/ECCE/issues/572)), MO Diagram line visibility ([#574](https://github.com/FriendsofECCE/ECCE/issues/574)), MD examples: Ar not drawn, frame selection ([#560](https://github.com/FriendsofECCE/ECCE/issues/560)); then release screenshots retaken — S each
 2. Density Map, MO Diagram, MOs and Density Profile follow the selected scan/IRC point (orbitals stored per point) ([#549](https://github.com/FriendsofECCE/ECCE/issues/549)) — M
-3. Bug fixes: General Chemistry MD examples ([#560](https://github.com/FriendsofECCE/ECCE/issues/560)), NaCl dissolving redone ([#561](https://github.com/FriendsofECCE/ECCE/issues/561)), slow import of long MD logs ([#545](https://github.com/FriendsofECCE/ECCE/issues/545)), Compare spectra ([#562](https://github.com/FriendsofECCE/ECCE/issues/562)), MO Diagram label overprint ([#542](https://github.com/FriendsofECCE/ECCE/issues/542)), NWChem import with a library basis ([#567](https://github.com/FriendsofECCE/ECCE/issues/567)), ECCE-QM LiF gradient ([#568](https://github.com/FriendsofECCE/ECCE/issues/568)) — S each; spring QM lab run through in ECCE with Gaussian 16 and ORCA ([#564](https://github.com/FriendsofECCE/ECCE/issues/564)) — M
-4. Renderer-aware viewer: software OpenGL detected and drawn safely, smooth fixed-size labels on hardware renderers ([#566](https://github.com/FriendsofECCE/ECCE/issues/566)) — M
-5. Several allocations on one compute machine ([#541](https://github.com/FriendsofECCE/ECCE/issues/541)) — M
-6. ECCE-QM: range-separated hybrid functionals ([#563](https://github.com/FriendsofECCE/ECCE/issues/563)); hybrids — pick an atom, see its localised orbitals ([#533](https://github.com/FriendsofECCE/ECCE/issues/533)) — M each
-7. MD: radial distribution functions and coordination numbers ([#483](https://github.com/FriendsofECCE/ECCE/issues/483)), then topologies for small molecules ([#540](https://github.com/FriendsofECCE/ECCE/issues/540)), boxes of molecules and ice ([#543](https://github.com/FriendsofECCE/ECCE/issues/543)), GROMACS on GPUs ([#526](https://github.com/FriendsofECCE/ECCE/issues/526)), umbrella sampling — M each
-8. Organic set in ECCE-QM: benzene, Diels–Alder, SN2, SN1, E1, E2 ([#447](https://github.com/FriendsofECCE/ECCE/issues/447), [#449](https://github.com/FriendsofECCE/ECCE/issues/449)) — L, mostly computing
-9. Example sets as a separate package; the client ships only Getting Started ([#569](https://github.com/FriendsofECCE/ECCE/issues/569)) — M
+3. General Chemistry: Compare Energies and the ionisation energy topic ([#573](https://github.com/FriendsofECCE/ECCE/issues/573)), Resonance structures topic ([#577](https://github.com/FriendsofECCE/ECCE/issues/577)), dipole arrow from pole to pole ([#578](https://github.com/FriendsofECCE/ECCE/issues/578)), bond orders ([#576](https://github.com/FriendsofECCE/ECCE/issues/576)), open-shell localised orbitals ([#575](https://github.com/FriendsofECCE/ECCE/issues/575)), MD playback speed ([#570](https://github.com/FriendsofECCE/ECCE/issues/570)) — S–M each
+4. Bug fixes: General Chemistry MD examples ([#560](https://github.com/FriendsofECCE/ECCE/issues/560)), NaCl dissolving redone ([#561](https://github.com/FriendsofECCE/ECCE/issues/561)), slow import of long MD logs ([#545](https://github.com/FriendsofECCE/ECCE/issues/545)), Compare spectra ([#562](https://github.com/FriendsofECCE/ECCE/issues/562)), MO Diagram label overprint ([#542](https://github.com/FriendsofECCE/ECCE/issues/542)), NWChem import with a library basis ([#567](https://github.com/FriendsofECCE/ECCE/issues/567)), ECCE-QM LiF gradient ([#568](https://github.com/FriendsofECCE/ECCE/issues/568)) — S each; spring QM lab run through in ECCE with Gaussian 16 and ORCA ([#564](https://github.com/FriendsofECCE/ECCE/issues/564)) — M
+5. Renderer-aware viewer: software OpenGL detected and drawn safely, smooth fixed-size labels on hardware renderers ([#566](https://github.com/FriendsofECCE/ECCE/issues/566)) — M
+6. Several allocations on one compute machine ([#541](https://github.com/FriendsofECCE/ECCE/issues/541)) — M
+7. ECCE-QM: range-separated hybrid functionals ([#563](https://github.com/FriendsofECCE/ECCE/issues/563)); hybrids — pick an atom, see its localised orbitals ([#533](https://github.com/FriendsofECCE/ECCE/issues/533)) — M each
+8. MD: radial distribution functions and coordination numbers ([#483](https://github.com/FriendsofECCE/ECCE/issues/483)), then topologies for small molecules ([#540](https://github.com/FriendsofECCE/ECCE/issues/540)), boxes of molecules and ice ([#543](https://github.com/FriendsofECCE/ECCE/issues/543)), GROMACS on GPUs ([#526](https://github.com/FriendsofECCE/ECCE/issues/526)), umbrella sampling — M each
+9. Organic set in ECCE-QM: benzene, Diels–Alder, SN2, SN1, E1, E2 ([#447](https://github.com/FriendsofECCE/ECCE/issues/447), [#449](https://github.com/FriendsofECCE/ECCE/issues/449)) — L, mostly computing
+10. Example sets as a separate package; the client ships only Getting Started ([#569](https://github.com/FriendsofECCE/ECCE/issues/569)) — M
 
 *Later:* natural transition orbitals, CIS/TD-DFT in ECCE-QM ([#454](https://github.com/FriendsofECCE/ECCE/issues/454)), full CI and MP2 for small molecules, Slater-type orbitals for atoms, D3(BJ) ([#453](https://github.com/FriendsofECCE/ECCE/issues/453)), Computational showcase set, rate constants ([#330](https://github.com/FriendsofECCE/ECCE/issues/330)), Windows: one connection per compute machine ([#546](https://github.com/FriendsofECCE/ECCE/issues/546)), GROMACS rerun viewer ([#528](https://github.com/FriendsofECCE/ECCE/issues/528)), electric fields ([#484](https://github.com/FriendsofECCE/ECCE/issues/484)), docking ([#455](https://github.com/FriendsofECCE/ECCE/issues/455)), code packs ([#475](https://github.com/FriendsofECCE/ECCE/issues/475)), Structure Library ([#405](https://github.com/FriendsofECCE/ECCE/issues/405)), vibrational PED ([#486](https://github.com/FriendsofECCE/ECCE/issues/486)), smooth rotation for large systems ([#420](https://github.com/FriendsofECCE/ECCE/issues/420)).
 
