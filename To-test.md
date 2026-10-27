@@ -23,3 +23,9 @@ screenshot if something looks wrong.
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
 | Panel out of the Viewer | Viewer on any example with a plot (e.g. Vibrations): drag the panel's title bar out of the window; then Tools > Dock Floating Panels | The panel becomes its own window and can be resized; Dock Floating Panels puts it back | — | 9.4.1 |
+
+## macOS
+
+| Check | How to test | What to look for | Issue | In build |
+|---|---|---|---|---|
+| Panel out of the Viewer | Viewer on any example with a plot (e.g. Vibrations): drag the panel's title bar out of the window; then Tools > Dock Floating Panels | The panel becomes its own window and can be resized; Dock Floating Panels puts it back | — | 9.4.1 |
