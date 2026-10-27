@@ -15,7 +15,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 ## In progress now (updated 2026-10-27)
 
-#599 (one login after a dropped connection): root-cause analysis first (ssh code).
+#599 (one login after a dropped connection): cause found (VPN drop, per-process failure memory, timeout fallback); agent implementing.
 
 **Agreed order (2026-10-25).** Sizes: S small, M medium, L large. Each phase keeps one large item moving while small ones are done around it; new bugs from testing go into the next bug-swat.
 
