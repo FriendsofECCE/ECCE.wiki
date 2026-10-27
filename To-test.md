@@ -1,4 +1,4 @@
-*Last updated: 2026-10-27 16:20 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-10-27 19:55 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -17,6 +17,11 @@ screenshot if something looks wrong.
 | Ar drawn, water whole | Delete Examples/General_Chemistry, File > Open Example Calculations > General Chemistry, wait for the import to finish; open ar-gas, then water-spce | Argon atoms visible (pale, white); water molecules whole, no bonds across the box | [#560](https://github.com/FriendsofECCE/ECCE/issues/560) | deb 128310c8 (10-27 13:35) |
 | Queued job: updated | Launch a job that waits in the Kebnekaise queue (or Reconnect a queued one with this build); select it in the Organizer | The Progress box shows 'Queued since …', the job id and 'updated n s ago', which goes back to a few seconds about once a minute | [#606](https://github.com/FriendsofECCE/ECCE/issues/606) | 1678bf87 |
 | Hessian assembly line | ORCA Opt+Freq with analytic frequencies; watch the Progress box while it assembles the Hessian | 'analytic Hessian, n of n perturbations · assembling the Hessian', nothing after it | — | 7b90f6b8 |
+| ORCA opt not converged | ORCA Opt with a small cycle limit (e.g. %geom MaxIter 3 end in the input), Launch | Ends Unsuccessful; summary reason quotes 'The optimization did not converge' | [#614](https://github.com/FriendsofECCE/ECCE/issues/614) | d1c18d47 |
+| scancel on the cluster | Launch to Kebnekaise, then scancel the job on the cluster while it is pending | Within a minute or so the calculation shows Killed, reason 'cancelled on …'; Reconnect not needed | [#636](https://github.com/FriendsofECCE/ECCE/issues/636) | ef9daa18 |
+| Launch on another machine | Select several calculations set up for Kebnekaise, Run Mgmt > Launch Selected, Launch on: radium | Changed column lists queue/cores/time changes; after Launch the calculations show radium as their machine | — | bfaa93cb |
+| Frequency counts | Any ORCA, Gaussian 16, NWChem or MOPAC Opt+Freq that finished | Progress box / summary: 'n real, m imaginary'; next to converged, the imaginary count, red when not 0 for a minimum | [#611](https://github.com/FriendsofECCE/ECCE/issues/611) | 2fe4ca58 |
+| macOS GROMACS examples | Mac with a dmg from 85c44ab5 or later: delete Examples/General_Chemistry, reopen the set, open ar-liquid | Atoms drawn, Geometry Trace and MD analysis present | [#630](https://github.com/FriendsofECCE/ECCE/issues/630) | 85c44ab5 |
 | Density Profile pick on a cluster | 01_Nb10O28Li_5m_s1_orca_optfreq: Density Profile, click one atom, then a second | No freeze: the first click sets the line's first atom, the second draws the line | [#629](https://github.com/FriendsofECCE/ECCE/issues/629) | deb 128310c8 (10-27 13:35) |
 | Density Profile pick on an atom | Any single atom or diatomic (e.g. General Chemistry atoms): Density Profile, click an atom | Opens the profile around that atom, as before | [#629](https://github.com/FriendsofECCE/ECCE/issues/629) | deb 128310c8 (10-27 13:35) |
 
