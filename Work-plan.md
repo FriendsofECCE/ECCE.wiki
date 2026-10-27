@@ -15,7 +15,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 ## In progress now (updated 2026-10-27)
 
-Nothing is running; next is item 1 below.
+#606 (queued jobs in the Progress box): agent working on it.
 
 **Agreed order (2026-10-25).** Sizes: S small, M medium, L large. Each phase keeps one large item moving while small ones are done around it; new bugs from testing go into the next bug-swat.
 
