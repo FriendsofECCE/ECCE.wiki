@@ -1,4 +1,4 @@
-*Last updated: 2026-10-27 21:50 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-10-27 22:55 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -19,6 +19,9 @@ screenshot if something looks wrong.
 | Hessian assembly line | ORCA Opt+Freq with analytic frequencies; watch the Progress box while it assembles the Hessian | 'analytic Hessian, n of n perturbations · assembling the Hessian', nothing after it | — | 7b90f6b8 |
 | ORCA opt not converged | ORCA Opt with a small cycle limit (e.g. %geom MaxIter 3 end in the input), Launch | Ends Unsuccessful; summary reason quotes 'The optimization did not converge' | [#614](https://github.com/FriendsofECCE/ECCE/issues/614) | d1c18d47 |
 | Remote Browse | Register Machines, a remote machine (e.g. NerdEgg), Codes tab: Browse next to a program path | A chooser lists that machine's folders (Up, path box, double-click a folder to enter, a file to choose); the chosen path lands in the Program box. On localhost Browse still opens the normal file dialog | — | c359e84a |
+| Return in message boxes | File > Exit (Quit ECCE dialog), press Return | Return quits (the highlighted button), it does not cancel | [#634](https://github.com/FriendsofECCE/ECCE/issues/634) | 4166259a |
+| Launch Selected, new machine | With the Organizer open, register a new machine in Register Machines; select calculations, File > Launch Selected, Launch on the new machine | No 'not registered here'; the calculations are planned for it | [#588](https://github.com/FriendsofECCE/ECCE/issues/588) | 28a01239 |
+| CP2K 2023 optimisation progress | Select a running (or Reconnect a) CP2K 2023 geometry optimisation, e.g. nbomat/03_SOMS_…_opt | The Progress box shows the optimisation step, energy, max/RMS gradient and step against their limits, with the force plot | — | ed799a93 |
 | scancel on the cluster | Launch to Kebnekaise, then scancel the job on the cluster while it is pending | Within a minute or so the calculation shows Killed, reason 'cancelled on …'; Reconnect not needed | [#636](https://github.com/FriendsofECCE/ECCE/issues/636) | ef9daa18 |
 | Launch on another machine | Select several calculations set up for Kebnekaise, Run Mgmt > Launch Selected, Launch on: radium | Changed column lists queue/cores/time changes; after Launch the calculations show radium as their machine | — | bfaa93cb |
 | Frequency counts | Any ORCA, Gaussian 16, NWChem or MOPAC Opt+Freq that finished | Progress box / summary: 'n real, m imaginary'; next to converged, the imaginary count, red when not 0 for a minimum | [#611](https://github.com/FriendsofECCE/ECCE/issues/611) | 2fe4ca58 |
