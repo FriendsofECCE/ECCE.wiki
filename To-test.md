@@ -1,4 +1,4 @@
-*Last updated: 2026-10-27 19:55 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-10-27 21:50 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -18,6 +18,7 @@ screenshot if something looks wrong.
 | Queued job: updated | Launch a job that waits in the Kebnekaise queue (or Reconnect a queued one with this build); select it in the Organizer | The Progress box shows 'Queued since …', the job id and 'updated n s ago', which goes back to a few seconds about once a minute | [#606](https://github.com/FriendsofECCE/ECCE/issues/606) | 1678bf87 |
 | Hessian assembly line | ORCA Opt+Freq with analytic frequencies; watch the Progress box while it assembles the Hessian | 'analytic Hessian, n of n perturbations · assembling the Hessian', nothing after it | — | 7b90f6b8 |
 | ORCA opt not converged | ORCA Opt with a small cycle limit (e.g. %geom MaxIter 3 end in the input), Launch | Ends Unsuccessful; summary reason quotes 'The optimization did not converge' | [#614](https://github.com/FriendsofECCE/ECCE/issues/614) | d1c18d47 |
+| Remote Browse | Register Machines, a remote machine (e.g. NerdEgg), Codes tab: Browse next to a program path | A chooser lists that machine's folders (Up, path box, double-click a folder to enter, a file to choose); the chosen path lands in the Program box. On localhost Browse still opens the normal file dialog | — | c359e84a |
 | scancel on the cluster | Launch to Kebnekaise, then scancel the job on the cluster while it is pending | Within a minute or so the calculation shows Killed, reason 'cancelled on …'; Reconnect not needed | [#636](https://github.com/FriendsofECCE/ECCE/issues/636) | ef9daa18 |
 | Launch on another machine | Select several calculations set up for Kebnekaise, Run Mgmt > Launch Selected, Launch on: radium | Changed column lists queue/cores/time changes; after Launch the calculations show radium as their machine | — | bfaa93cb |
 | Frequency counts | Any ORCA, Gaussian 16, NWChem or MOPAC Opt+Freq that finished | Progress box / summary: 'n real, m imaginary'; next to converged, the imaginary count, red when not 0 for a minimum | [#611](https://github.com/FriendsofECCE/ECCE/issues/611) | 2fe4ca58 |
