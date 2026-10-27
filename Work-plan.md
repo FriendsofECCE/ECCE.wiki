@@ -16,7 +16,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 - The queue system's error file in Outputs ([#594](https://github.com/FriendsofECCE/ECCE/issues/594))
 - Reconnect Selected ([#601](https://github.com/FriendsofECCE/ECCE/issues/601))
 
-## In progress now (updated 2026-10-27)
+## In progress now (updated 2026-10-27 09:35 CET)
 
 Findings from the 9.4.1 hand checks ([#611](https://github.com/FriendsofECCE/ECCE/issues/611)): agent on spin density tables, MO composition box, Compare Energies order, right-click Reconnect Selected; then selection boxes, XC in the summary, frequency progress.
 
