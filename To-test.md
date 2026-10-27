@@ -1,4 +1,4 @@
-*Last updated: 2026-10-27 02:00.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-10-27 16:20 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -15,6 +15,8 @@ screenshot if something looks wrong.
 | Allocation profiles | Launcher, machine KebnekaiseX: Save as profile… (e.g. Project, with the hpc2n2026-351 account); then switch Profile (moving to Register Machines, #541 reopened) | Fields fill from the chosen profile; Default keeps your old values; a launched calculation reopens on its own profile | [#541](https://github.com/FriendsofECCE/ECCE/issues/541) | deb 1f4fd35d (10-27 12:50) |
 | Allocation left | Summary of a running Kebnekaise calculation (with the ssh connection open) | Launch Info shows Allocation: <account> and Left: … % of … CPU-h/month used (past 30 days) (checked hh:mm) | [#613](https://github.com/FriendsofECCE/ECCE/issues/613) | deb 1f4fd35d (10-27 12:50) |
 | Ar drawn, water whole | Delete Examples/General_Chemistry, File > Open Example Calculations > General Chemistry, wait for the import to finish; open ar-gas, then water-spce | Argon atoms visible (pale, white); water molecules whole, no bonds across the box | [#560](https://github.com/FriendsofECCE/ECCE/issues/560) | deb 128310c8 (10-27 13:35) |
+| Queued job: updated | Launch a job that waits in the Kebnekaise queue (or Reconnect a queued one with this build); select it in the Organizer | The Progress box shows 'Queued since …', the job id and 'updated n s ago', which goes back to a few seconds about once a minute | [#606](https://github.com/FriendsofECCE/ECCE/issues/606) | 1678bf87 |
+| Hessian assembly line | ORCA Opt+Freq with analytic frequencies; watch the Progress box while it assembles the Hessian | 'analytic Hessian, n of n perturbations · assembling the Hessian', nothing after it | — | 7b90f6b8 |
 | Density Profile pick on a cluster | 01_Nb10O28Li_5m_s1_orca_optfreq: Density Profile, click one atom, then a second | No freeze: the first click sets the line's first atom, the second draws the line | [#629](https://github.com/FriendsofECCE/ECCE/issues/629) | deb 128310c8 (10-27 13:35) |
 | Density Profile pick on an atom | Any single atom or diatomic (e.g. General Chemistry atoms): Density Profile, click an atom | Opens the profile around that atom, as before | [#629](https://github.com/FriendsofECCE/ECCE/issues/629) | deb 128310c8 (10-27 13:35) |
 
