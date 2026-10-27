@@ -12,10 +12,8 @@ screenshot if something looks wrong.
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
 | GROMACS launch messages | GROMACS Dynamics: Dynamics tab, constant pressure on, pressure relaxation time 0.5 ps; Run settings, barostat interval 100; time step 2 fs (the default). Launch | The launch check stops on grompp's warning; the message says 'Dynamics tab, pressure relaxation time (tau-p)' and 'Run settings, barostat interval (nstpcouple)' instead of bare .mdp keys, and suggests a larger relaxation time | [#527](https://github.com/FriendsofECCE/ECCE/issues/527) | 169c1982 |
-| Compare between gas runs | Examples/General_Chemistry/Gases,_liquids_and_solids/he-gas/dynamics: Speed Distribution, Compare… (then Displacement) | ar-gas is offered and its curve is added; the same from ar-gas | [#560](https://github.com/FriendsofECCE/ECCE/issues/560) | deb 1f4fd35d (10-27 12:50) |
 | Allocation profiles | Launcher, machine KebnekaiseX: Save as profile… (e.g. Project, with the hpc2n2026-351 account); then switch Profile (moving to Register Machines, #541 reopened) | Fields fill from the chosen profile; Default keeps your old values; a launched calculation reopens on its own profile | [#541](https://github.com/FriendsofECCE/ECCE/issues/541) | deb 1f4fd35d (10-27 12:50) |
 | Allocation left | Summary of a running Kebnekaise calculation (with the ssh connection open) | Launch Info shows Allocation: <account> and Left: … % of … CPU-h/month used (past 30 days) (checked hh:mm) | [#613](https://github.com/FriendsofECCE/ECCE/issues/613) | deb 1f4fd35d (10-27 12:50) |
-| Reconnect without a second password | Restart ECCE while Kebnekaise jobs run; then select them and Reconnect Selected | One password at most; no job turns Failed; a job whose old monitor is slow shows 'previous monitor still running' | [#601](https://github.com/FriendsofECCE/ECCE/issues/601) | deb 1f4fd35d (10-27 12:50) |
 
 ## Windows
 
