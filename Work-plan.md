@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-27 19:55 CET.* This page lists what is being worked on now and
+*Last updated: 2026-10-27 22:05 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -24,10 +24,14 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 - Launch Selected: Launch on another machine and profile, with the changes listed per calculation
 - Real/imaginary mode counts after frequencies for ORCA, Gaussian 16, NWChem and MOPAC; XC functional in the summary; boxes for selection descriptions ([#611](https://github.com/FriendsofECCE/ECCE/issues/611))
 - MO Diagram Löwdin step fast on large clusters; spin density tables; imaginary modes in red; charges panel headings
+- Not-converged runs also for MOPAC (cycle limit) and Quantum ESPRESSO (SCF, relax) ([#614](https://github.com/FriendsofECCE/ECCE/issues/614)); ECCE-QM Hessian progress ([#611](https://github.com/FriendsofECCE/ECCE/issues/611))
+- Compare Energies: sums with coefficients on each side, E/E+ZPE/H/G, solvation label and checks ([#612](https://github.com/FriendsofECCE/ECCE/issues/612))
+- Register Machines: Browse on another machine lists that machine's files
+- Gateway-started apps get the login through a socketpair (PR [#637](https://github.com/FriendsofECCE/ECCE/pull/637))
 
-## In progress now (updated 2026-10-27 19:55 CET)
+## In progress now (updated 2026-10-27 22:05 CET)
 
-Release 9.4.2 after midnight. Remaining before the freeze: the rest of [#611](https://github.com/FriendsofECCE/ECCE/issues/611) (ECCE-QM Hessian progress). Next: read-only web view ([#249](https://github.com/FriendsofECCE/ECCE/issues/249) stage 1).
+Release 9.4.2 after midnight (freeze 00:00). Running: the session-end test ([#634](https://github.com/FriendsofECCE/ECCE/issues/634)). Next: read-only web view ([#249](https://github.com/FriendsofECCE/ECCE/issues/249)), then one job monitor per machine ([#632](https://github.com/FriendsofECCE/ECCE/issues/632)).
 
 Organic reactions in ECCE-QM ([#449](https://github.com/FriendsofECCE/ECCE/issues/449)): round 1 done (29 calculations; every transition state has one imaginary mode); tert-butyl cation reruns and the IRCs (round 2) next.
 
