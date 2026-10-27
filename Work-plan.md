@@ -20,6 +20,8 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 Findings from the 9.4.1 hand checks ([#611](https://github.com/FriendsofECCE/ECCE/issues/611)): agent on spin density tables, MO composition box, Compare Energies order, right-click Reconnect Selected; then selection boxes, XC in the summary, frequency progress.
 
+Organic reactions in ECCE-QM ([#449](https://github.com/FriendsofECCE/ECCE/issues/449)): agent setting up the round-1 calculations (benzene, Diels–Alder, SN2, E2, SN1, E1) for launch on Kebnekaise.
+
 **Agreed order (2026-10-25).** Sizes: S small, M medium, L large. Each phase keeps one large item moving while small ones are done around it; new bugs from testing go into the next bug-swat.
 
 *For 9.5.0 and after, in order (2026-10-26), one item at a time:*
