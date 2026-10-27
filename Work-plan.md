@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-27 11:53 CET.* This page lists what is being worked on now and
+*Last updated: 2026-10-27 15:25 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -18,11 +18,11 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 - Allocation profiles per machine ([#541](https://github.com/FriendsofECCE/ECCE/issues/541)) and the allocation left in the summary ([#613](https://github.com/FriendsofECCE/ECCE/issues/613))
 - MO Diagram Löwdin step fast on large clusters; spin density tables; imaginary modes in red; charges panel headings
 
-## In progress now (updated 2026-10-27 11:53 CET)
+## In progress now (updated 2026-10-27 15:25 CET)
 
-Reconnect race and second login ([#601](https://github.com/FriendsofECCE/ECCE/issues/601)): agent implementing the fix. Next: read-only web view, externally reachable with HTTPS and a login ([#249](https://github.com/FriendsofECCE/ECCE/issues/249) stage 1). General Chemistry MD examples ([#560](https://github.com/FriendsofECCE/ECCE/issues/560)): Compare across studies fixed, Ar drawing, water bonds across the cell and slow opening of nacl-dissolving being checked.
+Release 9.4.2 after midnight. Next: allocation profiles managed in Register Machines and the allocation in the Organizer summary ([#541](https://github.com/FriendsofECCE/ECCE/issues/541) follow-up); seven login dialogs after a VPN drop ([#631](https://github.com/FriendsofECCE/ECCE/issues/631)); macOS GROMACS example import ([#630](https://github.com/FriendsofECCE/ECCE/issues/630)); read-only web view ([#249](https://github.com/FriendsofECCE/ECCE/issues/249) stage 1).
 
-Organic reactions in ECCE-QM ([#449](https://github.com/FriendsofECCE/ECCE/issues/449)): 29 round-1 calculations running on NerdEgg and radium; IRCs follow as round 2.
+Organic reactions in ECCE-QM ([#449](https://github.com/FriendsofECCE/ECCE/issues/449)): round 1 done (29 calculations; every transition state has one imaginary mode); tert-butyl cation reruns and the IRCs (round 2) next.
 
 **Agreed order (2026-10-25).** Sizes: S small, M medium, L large. Each phase keeps one large item moving while small ones are done around it; new bugs from testing go into the next bug-swat.
 
