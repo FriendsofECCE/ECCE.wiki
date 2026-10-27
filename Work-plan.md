@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-27 16:20 CET.* This page lists what is being worked on now and
+*Last updated: 2026-10-27 16:45 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -15,12 +15,13 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 - One login per machine after a dropped connection ([#599](https://github.com/FriendsofECCE/ECCE/issues/599))
 - The queue system's error file in Outputs ([#594](https://github.com/FriendsofECCE/ECCE/issues/594))
 - Reconnect Selected ([#601](https://github.com/FriendsofECCE/ECCE/issues/601)); its reconnect race and second login are being fixed
-- Allocation profiles per machine ([#541](https://github.com/FriendsofECCE/ECCE/issues/541)) and the allocation left in the summary ([#613](https://github.com/FriendsofECCE/ECCE/issues/613))
+- Allocation profiles per machine, managed in Register Machines ([#541](https://github.com/FriendsofECCE/ECCE/issues/541)), and the allocation left in the Organizer and Viewer summaries ([#613](https://github.com/FriendsofECCE/ECCE/issues/613))
+- A Mac reached over ssh as a compute machine: jobs start without setsid; Register Machines Find no longer crashes on a not-yet-saved machine
 - MO Diagram Löwdin step fast on large clusters; spin density tables; imaginary modes in red; charges panel headings
 
-## In progress now (updated 2026-10-27 15:25 CET)
+## In progress now (updated 2026-10-27 16:45 CET)
 
-Release 9.4.2 after midnight. Next: allocation profiles managed in Register Machines and the allocation in the Organizer summary ([#541](https://github.com/FriendsofECCE/ECCE/issues/541) follow-up); seven login dialogs after a VPN drop ([#631](https://github.com/FriendsofECCE/ECCE/issues/631)); macOS GROMACS example import ([#630](https://github.com/FriendsofECCE/ECCE/issues/630)); read-only web view ([#249](https://github.com/FriendsofECCE/ECCE/issues/249) stage 1).
+Release 9.4.2 after midnight. Now: seven login dialogs after a VPN drop ([#631](https://github.com/FriendsofECCE/ECCE/issues/631), root cause being reproduced). Next: macOS GROMACS example import ([#630](https://github.com/FriendsofECCE/ECCE/issues/630)); read-only web view ([#249](https://github.com/FriendsofECCE/ECCE/issues/249) stage 1).
 
 Organic reactions in ECCE-QM ([#449](https://github.com/FriendsofECCE/ECCE/issues/449)): round 1 done (29 calculations; every transition state has one imaginary mode); tert-butyl cation reruns and the IRCs (round 2) next.
 
