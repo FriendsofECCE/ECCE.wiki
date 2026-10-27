@@ -47,7 +47,11 @@ experimental ([#133](https://github.com/FriendsofECCE/ECCE/issues/133),
 * ECCE-QM is built in. Other codes: see Running codes on Linux, macOS or
   Windows in the built-in help.
 * Register a code under **Tools > Register Machines...**.
-* **Help > on Organizer...** opens the help.
+* Results open as panels beside the 3-D view in the Viewer. A panel whose plot
+  or table needs more room can be dragged out by its title bar into a window
+  of its own (a second screen works too); **Tools > Dock Floating Panels**
+  puts them all back. See [Arranging the Viewer's panels](https://github.com/FriendsofECCE/ECCE/blob/main/help/src/viewer-panels.md).
+* **Help > ECCE Help** (Ctrl+H) opens the help.
 
 ## Video tutorials
 
