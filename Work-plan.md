@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-27 22:05 CET.* This page lists what is being worked on now and
+*Last updated: 2026-10-28 10:40 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -11,11 +11,18 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 ## Done on main since 9.4.2
 
-- Nothing yet.
+- Density Map: zooming draws a coarse map at once and the full one after the wheel rests ([#645](https://github.com/FriendsofECCE/ECCE/issues/645)).
+- Ubuntu 26.04: ECCE's broker runs under Ubuntu's AppArmor profile for mosquitto ([#646](https://github.com/FriendsofECCE/ECCE/issues/646)).
+- ORCA: integration grid choice ([#644](https://github.com/FriendsofECCE/ECCE/issues/644)); a single-atom optimisation runs as a single point ([#623](https://github.com/FriendsofECCE/ECCE/issues/623)).
+- Calculation Editor: Save asks before regenerating a hand-edited input ([#622](https://github.com/FriendsofECCE/ECCE/issues/622)).
+- CP2K: outer SCF loop with OT, on by default ([#590](https://github.com/FriendsofECCE/ECCE/issues/590)).
+- ORCA and Gaussian 16: custom solvent ([#642](https://github.com/FriendsofECCE/ECCE/issues/642)).
+- Launch Info: Job ID and Cost rows; Left found through the shared login ([#648](https://github.com/FriendsofECCE/ECCE/issues/648)).
+- Comp. Date is when the job ended, also after a Reconnect ([#650](https://github.com/FriendsofECCE/ECCE/issues/650)); a job the queue system ends is Incomplete with the cause ([#649](https://github.com/FriendsofECCE/ECCE/issues/649)); new help page [Run states](https://github.com/FriendsofECCE/ECCE/blob/main/help/src/run-states.md).
 
-## In progress now (updated 2026-10-28 04:00 CET)
+## In progress now (updated 2026-10-28 10:40 CET)
 
-9.4.2 released. Next, one agent at a time: Launch Selected without blocking the Organizer ([#640](https://github.com/FriendsofECCE/ECCE/issues/640), ready on a branch, merged after a hand check); Density Map zoom ([#645](https://github.com/FriendsofECCE/ECCE/issues/645)); Ubuntu 26.04 broker ([#646](https://github.com/FriendsofECCE/ECCE/issues/646)); then wishlist items, small ones first: ORCA grid ([#644](https://github.com/FriendsofECCE/ECCE/issues/644)), ORCA on one atom ([#623](https://github.com/FriendsofECCE/ECCE/issues/623)), CP2K outer SCF ([#590](https://github.com/FriendsofECCE/ECCE/issues/590)), hand-edited inputs ([#622](https://github.com/FriendsofECCE/ECCE/issues/622)), exclude with a reason ([#617](https://github.com/FriendsofECCE/ECCE/issues/617)), custom solvent ([#642](https://github.com/FriendsofECCE/ECCE/issues/642)), displace along an imaginary mode ([#618](https://github.com/FriendsofECCE/ECCE/issues/618)), pending reason ([#641](https://github.com/FriendsofECCE/ECCE/issues/641)).
+Re-parse the stored outputs without reconnecting ([#651](https://github.com/FriendsofECCE/ECCE/issues/651)), one agent. Next: Launch Selected without blocking the Organizer ([#640](https://github.com/FriendsofECCE/ECCE/issues/640), on a branch, merged after a hand check); then wishlist items: exclude with a reason ([#617](https://github.com/FriendsofECCE/ECCE/issues/617)), displace along an imaginary mode ([#618](https://github.com/FriendsofECCE/ECCE/issues/618)), pending reason ([#641](https://github.com/FriendsofECCE/ECCE/issues/641)).
 
 Organic reactions in ECCE-QM ([#449](https://github.com/FriendsofECCE/ECCE/issues/449)): round 1 done (29 calculations; every transition state has one imaginary mode); tert-butyl cation reruns and the IRCs (round 2) next.
 

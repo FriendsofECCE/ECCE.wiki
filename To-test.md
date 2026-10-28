@@ -1,4 +1,4 @@
-*Last updated: 2026-10-27 22:55 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-10-28 10:40 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -11,6 +11,8 @@ screenshot if something looks wrong.
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
+| Comp. Date after Reconnect | A Kebnekaise job that has finished: Run Mgmt > Reconnect Job Monitoring, wait until it ends again | Comp. Date (and Cost) keep the time the job ended, not the time of the Reconnect | [#650](https://github.com/FriendsofECCE/ECCE/issues/650) | 3ed7d60f |
+| Out of memory / time limit | Kebnekaise: an ORCA job with too little memory per core (or a wall time of a few minutes for a long job); or Reconnect the OOM Opt+Freq from 10-28 | The calculation ends Incomplete, not System Error; the reason starts 'Out of memory: the scheduler killed the job (OUT_OF_MEMORY)' (or 'Wall time reached') and quotes slurm.err's slurmstepd line | [#649](https://github.com/FriendsofECCE/ECCE/issues/649) | 3ed7d60f |
 | GROMACS launch messages | GROMACS Dynamics: Dynamics tab, constant pressure on, pressure relaxation time 0.5 ps; Run settings, barostat interval 100; time step 2 fs (the default). Launch | The launch check stops on grompp's warning; the message says 'Dynamics tab, pressure relaxation time (tau-p)' and 'Run settings, barostat interval (nstpcouple)' instead of bare .mdp keys, and suggests a larger relaxation time | [#527](https://github.com/FriendsofECCE/ECCE/issues/527) | 169c1982 |
 | Allocation profiles | Register Machines, KebnekaiseX, Machine tab: Allocation profiles, Add (e.g. Project with the hpc2n2026-351 account), Edit, Delete; then the Launcher | The list shows Default first (editable, not deletable); the Launcher shows a Profile choice only with more than one profile, and its fields fill from the chosen one | [#541](https://github.com/FriendsofECCE/ECCE/issues/541) | db3fd002 |
 | Allocation left | Organizer: select a running Kebnekaise calculation (with the ssh connection open) | Under Comp. Date: Allocation: <account> and Left: … (checked hh:mm); also for jobs launched before today (account from the profile) | [#613](https://github.com/FriendsofECCE/ECCE/issues/613) | db3fd002 |
