@@ -9,36 +9,20 @@ work, not a schedule.
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
-## Done on main since 9.4.1
+## Done on main since 9.4.2
 
-- Progress box for queued jobs: since when, job id, lost contact, when the queue state was last checked ([#606](https://github.com/FriendsofECCE/ECCE/issues/606))
-- One login per machine after a dropped connection ([#599](https://github.com/FriendsofECCE/ECCE/issues/599))
-- The queue system's error file in Outputs ([#594](https://github.com/FriendsofECCE/ECCE/issues/594))
-- Reconnect Selected ([#601](https://github.com/FriendsofECCE/ECCE/issues/601)); its reconnect race and second login are being fixed
-- Allocation profiles per machine, managed in Register Machines ([#541](https://github.com/FriendsofECCE/ECCE/issues/541)), and the allocation left in the Organizer and Viewer summaries ([#613](https://github.com/FriendsofECCE/ECCE/issues/613))
-- A Mac reached over ssh as a compute machine: jobs start without setsid; Register Machines Find no longer crashes on a not-yet-saved machine
-- A run that stops without converging ends Unsuccessful, not Complete: ORCA optimisation at its cycle limit, CP2K SCF/optimisation ([#614](https://github.com/FriendsofECCE/ECCE/issues/614))
-- One login per person after a dropped connection, for every ECCE session's jobs ([#631](https://github.com/FriendsofECCE/ECCE/issues/631))
-- A Slurm job cancelled on the machine ends as Killed ([#636](https://github.com/FriendsofECCE/ECCE/issues/636)); Reconnect after a machine's scheduler changed watches the right job ([#635](https://github.com/FriendsofECCE/ECCE/issues/635))
-- macOS: imported GROMACS runs keep structure, trajectory and MD analysis ([#630](https://github.com/FriendsofECCE/ECCE/issues/630))
-- Launch Selected: Launch on another machine and profile, with the changes listed per calculation
-- Real/imaginary mode counts after frequencies for ORCA, Gaussian 16, NWChem and MOPAC; XC functional in the summary; boxes for selection descriptions ([#611](https://github.com/FriendsofECCE/ECCE/issues/611))
-- MO Diagram Löwdin step fast on large clusters; spin density tables; imaginary modes in red; charges panel headings
-- Not-converged runs also for MOPAC (cycle limit) and Quantum ESPRESSO (SCF, relax) ([#614](https://github.com/FriendsofECCE/ECCE/issues/614)); ECCE-QM Hessian progress ([#611](https://github.com/FriendsofECCE/ECCE/issues/611))
-- Compare Energies: sums with coefficients on each side, E/E+ZPE/H/G, solvation label and checks ([#612](https://github.com/FriendsofECCE/ECCE/issues/612))
-- Register Machines: Browse on another machine lists that machine's files
-- Gateway-started apps get the login through a socketpair (PR [#637](https://github.com/FriendsofECCE/ECCE/pull/637))
+- Nothing yet.
 
-## In progress now (updated 2026-10-27 22:05 CET)
+## In progress now (updated 2026-10-28 04:00 CET)
 
-Release 9.4.2 after midnight (freeze 00:00). Running: the session-end test ([#634](https://github.com/FriendsofECCE/ECCE/issues/634)). Next: read-only web view ([#249](https://github.com/FriendsofECCE/ECCE/issues/249)), then one job monitor per machine ([#632](https://github.com/FriendsofECCE/ECCE/issues/632)).
+9.4.2 released. Next, one agent at a time: Launch Selected without blocking the Organizer ([#640](https://github.com/FriendsofECCE/ECCE/issues/640), ready on a branch, merged after a hand check); Density Map zoom ([#645](https://github.com/FriendsofECCE/ECCE/issues/645)); Ubuntu 26.04 broker ([#646](https://github.com/FriendsofECCE/ECCE/issues/646)); then wishlist items, small ones first: ORCA grid ([#644](https://github.com/FriendsofECCE/ECCE/issues/644)), ORCA on one atom ([#623](https://github.com/FriendsofECCE/ECCE/issues/623)), CP2K outer SCF ([#590](https://github.com/FriendsofECCE/ECCE/issues/590)), hand-edited inputs ([#622](https://github.com/FriendsofECCE/ECCE/issues/622)), exclude with a reason ([#617](https://github.com/FriendsofECCE/ECCE/issues/617)), custom solvent ([#642](https://github.com/FriendsofECCE/ECCE/issues/642)), displace along an imaginary mode ([#618](https://github.com/FriendsofECCE/ECCE/issues/618)), pending reason ([#641](https://github.com/FriendsofECCE/ECCE/issues/641)).
 
 Organic reactions in ECCE-QM ([#449](https://github.com/FriendsofECCE/ECCE/issues/449)): round 1 done (29 calculations; every transition state has one imaginary mode); tert-butyl cation reruns and the IRCs (round 2) next.
 
 **Agreed order (2026-10-25).** Sizes: S small, M medium, L large. Each phase keeps one large item moving while small ones are done around it; new bugs from testing go into the next bug-swat.
 
 *For 9.5.0 and after, in order (2026-10-26), one item at a time:*
-1. 9.4.2, in this order (Andy 2026-10-27): the rest of the 9.4.1 hand-check findings: boxes around selection descriptions, XC in the summary, ECCE-QM Hessian progress, real/imaginary count for every code ([#611](https://github.com/FriendsofECCE/ECCE/issues/611)) — S–M; Compare Energies with sums of calculations, E/E+ZPE/H/G, solvation energy and rounding ([#612](https://github.com/FriendsofECCE/ECCE/issues/612)) — M; ECCE-QM range-separated hybrid functionals ([#563](https://github.com/FriendsofECCE/ECCE/issues/563)) — M; Opt+Freq results during the frequency stage ([#602](https://github.com/FriendsofECCE/ECCE/issues/602)); CP2K/ORCA requests from NBOMAT ([#589](https://github.com/FriendsofECCE/ECCE/issues/589)–[#595](https://github.com/FriendsofECCE/ECCE/issues/595)); label font setting, System by default, DejaVu Sans and others; software renderers keep the fixed 9×15 labels ([#566](https://github.com/FriendsofECCE/ECCE/issues/566) step 3); ORCA and Gaussian 16 orbitals per scan/IRC point ([#549](https://github.com/FriendsofECCE/ECCE/issues/549)); MD playback speed ([#570](https://github.com/FriendsofECCE/ECCE/issues/570)); test fixes ([#603](https://github.com/FriendsofECCE/ECCE/issues/603), [#610](https://github.com/FriendsofECCE/ECCE/issues/610), [#474](https://github.com/FriendsofECCE/ECCE/issues/474)); bug fixes: General Chemistry MD examples ([#560](https://github.com/FriendsofECCE/ECCE/issues/560)), NaCl dissolving ([#561](https://github.com/FriendsofECCE/ECCE/issues/561)), slow import of long MD logs ([#545](https://github.com/FriendsofECCE/ECCE/issues/545)), Compare spectra ([#562](https://github.com/FriendsofECCE/ECCE/issues/562)), MO Diagram label overprint ([#542](https://github.com/FriendsofECCE/ECCE/issues/542)), NWChem import with a library basis ([#567](https://github.com/FriendsofECCE/ECCE/issues/567)), ECCE-QM LiF gradient ([#568](https://github.com/FriendsofECCE/ECCE/issues/568)) — S each; spring QM lab run through in ECCE with Gaussian 16 and ORCA ([#564](https://github.com/FriendsofECCE/ECCE/issues/564)) — M
+1. (released in 9.4.2, except #563, #602, #566 step 3, #570 and the listed bug fixes still open) 9.4.2, in this order (Andy 2026-10-27): the rest of the 9.4.1 hand-check findings: boxes around selection descriptions, XC in the summary, ECCE-QM Hessian progress, real/imaginary count for every code ([#611](https://github.com/FriendsofECCE/ECCE/issues/611)) — S–M; Compare Energies with sums of calculations, E/E+ZPE/H/G, solvation energy and rounding ([#612](https://github.com/FriendsofECCE/ECCE/issues/612)) — M; ECCE-QM range-separated hybrid functionals ([#563](https://github.com/FriendsofECCE/ECCE/issues/563)) — M; Opt+Freq results during the frequency stage ([#602](https://github.com/FriendsofECCE/ECCE/issues/602)); CP2K/ORCA requests from NBOMAT ([#589](https://github.com/FriendsofECCE/ECCE/issues/589)–[#595](https://github.com/FriendsofECCE/ECCE/issues/595)); label font setting, System by default, DejaVu Sans and others; software renderers keep the fixed 9×15 labels ([#566](https://github.com/FriendsofECCE/ECCE/issues/566) step 3); ORCA and Gaussian 16 orbitals per scan/IRC point ([#549](https://github.com/FriendsofECCE/ECCE/issues/549)); MD playback speed ([#570](https://github.com/FriendsofECCE/ECCE/issues/570)); test fixes ([#603](https://github.com/FriendsofECCE/ECCE/issues/603), [#610](https://github.com/FriendsofECCE/ECCE/issues/610), [#474](https://github.com/FriendsofECCE/ECCE/issues/474)); bug fixes: General Chemistry MD examples ([#560](https://github.com/FriendsofECCE/ECCE/issues/560)), NaCl dissolving ([#561](https://github.com/FriendsofECCE/ECCE/issues/561)), slow import of long MD logs ([#545](https://github.com/FriendsofECCE/ECCE/issues/545)), Compare spectra ([#562](https://github.com/FriendsofECCE/ECCE/issues/562)), MO Diagram label overprint ([#542](https://github.com/FriendsofECCE/ECCE/issues/542)), NWChem import with a library basis ([#567](https://github.com/FriendsofECCE/ECCE/issues/567)), ECCE-QM LiF gradient ([#568](https://github.com/FriendsofECCE/ECCE/issues/568)) — S each; spring QM lab run through in ECCE with Gaussian 16 and ORCA ([#564](https://github.com/FriendsofECCE/ECCE/issues/564)) — M
 2. One job monitor per compute machine: fewer scheduler queries and ssh sessions ([#632](https://github.com/FriendsofECCE/ECCE/issues/632)) — M
 3. xtb (GFN2-xTB) as a code: full registration like ORCA and MOPAC, orbitals from its Molden file so its results get MO diagrams ([#362](https://github.com/FriendsofECCE/ECCE/issues/362)) — L
 4. General Chemistry: Resonance structures topic ([#577](https://github.com/FriendsofECCE/ECCE/issues/577)), bond orders ([#576](https://github.com/FriendsofECCE/ECCE/issues/576)), open-shell localised orbitals ([#575](https://github.com/FriendsofECCE/ECCE/issues/575)) — S–M each
@@ -56,6 +40,10 @@ Organic reactions in ECCE-QM ([#449](https://github.com/FriendsofECCE/ECCE/issue
 
 Please claim an issue before starting; see
 [Working alongside others](https://github.com/FriendsofECCE/ECCE/blob/main/CONTRIBUTING.md#working-alongside-others).
+
+## Released: [9.4.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.2)
+
+Runs that stop without converging end Unsuccessful; Return in message boxes presses the default button on Linux; Compare Energies with sums of calculations; allocation profiles; request lines per queue; remote Browse in Register Machines; Launch Selected on another machine; Progress box for queued jobs, mode counts and CP2K 2023 optimisations; Density Profile around an atom with progress and Cancel.
 
 ## Released: [9.4.1](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.1)
 
