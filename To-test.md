@@ -35,6 +35,7 @@ screenshot if something looks wrong.
 
 | Check | How to test | What to look for | Issue | In build |
 | Density Map zoom | Viewer, any calculation with orbitals (e.g. a larger ORCA run): Density Map, scroll the mouse wheel over the map several times quickly, then stop | No 'Evaluating...' dialog; while scrolling the line under the map says 'Coarse grid while zooming'; shortly after you stop the map sharpens, with 'Full grid: N %' in that line on a large molecule | [#645](https://github.com/FriendsofECCE/ECCE/issues/645) | b8de276b (not in a package yet) |
+| ORCA integration grid | New ORCA calculation, DFT; Theory Details: Integration Grid, choose DefGrid3; Save, then Final Edit (or Verify) | The input's '!' line has DEFGRID3 next to the functional; with Default there is none; closing and reopening the editor keeps DefGrid3 | [#644](https://github.com/FriendsofECCE/ECCE/issues/644) | 8024634a (not in a package yet) |
 |---|---|---|---|---|
 
 ## macOS
