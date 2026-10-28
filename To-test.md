@@ -1,4 +1,4 @@
-*Last updated: 2026-10-28 10:11 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-10-28 11:08 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -11,6 +11,10 @@ screenshot if something looks wrong.
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
+| Argon at four temperatures | Delete Examples/General_Chemistry, File > Open Example Calculations > General Chemistry; Gases, liquids and solids: open ar-slab-40K, then Compare with 100K, 130K, 200K; play each trajectory | 40 K a crystal slab, 100 K a liquid slab with a few atoms in the vapour, 130 K a spread slab with much vapour, 200 K atoms filling the box; MSD flat at 40 K and rising with T | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | 93f556f9 |
+| Re-Parse finished message | Select two finished calculations, Run Mgmt > Re-Parse Outputs | Message area: 'Re-parsing 2 calculations...', then 'Re-parse finished: 2 done' | [#651](https://github.com/FriendsofECCE/ECCE/issues/651) | 1d50e778 |
+| Register Machines narrower | Tools > Register Machines, Machine tab | No Vendor/Model/Processor row; the window is narrower; saving keeps the machine working | — | 380ea423 |
+| CP2K input check, kind labels | 02_HNb2O5_MoTi_edge_NaTi_1x3x1_PBE0-ADMM-D3BJ_opt: Calculation Editor, Final Edit / input check | 295 atoms, no 'Wrong (line 94)'; the kinds line lists Nb_e | — | 4f1f9e5f |
 | Comp. Date after Reconnect | A Kebnekaise job that has finished: Run Mgmt > Reconnect Job Monitoring, wait until it ends again | Comp. Date (and Cost) keep the time the job ended, not the time of the Reconnect | [#650](https://github.com/FriendsofECCE/ECCE/issues/650) | 3ed7d60f |
 | Out of memory / time limit | Kebnekaise: an ORCA job with too little memory per core (or a wall time of a few minutes for a long job); or Reconnect the OOM Opt+Freq from 10-28 | The calculation ends Incomplete, not System Error; the reason starts 'Out of memory: the scheduler killed the job (OUT_OF_MEMORY)' (or 'Wall time reached') and quotes slurm.err's slurmstepd line | [#649](https://github.com/FriendsofECCE/ECCE/issues/649) | 3ed7d60f |
 | GROMACS launch messages | GROMACS Dynamics: Dynamics tab, constant pressure on, pressure relaxation time 0.5 ps; Run settings, barostat interval 100; time step 2 fs (the default). Launch | The launch check stops on grompp's warning; the message says 'Dynamics tab, pressure relaxation time (tau-p)' and 'Run settings, barostat interval (nstpcouple)' instead of bare .mdp keys, and suggests a larger relaxation time | [#527](https://github.com/FriendsofECCE/ECCE/issues/527) | 169c1982 |
