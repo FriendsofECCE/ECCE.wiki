@@ -1,6 +1,6 @@
 # Results file format (results.h5)
 
-Draft for the wiki. Developer-facing; the user page is `help/src/results-file-format.md`.
+Developer-facing; the user page is the Help page "Results file format". Status: in development on branch `wip/results-h5`, not in a release yet.
 
 ## Purposes
 
