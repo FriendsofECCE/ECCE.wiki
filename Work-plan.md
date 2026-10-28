@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-28 10:40 CET.* This page lists what is being worked on now and
+*Last updated: 2026-10-28 08:05 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -20,7 +20,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 - Launch Info: Job ID and Cost rows; Left found through the shared login ([#648](https://github.com/FriendsofECCE/ECCE/issues/648)).
 - Comp. Date is when the job ended, also after a Reconnect ([#650](https://github.com/FriendsofECCE/ECCE/issues/650)); a job the queue system ends is Incomplete with the cause ([#649](https://github.com/FriendsofECCE/ECCE/issues/649)); new help page [Run states](https://github.com/FriendsofECCE/ECCE/blob/main/help/src/run-states.md).
 
-## In progress now (updated 2026-10-28 10:40 CET)
+## In progress now (updated 2026-10-28 08:05 CET)
 
 Re-parse the stored outputs without reconnecting ([#651](https://github.com/FriendsofECCE/ECCE/issues/651)), one agent. Next: Launch Selected without blocking the Organizer ([#640](https://github.com/FriendsofECCE/ECCE/issues/640), on a branch, merged after a hand check); then wishlist items: exclude with a reason ([#617](https://github.com/FriendsofECCE/ECCE/issues/617)), displace along an imaginary mode ([#618](https://github.com/FriendsofECCE/ECCE/issues/618)), pending reason ([#641](https://github.com/FriendsofECCE/ECCE/issues/641)).
 
