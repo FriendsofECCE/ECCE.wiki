@@ -1,4 +1,4 @@
-*Last updated: 2026-10-28 09:32 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-10-28 09:54 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -12,8 +12,6 @@ screenshot if something looks wrong.
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
 | Re-Parse Outputs | Select a finished CP2K calculation (e.g. a 2023 optimisation from Kebnekaise), right-click > Re-Parse Outputs; then select several finished calculations and Run Mgmt > Re-Parse Outputs | No login asked; the Progress box and properties come back (CP2K 2023 steps shown); state, Start/Comp. Date and the reason unchanged; Outputs lists each file once. A running or GROMACS calculation is skipped with its reason | [#651](https://github.com/FriendsofECCE/ECCE/issues/651) | ccfa8c66 |
-| Launch Selected, Organizer free | Select several calculations, Run Mgmt > Launch Selected, Launch; while it submits, click around the Organizer, then press Stop in the progress window | The Organizer stays usable during the batch; Stop ends it after the current calculation; the result list names what was launched and what not | [#640](https://github.com/FriendsofECCE/ECCE/issues/640) | test deb 53da8eca (09:45) only, not on main |
-| Density Map, diatomic | Viewer of any diatomic (e.g. H2, CO, N2 from General Chemistry): Density Map | Plane starts on Molecular plane (through the bond axis), not This view; a single atom still starts on This view | — | b655ccef |
 | Launch Info rows | Viewer or Organizer summary of a Kebnekaise calculation, running and finished | Two columns; a Job ID row; Cost in CPU-h ('so far' while running); empty rows not shown; Left found | [#648](https://github.com/FriendsofECCE/ECCE/issues/648) | 3129d240 |
 | CP2K OT inner limit | New CP2K calculation, Theory: untick and tick OT | The inner SCF limit switches between 100 (diagonalisation) and 30 (OT) while it holds the default; a value you typed stays | [#590](https://github.com/FriendsofECCE/ECCE/issues/590) | ceba2dc8 |
 | Custom solvent | ORCA (CPCM) and Gaussian 16: solvation, Custom solvent with a dielectric constant and refractive index; Save, Final Edit; run a short job | The input holds the eps/refrac values (Gaussian: one Eps block, no 'Must specify Eps' error); the job runs | [#642](https://github.com/FriendsofECCE/ECCE/issues/642) | 30dbbbaf |
