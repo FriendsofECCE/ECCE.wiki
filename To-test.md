@@ -1,4 +1,4 @@
-*Last updated: 2026-10-28 11:08 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-10-29 13:30 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -11,6 +11,8 @@ screenshot if something looks wrong.
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
+| Workflow: new step | File > New > Workflow...; add a calculation to it (e.g. import one); select its box, click ORCA in the code bar; change the name, Create | Dialog shows 'Starts from' with the source; Create opens the ORCA Calculation Editor with the source's geometry, charge and multiplicity; the new box appears with a 'geometry' link; Cancel makes nothing | [#341](https://github.com/FriendsofECCE/ECCE/issues/341) | 1b02fce6 |
+| Workflow: Launch Ready Steps | In a workflow with a Complete source and two steps from it (one with launch settings saved, one without), press Launch Ready Steps | The step with settings is launched; the other is named in the message area; steps from a source that is not Complete are not launched | [#341](https://github.com/FriendsofECCE/ECCE/issues/341) | 1b02fce6 |
 | Reconnect with radium off | radium switched off or hung; select its calculation(s), Run Mgmt > Reconnect Selected, then Cancel | Cancel returns at once; ECCE stays usable; no 'using the built-in ssh client' line after a timeout; stored results of the calculation are still there | | 65ce64d7 |
 | Progress box: Incomplete reason | Select an out-of-memory calculation (01_Ti2Nb8O28Na3H2O_8m_d2_na_orca_optfreq) | Last line of the Progress box: 'Incomplete: Out of memory: the scheduler killed the job (OUT_OF_MEMORY)'; buttons do not overlap the Viewer row | | 65ce64d7 |
 | Allocations: Remaining on submission | Launch a small job to Kebnekaise (hpc2n2026-351), select it | 'Remaining on submission: 74.6 % of 30 000 CPU-h/month (past 30 days)' (or similar) under Allocation | [#613](https://github.com/FriendsofECCE/ECCE/issues/613) | 65ce64d7 |
