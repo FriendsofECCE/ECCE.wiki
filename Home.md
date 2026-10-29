@@ -46,7 +46,14 @@ experimental ([#133](https://github.com/FriendsofECCE/ECCE/issues/133),
   a folder. Right-click the project to create a calculation.
 * ECCE-QM is built in. Other codes: see Running codes on Linux, macOS or
   Windows in the built-in help.
-* Register a code under **Tools > Register Machines...**.
+* Register a code under **Tools > Register Machines...**. ORCA, Gaussian 16,
+  NWChem, MOPAC and xTB are fully supported; on Debian and Ubuntu,
+  `sudo apt install xtb` gives xTB.
+* **File > New > Workflow...** chains calculations: select a box and a code
+  to add a step that starts from that box's final geometry, charge and
+  multiplicity (e.g. xTB first, then ORCA). **File > Open Example
+  Calculations > Workflows** has a finished one, hydrated Na+. Workflows are
+  new in 9.5.0 and still a preview.
 * Results open as panels beside the 3-D view in the Viewer. A panel whose plot
   or table needs more room can be dragged out by its title bar into a window
   of its own (a second screen works too); **Tools > Dock Floating Panels**
