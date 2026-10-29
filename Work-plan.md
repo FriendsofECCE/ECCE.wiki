@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-28 09:10 CET.* This page lists what is being worked on now and
+*Last updated: 2026-10-29 09:00 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -9,24 +9,18 @@ work, not a schedule.
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
-## Done on main since 9.4.2
+## Done on main since 9.4.3
 
-- Density Map: zooming draws a coarse map at once and the full one after the wheel rests ([#645](https://github.com/FriendsofECCE/ECCE/issues/645)).
-- Ubuntu 26.04: ECCE's broker runs under Ubuntu's AppArmor profile for mosquitto ([#646](https://github.com/FriendsofECCE/ECCE/issues/646)).
-- ORCA: integration grid choice ([#644](https://github.com/FriendsofECCE/ECCE/issues/644)); a single-atom optimisation runs as a single point ([#623](https://github.com/FriendsofECCE/ECCE/issues/623)).
-- Calculation Editor: Save asks before regenerating a hand-edited input ([#622](https://github.com/FriendsofECCE/ECCE/issues/622)).
-- CP2K: outer SCF loop with OT, on by default ([#590](https://github.com/FriendsofECCE/ECCE/issues/590)).
-- ORCA and Gaussian 16: custom solvent ([#642](https://github.com/FriendsofECCE/ECCE/issues/642)).
-- Launch Info: Job ID and Cost rows; Left found through the shared login ([#648](https://github.com/FriendsofECCE/ECCE/issues/648)).
-- Comp. Date is when the job ended, also after a Reconnect ([#650](https://github.com/FriendsofECCE/ECCE/issues/650)); a job the queue system ends is Incomplete with the cause ([#649](https://github.com/FriendsofECCE/ECCE/issues/649)); new help page [Run states](https://github.com/FriendsofECCE/ECCE/blob/main/help/src/run-states.md).
-- Run Mgmt > Re-Parse Outputs: the stored outputs read again without a login ([#651](https://github.com/FriendsofECCE/ECCE/issues/651)).
-- Density Map: a diatomic starts on the molecular plane.
+Nothing yet.
 
-## In progress now (updated 2026-10-28 09:10 CET)
+## In progress now (updated 2026-10-29 09:00 CET)
 
-Bug fixes at a low rate. Test debs with Launch Selected without blocking the Organizer ([#640](https://github.com/FriendsofECCE/ECCE/issues/640), merged after its hand check). Possibly a 9.4.3 patch release tonight.
+One item at a time. This week's larger items, in order:
+1. xtb (GFN2-xTB) as a code: reading xtb output first, then the Viewer and examples ([#362](https://github.com/FriendsofECCE/ECCE/issues/362)) — L
+2. A results file in HDF5 with converters for each code, so that results from one code can start a calculation in another and large native files need not be kept; format: [Results file format](Results-file-format) — L
+3. Workflows built on the existing Session view: any calculation's geometry or results as the input of the next, branches and joins, File > New Workflow, an Examples/Workflows set — L
 
-Organic reactions in ECCE-QM ([#449](https://github.com/FriendsofECCE/ECCE/issues/449)): round 1 done (29 calculations; every transition state has one imaginary mode); tert-butyl cation reruns and the IRCs (round 2) next.
+Smaller items around them: noble gases as solvents in Prepare ([#663](https://github.com/FriendsofECCE/ECCE/issues/663)), decane diffusion example re-run ([#665](https://github.com/FriendsofECCE/ECCE/issues/665)), select atoms within a distance ([#662](https://github.com/FriendsofECCE/ECCE/issues/662)), viewer text scaling on Linux and Windows HiDPI screens ([#670](https://github.com/FriendsofECCE/ECCE/issues/670)), the water ice-to-steam example ([#626](https://github.com/FriendsofECCE/ECCE/issues/626)).
 
 **Agreed order (2026-10-25).** Sizes: S small, M medium, L large. Each phase keeps one large item moving while small ones are done around it; new bugs from testing go into the next bug-swat.
 
@@ -49,6 +43,10 @@ Organic reactions in ECCE-QM ([#449](https://github.com/FriendsofECCE/ECCE/issue
 
 Please claim an issue before starting; see
 [Working alongside others](https://github.com/FriendsofECCE/ECCE/blob/main/CONTRIBUTING.md#working-alongside-others).
+
+## Released: [9.4.3](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.3)
+
+A compute machine that does not answer no longer blocks ECCE; jobs ended by the queue system are Incomplete with the cause; Tools > Allocations and Remaining on submission; Launch Info Job ID, Cost and Queue state; Re-Parse Outputs and Terminate Selected; Density Profile in the background; Density Map panning and atoms selected beforehand; Dipole Moment from pole to pole; mode composition as a table; argon at four temperatures; ORCA grid and custom solvent; CP2K outer SCF loop.
 
 ## Released: [9.4.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.2)
 
