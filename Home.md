@@ -22,8 +22,8 @@ in the repo — build dependencies, build, package, install, start the
 background services, create your account, and log in, step by step, for
 this fork's CMake/CPack build on Debian 13. The
 [README](https://github.com/FriendsofECCE/ECCE/blob/main/README.md) has
-the same steps plus screenshots and an overview of what the app actually
-does. Both live in the repo (not the wiki) so they stay in sync with the
+the same steps and an overview of what the app does; the
+[Gallery](Gallery) has screenshots of ECCE 9. Both live in the repo (not the wiki) so they stay in sync with the
 code they describe as it changes — the wiki won't duplicate them.
 
 As of the v8.0.0 "Phoenix" release, this is an actively maintained,
