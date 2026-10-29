@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-29 09:00 CET.* This page lists what is being worked on now and
+*Last updated: 2026-10-29 12:15 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -13,12 +13,12 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 Nothing yet.
 
-## In progress now (updated 2026-10-29 09:00 CET)
+## In progress now (updated 2026-10-29 12:15 CET)
 
 One item at a time. This week's larger items, in order:
-1. xtb (GFN2-xTB) as a code: reading xtb output first, then the Viewer and examples ([#362](https://github.com/FriendsofECCE/ECCE/issues/362)) — L
+1. xtb (GFN2-xTB) as a code: reading xtb output first, then the Viewer and examples ([#362](https://github.com/FriendsofECCE/ECCE/issues/362)) — L — merged into main 2026-10-29, including import of xtb runs made outside ECCE and a Getting Started example
 2. A results file in HDF5 with converters for each code, so that results from one code can start a calculation in another and large native files need not be kept; format: [Results file format](Results-file-format) — L
-3. Workflows built on the existing Session view: any calculation's geometry or results as the input of the next, branches and joins, File > New Workflow, an Examples/Workflows set — L
+3. Workflows built on the existing Session view: any calculation's geometry or results as the input of the next, branches and joins, File > New Workflow, an Examples/Workflows set — L — in progress: File > New Workflow, branches and the new-step dialog first; then the hydrated Na⁺ example (xtb, then ORCA), then joins
 
 Smaller items around them: noble gases as solvents in Prepare ([#663](https://github.com/FriendsofECCE/ECCE/issues/663)), decane diffusion example re-run ([#665](https://github.com/FriendsofECCE/ECCE/issues/665)), select atoms within a distance ([#662](https://github.com/FriendsofECCE/ECCE/issues/662)), viewer text scaling on Linux and Windows HiDPI screens ([#670](https://github.com/FriendsofECCE/ECCE/issues/670)), the water ice-to-steam example ([#626](https://github.com/FriendsofECCE/ECCE/issues/626)).
 
