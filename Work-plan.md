@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-30 08:30 CET.* This page lists what is being worked on now and
+*Last updated: 2026-10-30 09:00 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -17,12 +17,12 @@ The HDF5 results file: `ecce-results` and `results.h5`, built on every platform 
 
 `ecce-launch`: launch Ready calculations from the command line ([#687](https://github.com/FriendsofECCE/ECCE/issues/687)). After a network drop, at most one password window per cluster ([#684](https://github.com/FriendsofECCE/ECCE/issues/684); also in 9.4.5). New README screenshots. Workflow joins and links from a scan point, with the SN2 example ([#674](https://github.com/FriendsofECCE/ECCE/issues/674)); Gaussian 16 IRC settings ([#688](https://github.com/FriendsofECCE/ECCE/issues/688)). Right-click Reconnect Selected works for an incomplete job ([#689](https://github.com/FriendsofECCE/ECCE/issues/689); also for 9.4.6).
 
-## In progress now (updated 2026-10-30 01:00 CET)
+## In progress now (updated 2026-10-30 09:00 CET)
 
-One item at a time. This week's larger items, in order:
-1. xtb (GFN2-xTB) as a code: reading xtb output first, then the Viewer and examples ([#362](https://github.com/FriendsofECCE/ECCE/issues/362)) — L — merged into main 2026-10-29, including import of xtb runs made outside ECCE and a Getting Started example
-2. A results file in HDF5 with converters for each code, so that results from one code can start a calculation in another and large native files need not be kept; format: [Results file format](Results-file-format) — L
-3. Workflows built on the existing Session view: any calculation's geometry or results as the input of the next, branches and joins, File > New Workflow, an Examples/Workflows set — L — merged into main 2026-10-29: File > New Workflow, branches, the new-step dialog, Launch Ready Steps and an Examples/Workflows set (hydrated Na⁺, xtb then ORCA). Next: fixes from the first hand test ([#674](https://github.com/FriendsofECCE/ECCE/issues/674)), a third Na⁺ arrangement, a key-data box, joins
+On main since 9.4.5, for 9.5.0:
+1. xtb (GFN2-xTB) as a code ([#362](https://github.com/FriendsofECCE/ECCE/issues/362)), including import of xtb runs made outside ECCE and a Getting Started example.
+2. The HDF5 results file (`ecce-results`, `results.h5`) with converters for Molden, Gaussian `.fchk` and ORCA `.hess`; format: [Results file format](Results-file-format). Converters for the other codes: [#690](https://github.com/FriendsofECCE/ECCE/issues/690).
+3. Workflows ([#341](https://github.com/FriendsofECCE/ECCE/issues/341)): File > New Workflow, branches, the new-step dialog, Launch Ready Steps, joins into QST2/QST3 or NEB-TS, links from a scan point, and an Examples/Workflows set (hydrated Na⁺ in three arrangements; SN2 Cl⁻ + CH₃Br). Open: findings from the first hand test ([#674](https://github.com/FriendsofECCE/ECCE/issues/674)).
 
 **9.5.0 waits until all of these are in; it has no date** (2026-10-29). One item at a time, in this order:
 1. HiDPI screens on Windows ([#670](https://github.com/FriendsofECCE/ECCE/issues/670)), also for 9.4.x (as 9.4.6) (in progress)
@@ -164,19 +164,14 @@ The release notes have the details; the previous preview was
 
 ## Next, in order
 
-**Order of work:** support for the codes first, then the MO diagram work, then new functionality.
-
-**9.4.0**, in order
-1. Gaps for a quantum-chemistry teaching lab: transition states with QST3, IRC checks; the relaxed scan for ORCA.
-2. Geometry Constraints as a docked Builder panel ([#406](https://github.com/FriendsofECCE/ECCE/issues/406)); starting from a previous job's orbitals for Gaussian 16, NWChem and ECCE-QM, then MOPAC and CP2K ([#407](https://github.com/FriendsofECCE/ECCE/issues/407)); copying from tables ([#408](https://github.com/FriendsofECCE/ECCE/issues/408)); a pass over all help pages ([#403](https://github.com/FriendsofECCE/ECCE/issues/403)).
-3. Quantum ESPRESSO for battery work: magnetic moments and Löwdin charges, NEB barriers ([#182](https://github.com/FriendsofECCE/ECCE/issues/182)), DOS/PDOS and band structures, then phonons ([#153](https://github.com/FriendsofECCE/ECCE/issues/153)); the multi-step jobs these need.
-4. CP2K ([#329](https://github.com/FriendsofECCE/ECCE/issues/329)).
-
-**After that**
-1. Quantitative fragment analysis: fragment calculations in the parent basis, overlap populations and OPDOS ([#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#171](https://github.com/FriendsofECCE/ECCE/issues/171)).
-2. New plots throughout ([#335](https://github.com/FriendsofECCE/ECCE/issues/335)).
-3. Workflows: linked computations per field, first redox potentials and battery voltages ([#341](https://github.com/FriendsofECCE/ECCE/issues/341), [#181](https://github.com/FriendsofECCE/ECCE/issues/181)).
-4. ECCE-QM implicit solvation ([#317](https://github.com/FriendsofECCE/ECCE/issues/317)); Details dialogs in C++.
+**After 9.5.0** (larger items, order not yet settled):
+1. Workflow templates per field, first redox potentials and battery voltages ([#341](https://github.com/FriendsofECCE/ECCE/issues/341), [#181](https://github.com/FriendsofECCE/ECCE/issues/181)); later an editor for the boxes.
+2. HDF5 converters for MOPAC, CP2K, Quantum ESPRESSO, GROMACS, NWChem and ECCE-QM; orbitals and Hessians carried between workflow steps ([#690](https://github.com/FriendsofECCE/ECCE/issues/690)).
+3. Quantum ESPRESSO for battery work: NEB barriers ([#182](https://github.com/FriendsofECCE/ECCE/issues/182)), bands, MD and phonons ([#153](https://github.com/FriendsofECCE/ECCE/issues/153)).
+4. Periodic Builder: the layer builder ([#357](https://github.com/FriendsofECCE/ECCE/issues/357)).
+5. Teaching-lab set-ups: Gaussian 16 scan, QST3, IRC, thermochemistry and Raman; GROMACS umbrella sampling with WHAM; QSAR.
+6. Quantitative fragment analysis: fragment calculations in the parent basis, overlap populations and OPDOS ([#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#171](https://github.com/FriendsofECCE/ECCE/issues/171)).
+7. Duplicate with Final Orbitals for more codes ([#407](https://github.com/FriendsofECCE/ECCE/issues/407)); copying numbers to the clipboard ([#408](https://github.com/FriendsofECCE/ECCE/issues/408)); one job monitor per compute machine ([#632](https://github.com/FriendsofECCE/ECCE/issues/632)).
 
 **Later**
 - ssh keys in Register Machines ([#245](https://github.com/FriendsofECCE/ECCE/issues/245)).
@@ -195,7 +190,7 @@ The release notes have the details; the previous preview was
 
 ## Codes planned
 
-- **GROMACS** and **Quantum ESPRESSO/CP2K**: see 9.3.0 and 9.4.0 above ([#130](https://github.com/FriendsofECCE/ECCE/issues/130)).
+- **CREST** ([#682](https://github.com/FriendsofECCE/ECCE/issues/682)), for 9.5.0. GROMACS, Quantum ESPRESSO and CP2K are registered and experimental ([#130](https://github.com/FriendsofECCE/ECCE/issues/130)).
 
 ## Under consideration
 
