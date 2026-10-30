@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-30 01:00 CET.* This page lists what is being worked on now and
+*Last updated: 2026-10-30 03:00 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -13,6 +13,8 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 C++ symmetry helpers and periodic group tables, opt-in with ECCE_CXX_SYMMETRY=1 ([#673](https://github.com/FriendsofECCE/ECCE/pull/673)).
 
+The HDF5 results file: `ecce-results` and `results.h5`, built on every platform ([Results file format](Results-file-format)).
+
 ## In progress now (updated 2026-10-30 01:00 CET)
 
 One item at a time. This week's larger items, in order:
@@ -21,15 +23,15 @@ One item at a time. This week's larger items, in order:
 3. Workflows built on the existing Session view: any calculation's geometry or results as the input of the next, branches and joins, File > New Workflow, an Examples/Workflows set — L — merged into main 2026-10-29: File > New Workflow, branches, the new-step dialog, Launch Ready Steps and an Examples/Workflows set (hydrated Na⁺, xtb then ORCA). Next: fixes from the first hand test ([#674](https://github.com/FriendsofECCE/ECCE/issues/674)), a third Na⁺ arrangement, a key-data box, joins
 
 **9.5.0 waits until all of these are in; it has no date** (2026-10-29). One item at a time, in this order:
-1. The HDF5 results file: CI on Windows, Ubuntu and macOS (in progress)
-2. New README screenshots
+1. New README screenshots (in progress)
+2. `ecce-launch`: launch Ready calculations from the command line ([#687](https://github.com/FriendsofECCE/ECCE/issues/687)) — done on a branch, merging after CI
 3. Workflow joins, links from a chosen scan point, and an SN2 example (Cl⁻ + CH₃Br: reactant complex, relaxed scan, product from the last point, QST3 from the maximum, IRC) ([#674](https://github.com/FriendsofECCE/ECCE/issues/674))
 4. Na⁺ in water as a workflow: xtb, gas-phase Opt+Freq, then in water with the gas-phase Hessian
 5. CREST as a code: set-up in the Calculation Editor and in Register Machines ([#682](https://github.com/FriendsofECCE/ECCE/issues/682))
 6. Rate constants: transition-state theory with Wigner and Eckart tunnelling from the reactant, TS and product calculations ([#330](https://github.com/FriendsofECCE/ECCE/issues/330))
 7. HiDPI screens on Windows ([#670](https://github.com/FriendsofECCE/ECCE/issues/670)), also for 9.4.x
 
-Before all of these: after a network drop, one password window per job monitor ([#684](https://github.com/FriendsofECCE/ECCE/issues/684)), also for 9.4.x.
+Before all of these: after a network drop, one password window per job monitor ([#684](https://github.com/FriendsofECCE/ECCE/issues/684)), also for 9.4.x — fixed on a branch, merging after CI.
 
 **9.4.x** gets bug fixes until 16 November 2026.
 
