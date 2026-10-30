@@ -25,10 +25,10 @@ One item at a time. This week's larger items, in order:
 3. Workflows built on the existing Session view: any calculation's geometry or results as the input of the next, branches and joins, File > New Workflow, an Examples/Workflows set — L — merged into main 2026-10-29: File > New Workflow, branches, the new-step dialog, Launch Ready Steps and an Examples/Workflows set (hydrated Na⁺, xtb then ORCA). Next: fixes from the first hand test ([#674](https://github.com/FriendsofECCE/ECCE/issues/674)), a third Na⁺ arrangement, a key-data box, joins
 
 **9.5.0 waits until all of these are in; it has no date** (2026-10-29). One item at a time, in this order:
-3. Workflow joins, links from a chosen scan point, and an SN2 example (Cl⁻ + CH₃Br: reactant complex, relaxed scan, product from the last point, QST3 from the maximum, IRC) ([#674](https://github.com/FriendsofECCE/ECCE/issues/674))
-4. Na⁺ in water as a workflow: xtb, gas-phase Opt+Freq, then in water with the gas-phase Hessian
-5. CREST as a code: set-up in the Calculation Editor and in Register Machines ([#682](https://github.com/FriendsofECCE/ECCE/issues/682))
-6. Rate constants: transition-state theory with Wigner and Eckart tunnelling from the reactant, TS and product calculations ([#330](https://github.com/FriendsofECCE/ECCE/issues/330))
+1. Workflow joins, links from a chosen scan point, and an SN2 example (in progress) (Cl⁻ + CH₃Br: reactant complex, relaxed scan, product from the last point, QST3 from the maximum, IRC) ([#674](https://github.com/FriendsofECCE/ECCE/issues/674))
+2. Na⁺ in water as a workflow: xtb, gas-phase Opt+Freq, then in water with the gas-phase Hessian
+3. CREST as a code: set-up in the Calculation Editor and in Register Machines ([#682](https://github.com/FriendsofECCE/ECCE/issues/682))
+4. Rate constants: transition-state theory with Wigner and Eckart tunnelling from the reactant, TS and product calculations ([#330](https://github.com/FriendsofECCE/ECCE/issues/330))
 7. HiDPI screens on Windows ([#670](https://github.com/FriendsofECCE/ECCE/issues/670)), also for 9.4.x
 
 
