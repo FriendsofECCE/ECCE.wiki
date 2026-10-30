@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-10-30 09:00 CET.* This page lists what is being worked on now and
+*Last updated: 2026-10-30 11:00 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -15,7 +15,7 @@ C++ symmetry helpers and periodic group tables, opt-in with ECCE_CXX_SYMMETRY=1 
 
 The HDF5 results file: `ecce-results` and `results.h5`, built on every platform ([Results file format](Results-file-format)).
 
-`ecce-launch`: launch Ready calculations from the command line ([#687](https://github.com/FriendsofECCE/ECCE/issues/687)). After a network drop, at most one password window per cluster ([#684](https://github.com/FriendsofECCE/ECCE/issues/684); also in 9.4.5). New README screenshots. Workflow joins and links from a scan point, with the SN2 example ([#674](https://github.com/FriendsofECCE/ECCE/issues/674)); Gaussian 16 IRC settings ([#688](https://github.com/FriendsofECCE/ECCE/issues/688)). Right-click Reconnect Selected works for an incomplete job ([#689](https://github.com/FriendsofECCE/ECCE/issues/689); also for 9.4.6).
+`ecce-launch`: launch Ready calculations from the command line ([#687](https://github.com/FriendsofECCE/ECCE/issues/687)). After a network drop, at most one password window per cluster ([#684](https://github.com/FriendsofECCE/ECCE/issues/684); also in 9.4.5). New README screenshots. Workflow joins and links from a scan point, with the SN2 example ([#674](https://github.com/FriendsofECCE/ECCE/issues/674)); Gaussian 16 IRC settings ([#688](https://github.com/FriendsofECCE/ECCE/issues/688)). Right-click Reconnect Selected works for an incomplete job ([#689](https://github.com/FriendsofECCE/ECCE/issues/689); also for 9.4.6). A CP2K run is judged by its final SCF, so early SCF failures in an optimisation no longer mark it Incomplete ([#691](https://github.com/FriendsofECCE/ECCE/issues/691); also for 9.4.6).
 
 ## In progress now (updated 2026-10-30 09:00 CET)
 
