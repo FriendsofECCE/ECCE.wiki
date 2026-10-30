@@ -1,4 +1,4 @@
-*Last updated: 2026-10-30 03:30 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-10-30 11:00 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -16,6 +16,7 @@ screenshot if something looks wrong.
 | Request lines per queue | Register Machines, Kebnekaise, Queues tab: put `#SBATCH --constraint=zen4` in Request lines, Update Queue, Save; Launcher on that queue: job script preview; launch a short job | The line is in the preview and in the submitted script; the job starts on a zen4 node. A Slurm machine without the memory option (KebnekaiseZ4) shows Memory in the Launcher | [#624](https://github.com/FriendsofECCE/ECCE/issues/624) | 8024cb5a |
 | scancel on the cluster | Launch to Kebnekaise, then scancel the job on the cluster while it is pending | Within a minute or so the calculation shows Killed, reason 'cancelled on …'; Reconnect not needed | [#636](https://github.com/FriendsofECCE/ECCE/issues/636) | ef9daa18 |
 | Password windows after a network drop | Several jobs running on a password-login cluster (e.g. Kebnekaise over VPN); disconnect the VPN for a few minutes, reconnect | At most one password window for that cluster, not one per job, none reappearing after Cancel; after Cancel the jobs show waiting for login, and one Run Mgmt > Reconnect brings back exactly one monitor per job | [#684](https://github.com/FriendsofECCE/ECCE/issues/684) | 93e1c18c (release/9.4.5: 907d348e) |
+| Workflow join and scan-point dialogs | File > Open Example Calculations, Workflows: open the SN2 workflow. Ctrl-click g16-reactant, g16-product and g16-scan, then the Gaussian 16 button; also select g16-scan alone and add a step | Join dialog: a role for each source (reactant, product, TS guess), the scan with a point choice (maximum), the line QST3; the new step shows three arrows with their labels in clear space. New-step dialog from the scan: a "Structure of the scan" choice (last / maximum / point) | [#674](https://github.com/FriendsofECCE/ECCE/issues/674) | 3d83da3c (not in a package yet) |
 | macOS GROMACS examples | Mac with a dmg from 85c44ab5 or later: delete Examples/General_Chemistry, reopen the set, open ar-liquid | Atoms drawn, Geometry Trace and MD analysis present | [#630](https://github.com/FriendsofECCE/ECCE/issues/630) | 85c44ab5 |
 
 ## Windows
