@@ -30,4 +30,6 @@ screenshot if something looks wrong.
 ## macOS
 
 | Check | How to test | What to look for | Issue | In build |
+| Recipes | Organizer: new Workflow, Apply Recipe, pick "TS search with IRC", choose a level of theory, OK; then build the reactant in the first box | The boxes and links appear as in the preview; each step carries the recipe's method and basis set; after the runs, the key-data box at the end shows the reaction and barrier energies | [#710](https://github.com/FriendsofECCE/ECCE/issues/710) | 22615d43 |
+| ORCA MO tables | After installing the new deb: Re-Parse Outputs on the 15 large ORCA Opt+Freq calculations, then run `ecce-check-props` on the data folder | No calculation listed; MOs panel of one of them computes an orbital | [#719](https://github.com/FriendsofECCE/ECCE/issues/719) | ea6d3c25 |
 |---|---|---|---|---|
