@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-01 10:57 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-01 11:09 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -38,7 +38,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 | Item | Issues | Release |
 |---|---|---|
-| Recipes: Apply Recipe with a live preview, TS search with IRC and Conformers recipes, a key-data box at the end, Save Workflow as Recipe | [#710](https://github.com/FriendsofECCE/ECCE/issues/710) | 9.5.0 |
+| Recipes (work in progress on wip/710-recipes; Apply Recipe's link creation still fails): Apply Recipe with a live preview, TS search with IRC and Conformers recipes, a key-data box at the end, Save Workflow as Recipe | [#710](https://github.com/FriendsofECCE/ECCE/issues/710) | 9.5.0 |
 | Organic reaction examples (SN2, Diels–Alder) rerun with orbitals; timing of the same IRCs in ECCE-QM | [#449](https://github.com/FriendsofECCE/ECCE/issues/449), [#751](https://github.com/FriendsofECCE/ECCE/issues/751) | examples |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
 
@@ -70,18 +70,18 @@ Please claim an issue before starting; see
 ## Longer term
 
 **After 9.5.0** (larger items, order not yet settled):
-1. Workflow templates per field, first redox potentials and battery voltages ([#341](https://github.com/FriendsofECCE/ECCE/issues/341), [#181](https://github.com/FriendsofECCE/ECCE/issues/181)); later an editor for the boxes.
+1. Workflow templates per field, first redox potentials and battery voltages ([#341](https://github.com/FriendsofECCE/ECCE/issues/341), [#181](https://github.com/FriendsofECCE/ECCE/issues/181)); later an editor for the boxes ([#763](https://github.com/FriendsofECCE/ECCE/issues/763)).
 2. HDF5 converters for MOPAC, CP2K, Quantum ESPRESSO, GROMACS, NWChem and ECCE-QM; orbitals and Hessians carried between workflow steps ([#690](https://github.com/FriendsofECCE/ECCE/issues/690)).
 3. Quantum ESPRESSO for battery work: NEB barriers ([#182](https://github.com/FriendsofECCE/ECCE/issues/182)), bands, MD and phonons ([#153](https://github.com/FriendsofECCE/ECCE/issues/153)).
 4. Periodic Builder: the layer builder ([#357](https://github.com/FriendsofECCE/ECCE/issues/357)).
-5. Teaching-lab set-ups: Gaussian 16 scan, QST3, IRC, thermochemistry and Raman; GROMACS umbrella sampling with WHAM; QSAR.
+5. Teaching-lab set-ups: Gaussian 16 scan, QST3, IRC, thermochemistry and Raman; GROMACS umbrella sampling with WHAM; QSAR ([#762](https://github.com/FriendsofECCE/ECCE/issues/762)).
 6. Quantitative fragment analysis: fragment calculations in the parent basis, overlap populations and OPDOS ([#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#171](https://github.com/FriendsofECCE/ECCE/issues/171)).
 7. Duplicate with Final Orbitals for more codes ([#407](https://github.com/FriendsofECCE/ECCE/issues/407)); copying numbers to the clipboard ([#408](https://github.com/FriendsofECCE/ECCE/issues/408)); one job monitor per compute machine ([#632](https://github.com/FriendsofECCE/ECCE/issues/632)).
 
 **Later**
 - ssh keys in Register Machines ([#245](https://github.com/FriendsofECCE/ECCE/issues/245)).
-- ECCE-QM: an analytic Hessian ([#394](https://github.com/FriendsofECCE/ECCE/issues/394)).
-- Windows and macOS clients against a central server: a real two-machine test.
+- ECCE-QM: analytic Hessian for DFT, open-shell and solvent; closed-shell HF is done ([#394](https://github.com/FriendsofECCE/ECCE/issues/394)).
+- Windows and macOS clients against a central server: a test on two physical machines ([#761](https://github.com/FriendsofECCE/ECCE/issues/761)).
 - Site configuration from the server ([#192](https://github.com/FriendsofECCE/ECCE/issues/192)); local broker with a remote data server ([#246](https://github.com/FriendsofECCE/ECCE/issues/246)).
 - Look ([#210](https://github.com/FriendsofECCE/ECCE/issues/210)); help screenshots ([#219](https://github.com/FriendsofECCE/ECCE/issues/219), [#12](https://github.com/FriendsofECCE/ECCE/issues/12)); a reference manual as a PDF with each release.
 - Vibrational spectra ([#173](https://github.com/FriendsofECCE/ECCE/issues/173)), contour maps ([#215](https://github.com/FriendsofECCE/ECCE/issues/215)).
