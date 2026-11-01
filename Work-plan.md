@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-01 17:58 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-01 19:14 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -9,19 +9,10 @@ work, not a schedule.
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
-## Done since 9.4.6 (not yet released)
+## Done since 9.4.7 (not yet released)
 
 | Item | Issues | Release |
 |---|---|---|
-| Input generators replace the template reliably (Windows clients: NWChem, Gaussian) | — | 9.4.7 and 9.5.0 |
-| An ORCA error box is named by its sentence (e.g. optimisation out of cycles) | [#755](https://github.com/FriendsofECCE/ECCE/issues/755) | 9.4.7 and 9.5.0 |
-| 'Optimisation converged in N steps' also when the code's own line is missing | [#722](https://github.com/FriendsofECCE/ECCE/issues/722) | 9.4.7 and 9.5.0 |
-| GROMACS study chain: a task starts from its provider's final .gro and waits while the provider is not complete | [#735](https://github.com/FriendsofECCE/ECCE/issues/735) | 9.4.7 and 9.5.0 |
-| Terminate in the right-click menu of a running MD study task | [#731](https://github.com/FriendsofECCE/ECCE/issues/731) | 9.4.7 and 9.5.0 |
-| GROMACS density plotted against time; each density point once | [#738](https://github.com/FriendsofECCE/ECCE/issues/738), [#756](https://github.com/FriendsofECCE/ECCE/issues/756) | 9.4.7 and 9.5.0 |
-| A job ended by the scheduler waits for its output to settle before it is stored (cause not yet confirmed) | [#732](https://github.com/FriendsofECCE/ECCE/issues/732) | 9.4.7 and 9.5.0 |
-| Density Map: Å unit, zero-density text, no spurious node ring; spherical average from r = 0 | [#744](https://github.com/FriendsofECCE/ECCE/issues/744) | 9.4.7 and 9.5.0 |
-| A running GROMACS job's trajectory can be played | [#752](https://github.com/FriendsofECCE/ECCE/issues/752) | 9.4.7 and 9.5.0 |
 | xtb (GFN2-xTB) as a code, with import of runs made outside ECCE; xtb Molecular Dynamics | [#362](https://github.com/FriendsofECCE/ECCE/issues/362), [#682](https://github.com/FriendsofECCE/ECCE/issues/682) | 9.5.0 |
 | CREST as a code: conformer search, protonation sites, tautomers, solvation shell (QCG not yet run: #758) | [#682](https://github.com/FriendsofECCE/ECCE/issues/682), [#758](https://github.com/FriendsofECCE/ECCE/issues/758) | 9.5.0 |
 | ML potential code (ASE runner, MACE first): energies and geometries, with cell relaxation, for screening | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.0 |
@@ -33,31 +24,26 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Gaussian 16 IRC settings | [#688](https://github.com/FriendsofECCE/ECCE/issues/688) | 9.5.0 |
 | AGENTS.md: a guide for scripts and AI assistants to use ECCE from the command line, installed with ECCE | [#759](https://github.com/FriendsofECCE/ECCE/issues/759) | 9.5.0 |
 | `ecce-check-props` finds stored properties with the wrong value count; such a table warns once instead of asserting at start | [#719](https://github.com/FriendsofECCE/ECCE/issues/719), [#722](https://github.com/FriendsofECCE/ECCE/issues/722) | 9.5.0 |
-| Large ORCA MO tables no longer come out a few values short (coefficients of 100 or more that run together); Re-Parse Outputs repairs stored ones | [#719](https://github.com/FriendsofECCE/ECCE/issues/719) | 9.4.7 and 9.5.0 |
 | Recipes, stage 1: Apply Recipe with a live preview, TS search with IRC and Conformers recipes, the method (Gaussian 16, ORCA, ECCE-QM) and basis set of each role, Apply Recipe from here in a box's menu, rules applied again when a structure is stored, a key-data box at the end, Save Workflow as Recipe | [#710](https://github.com/FriendsofECCE/ECCE/issues/710) | 9.5.0 |
 | Organic reaction examples: the SN2 and Diels–Alder IRCs show the TS orbitals | [#751](https://github.com/FriendsofECCE/ECCE/issues/751) | 9.5.0 |
-| MO diagram: correlation lines reach the level past a long label; a status line says the diagram shows canonical MOs while the MOs panel lists localised ones | [#745](https://github.com/FriendsofECCE/ECCE/issues/745) | 9.4.7 and 9.5.0 |
-| An ion's dipole moment (ECCE-QM) is given about the centre of mass; the origin is shown next to the value (ECCE-QM, ORCA) | [#746](https://github.com/FriendsofECCE/ECCE/issues/746) | 9.4.7 and 9.5.0 |
-| Electron-affinity example at PBE0/aug-cc-pVDZ: Be⁻ and N⁻ come out unbound, as observed | [#747](https://github.com/FriendsofECCE/ECCE/issues/747) | 9.4.7 and 9.5.0 |
-| Builder: clicking a measured value opens the prompt to type a new value | [#716](https://github.com/FriendsofECCE/ECCE/issues/716) | 9.4.7 and 9.5.0 |
-| Organizer: a calculation renamed or removed elsewhere says so instead of 'password protected' | [#683](https://github.com/FriendsofECCE/ECCE/issues/683) | 9.4.7 and 9.5.0 |
-| Calculation summary: Remaining on submission removed; Progress box blocks in a fixed order per code; Launcher button aligned with the Machine row | [#737](https://github.com/FriendsofECCE/ECCE/issues/737), [#753](https://github.com/FriendsofECCE/ECCE/issues/753) | 9.4.7 and 9.5.0 |
 | ECCE-QM: the Basis Set Tool and every library basis set, as for the other codes | [#765](https://github.com/FriendsofECCE/ECCE/issues/765) | 9.5.0 |
 | Density Profile: square-root y axis; zooming keeps the bottom of the axis | [#715](https://github.com/FriendsofECCE/ECCE/issues/715) | 9.5.0 |
 | `ecce-annotate` and annotation= on create/setup/mdsetup: annotations from the command line | [#742](https://github.com/FriendsofECCE/ECCE/issues/742) | 9.5.0 |
 | Launcher: threads per MPI rank (Slurm cpus-per-task, OMP_NUM_THREADS, CP2K psmp); memory shown per node | [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.0 |
 | Local by default (no question at first start); Preferences > Data with the local folder and a list of servers; Add Server (SSH folder or ECCE server) | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
+| Organizer: added ECCE servers as their own trees, each with its own login | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
+| CP2K: mixing alpha, Broyden history, Added MOs; Print HOMO-LUMO gap stores the gap (CP2K 2023.1 output still to check) | [#698](https://github.com/FriendsofECCE/ECCE/issues/698) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| 9.4.7: bug-fix release of the 9.4 line (fixes above marked 9.4.7); tagged, packages building | — | 9.4.7 |
-| CP2K: copy-back of cubes and PDOS from the deck, a per-pattern copy log; diagonalisation settings and the band gap | [#720](https://github.com/FriendsofECCE/ECCE/issues/720), [#698](https://github.com/FriendsofECCE/ECCE/issues/698) | 9.5.0 |
+| CP2K: copy-back of PDOS from the deck, a per-pattern copy log | [#720](https://github.com/FriendsofECCE/ECCE/issues/720) | 9.5.0 |
+| CP2K: an out-of-memory kill names the HFX memory estimate | [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.0 |
 | MD: copy back xtc/edr/tpr with a size limit; a chained task continues the clock | [#743](https://github.com/FriendsofECCE/ECCE/issues/743) | 9.5.0 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.5.0 |
 | ECCE-QM IRC: the two directions end in different minima; then the SN2 IRC example in ECCE-QM | [#764](https://github.com/FriendsofECCE/ECCE/issues/764), [#449](https://github.com/FriendsofECCE/ECCE/issues/449) | 9.5.0 |
-| Servers in the Organizer as their own trees, with a login per server; then SSH folders (SFTP) | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
+| Servers: launching from a server tree (a login per server for the job tools), then SSH folders (SFTP) | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
 
 ## Planned, in order
