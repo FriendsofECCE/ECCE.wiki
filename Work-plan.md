@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-01 14:05 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-01 14:35 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -39,12 +39,14 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | MO diagram: correlation lines reach the level past a long label; a status line says the diagram shows canonical MOs while the MOs panel lists localised ones | [#745](https://github.com/FriendsofECCE/ECCE/issues/745) | 9.4.7 and 9.5.0 |
 | An ion's dipole moment (ECCE-QM) is given about the centre of mass; the origin is shown next to the value (ECCE-QM, ORCA) | [#746](https://github.com/FriendsofECCE/ECCE/issues/746) | 9.4.7 and 9.5.0 |
 | Electron-affinity example at PBE0/aug-cc-pVDZ: Be⁻ and N⁻ come out unbound, as observed | [#747](https://github.com/FriendsofECCE/ECCE/issues/747) | 9.4.7 and 9.5.0 |
+| Calculation summary: Remaining on submission removed; Progress box blocks in a fixed order per code; Launcher button aligned with the Machine row | [#737](https://github.com/FriendsofECCE/ECCE/issues/737), [#753](https://github.com/FriendsofECCE/ECCE/issues/753) | 9.4.7 and 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| Calculation summary: Remaining on submission removed; Progress box blocks in a fixed order per code; Launcher button aligned with the Machine row | [#737](https://github.com/FriendsofECCE/ECCE/issues/737), [#753](https://github.com/FriendsofECCE/ECCE/issues/753) | 9.4.x and 9.5.0 |
+| Organizer: a calculation renamed or removed elsewhere says so instead of 'password protected' | [#683](https://github.com/FriendsofECCE/ECCE/issues/683) | 9.5.0 |
+| Builder: clicking a measured value opens the prompt to type a new value | [#716](https://github.com/FriendsofECCE/ECCE/issues/716) | 9.5.0 |
 | Builder tests failing on main (Delete with the focus in the Log or the 3-D view; mode lines) | [#679](https://github.com/FriendsofECCE/ECCE/issues/679) | 9.5.0 |
 | SN2 IRC in ECCE-QM, run to both minima (for an ECCE-QM reaction example) | [#449](https://github.com/FriendsofECCE/ECCE/issues/449), [#751](https://github.com/FriendsofECCE/ECCE/issues/751) | examples |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
