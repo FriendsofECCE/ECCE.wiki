@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-01 16:49 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-01 17:58 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -46,17 +46,18 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Density Profile: square-root y axis; zooming keeps the bottom of the axis | [#715](https://github.com/FriendsofECCE/ECCE/issues/715) | 9.5.0 |
 | `ecce-annotate` and annotation= on create/setup/mdsetup: annotations from the command line | [#742](https://github.com/FriendsofECCE/ECCE/issues/742) | 9.5.0 |
 | Launcher: threads per MPI rank (Slurm cpus-per-task, OMP_NUM_THREADS, CP2K psmp); memory shown per node | [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.0 |
+| Local by default (no question at first start); Preferences > Data with the local folder and a list of servers; Add Server (SSH folder or ECCE server) | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| 9.4.7: bug-fix release of the 9.4 line (fixes above marked 9.4.7); teaching set running | — | 9.4.7 |
-| Local by default (no question at first start); Preferences > Data with a list of servers and Add Server (first part) | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
+| 9.4.7: bug-fix release of the 9.4 line (fixes above marked 9.4.7); tagged, packages building | — | 9.4.7 |
 | CP2K: copy-back of cubes and PDOS from the deck, a per-pattern copy log; diagonalisation settings and the band gap | [#720](https://github.com/FriendsofECCE/ECCE/issues/720), [#698](https://github.com/FriendsofECCE/ECCE/issues/698) | 9.5.0 |
 | MD: copy back xtc/edr/tpr with a size limit; a chained task continues the clock | [#743](https://github.com/FriendsofECCE/ECCE/issues/743) | 9.5.0 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.5.0 |
 | ECCE-QM IRC: the two directions end in different minima; then the SN2 IRC example in ECCE-QM | [#764](https://github.com/FriendsofECCE/ECCE/issues/764), [#449](https://github.com/FriendsofECCE/ECCE/issues/449) | 9.5.0 |
+| Servers in the Organizer as their own trees, with a login per server; then SSH folders (SFTP) | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
 
 ## Planned, in order
@@ -64,7 +65,6 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Item | Issues | Release |
 |---|---|---|
 | Open tickets: bug fixes, in order of severity | [#712](https://github.com/FriendsofECCE/ECCE/issues/712) | 9.4.x / 9.5.0 |
-| Servers in the Organizer as their own trees: an SSH folder (SFTP) or an ECCE server; configured installations unchanged | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
 | CP2K hybrids: HFX MAX_MEMORY from memory and ranks per node; an OOM kill reported with HFX_MEM_INFO | [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.x |
 | Ensemble table for CREST: grouped by coordination pattern, growing while CREST runs, superpose, new calculation from selected | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
 | ORCA IRC end-point orbitals; Gaussian 16 IRC orbitals | [#751](https://github.com/FriendsofECCE/ECCE/issues/751) | 9.5.x |
