@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-01 16:30 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-01 16:45 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -44,6 +44,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Calculation summary: Remaining on submission removed; Progress box blocks in a fixed order per code; Launcher button aligned with the Machine row | [#737](https://github.com/FriendsofECCE/ECCE/issues/737), [#753](https://github.com/FriendsofECCE/ECCE/issues/753) | 9.4.7 and 9.5.0 |
 | ECCE-QM: the Basis Set Tool and every library basis set, as for the other codes | [#765](https://github.com/FriendsofECCE/ECCE/issues/765) | 9.5.0 |
 | Density Profile: square-root y axis; zooming keeps the bottom of the axis | [#715](https://github.com/FriendsofECCE/ECCE/issues/715) | 9.5.0 |
+| `ecce-annotate` and annotation= on create/setup/mdsetup: annotations from the command line | [#742](https://github.com/FriendsofECCE/ECCE/issues/742) | 9.5.0 |
 
 ## In progress
 
@@ -53,7 +54,6 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Launcher: MPI ranks × OpenMP threads and memory per job (CP2K hybrids) | [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.0 |
 | CP2K: copy-back of cubes and PDOS from the deck, a per-pattern copy log; diagonalisation settings and the band gap | [#720](https://github.com/FriendsofECCE/ECCE/issues/720), [#698](https://github.com/FriendsofECCE/ECCE/issues/698) | 9.5.0 |
 | MD: copy back xtc/edr/tpr with a size limit; a chained task continues the clock | [#743](https://github.com/FriendsofECCE/ECCE/issues/743) | 9.5.0 |
-| `ecce-annotate` and annotation= on the command line | [#742](https://github.com/FriendsofECCE/ECCE/issues/742) | 9.5.0 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.5.0 |
 | ECCE-QM IRC: the two directions end in different minima; then the SN2 IRC example in ECCE-QM | [#764](https://github.com/FriendsofECCE/ECCE/issues/764), [#449](https://github.com/FriendsofECCE/ECCE/issues/449) | 9.5.0 |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
