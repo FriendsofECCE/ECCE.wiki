@@ -72,6 +72,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 Please claim an issue before starting; see
 [Working alongside others](https://github.com/FriendsofECCE/ECCE/blob/main/CONTRIBUTING.md#working-alongside-others).
+| ECCE-QM: the Basis Set Tool and every library basis set, as for the other codes | [#765](https://github.com/FriendsofECCE/ECCE/issues/765) | 9.5.0 |
 
 ## Longer term
 
