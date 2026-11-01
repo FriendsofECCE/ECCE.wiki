@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-01 12:20 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-01 13:00 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -36,11 +36,16 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Large ORCA MO tables no longer come out a few values short (coefficients of 100 or more that run together); Re-Parse Outputs repairs stored ones | [#719](https://github.com/FriendsofECCE/ECCE/issues/719) | 9.4.7 and 9.5.0 |
 | Recipes, stage 1: Apply Recipe with a live preview, TS search with IRC and Conformers recipes, the method (Gaussian 16, ORCA) and basis set of each role, rules applied again when a structure is stored, a key-data box at the end, Save Workflow as Recipe | [#710](https://github.com/FriendsofECCE/ECCE/issues/710) | 9.5.0 |
 | Organic reaction examples: the SN2 and Diels–Alder IRCs show the TS orbitals | [#751](https://github.com/FriendsofECCE/ECCE/issues/751) | 9.5.0 |
+| MO diagram: correlation lines reach the level past a long label; a status line says the diagram shows canonical MOs while the MOs panel lists localised ones | [#745](https://github.com/FriendsofECCE/ECCE/issues/745) | 9.4.7 and 9.5.0 |
+| An ion's dipole moment (ECCE-QM) is given about the centre of mass; the origin is shown next to the value (ECCE-QM, ORCA) | [#746](https://github.com/FriendsofECCE/ECCE/issues/746) | 9.4.7 and 9.5.0 |
+| Electron-affinity example at PBE0/aug-cc-pVDZ: Be⁻ and N⁻ come out unbound, as observed | [#747](https://github.com/FriendsofECCE/ECCE/issues/747) | 9.4.7 and 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
+| Recipes, stage 3: ECCE-QM method from the recipe, Apply Recipe from a box's menu, the Where row | [#710](https://github.com/FriendsofECCE/ECCE/issues/710) | 9.5.0 |
+| Builder tests failing on main (Delete with the focus in the Log or the 3-D view; mode lines) | [#679](https://github.com/FriendsofECCE/ECCE/issues/679) | 9.5.0 |
 | SN2 IRC in ECCE-QM, run to both minima (for an ECCE-QM reaction example) | [#449](https://github.com/FriendsofECCE/ECCE/issues/449), [#751](https://github.com/FriendsofECCE/ECCE/issues/751) | examples |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
 
@@ -48,7 +53,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 | Item | Issues | Release |
 |---|---|---|
-| Open tickets: bug fixes, both agents, in order of severity | [#745](https://github.com/FriendsofECCE/ECCE/issues/745) (in progress), [#746](https://github.com/FriendsofECCE/ECCE/issues/746) (in progress), [#753](https://github.com/FriendsofECCE/ECCE/issues/753), [#747](https://github.com/FriendsofECCE/ECCE/issues/747), [#712](https://github.com/FriendsofECCE/ECCE/issues/712), [#737](https://github.com/FriendsofECCE/ECCE/issues/737) | 9.4.7 / 9.5.0 |
+| Open tickets: bug fixes, both agents, in order of severity | [#753](https://github.com/FriendsofECCE/ECCE/issues/753), [#712](https://github.com/FriendsofECCE/ECCE/issues/712), [#737](https://github.com/FriendsofECCE/ECCE/issues/737) | 9.4.7 / 9.5.0 |
 | 9.4.7: bug-fix release of the 9.4 line (fixes above marked 9.4.7) | — | 9.4.7 |
 | Ensemble table for CREST: grouped by coordination pattern, growing while CREST runs, superpose, new calculation from selected | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
 | ORCA IRC end-point orbitals; Gaussian 16 IRC orbitals | [#751](https://github.com/FriendsofECCE/ECCE/issues/751) | 9.5.x |
