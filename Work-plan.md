@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-01 16:45 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-01 16:40 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
