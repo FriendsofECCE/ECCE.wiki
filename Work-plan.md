@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-01 20:09 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-01 20:42 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -32,6 +32,8 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Launcher: threads per MPI rank (Slurm cpus-per-task, OMP_NUM_THREADS, CP2K psmp); memory shown per node | [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.0 |
 | Local by default (no question at first start); Preferences > Data with the local folder and a list of servers; Add Server (SSH folder or ECCE server) | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
 | Organizer: added ECCE servers as their own trees, each with its own login; calculations in them are launched and stored there | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
+| CP2K: *.pdos copied back when the deck has &PDOS; the copy log lists each pattern's files | [#720](https://github.com/FriendsofECCE/ECCE/issues/720) | 9.5.0 |
+| SSH folders: the storage backend (SFTP over ECCE's ssh login, with a lock on the server) | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
 | CP2K: an out-of-memory kill quotes CP2K's HFX memory estimate | [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.0 |
 | CP2K: mixing alpha, Broyden history, Added MOs; Print HOMO-LUMO gap stores the gap (CP2K 2023.1 output still to check) | [#698](https://github.com/FriendsofECCE/ECCE/issues/698) | 9.5.0 |
 
@@ -39,12 +41,12 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 | Item | Issues | Release |
 |---|---|---|
-| CP2K: copy-back of PDOS from the deck, a per-pattern copy log | [#720](https://github.com/FriendsofECCE/ECCE/issues/720) | 9.5.0 |
+| Progress box: the Incomplete reason wraps; the quoted scheduler text is shortened | [#677](https://github.com/FriendsofECCE/ECCE/issues/677) | 9.5.0 |
 | CP2K: a basis and a potential file per element row; six rows | [#697](https://github.com/FriendsofECCE/ECCE/issues/697) | 9.5.0 |
 | MD: copy back xtc/edr/tpr with a size limit; a chained task continues the clock | [#743](https://github.com/FriendsofECCE/ECCE/issues/743) | 9.5.0 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.5.0 |
 | ECCE-QM IRC: the two directions end in different minima; then the SN2 IRC example in ECCE-QM | [#764](https://github.com/FriendsofECCE/ECCE/issues/764), [#449](https://github.com/FriendsofECCE/ECCE/issues/449) | 9.5.0 |
-| SSH folders (SFTP) as server trees | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
+| SSH folders as Organizer trees: Test connection, launching | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
 
 ## Planned, in order
