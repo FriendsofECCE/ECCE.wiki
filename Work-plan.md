@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-01 10:30 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-01 11:15 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -32,12 +32,12 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | ORCA IRC: the MOs ORCA prints are offered as the TS point's orbitals | [#751](https://github.com/FriendsofECCE/ECCE/issues/751) | 9.5.0 |
 | Gaussian 16 IRC settings | [#688](https://github.com/FriendsofECCE/ECCE/issues/688) | 9.5.0 |
 | AGENTS.md: a guide for scripts and AI assistants to use ECCE from the command line, installed with ECCE | [#759](https://github.com/FriendsofECCE/ECCE/issues/759) | 9.5.0 |
+| `ecce-check-props` finds stored properties with the wrong value count; such a table warns once instead of asserting at start | [#719](https://github.com/FriendsofECCE/ECCE/issues/719), [#722](https://github.com/FriendsofECCE/ECCE/issues/722) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| Organizer start assertion from a stored table property; CP2K converged optimisation shown as stopped (live monitor's last snapshot) | [#719](https://github.com/FriendsofECCE/ECCE/issues/719), [#722](https://github.com/FriendsofECCE/ECCE/issues/722) | 9.4.7 / 9.5.0 |
 | Recipes: Apply Recipe with a live preview, TS search with IRC and Conformers recipes, a key-data box at the end, Save Workflow as Recipe | [#710](https://github.com/FriendsofECCE/ECCE/issues/710) | 9.5.0 |
 | Organic reaction examples (SN2, Diels–Alder) rerun with orbitals; timing of the same IRCs in ECCE-QM | [#449](https://github.com/FriendsofECCE/ECCE/issues/449), [#751](https://github.com/FriendsofECCE/ECCE/issues/751) | examples |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
@@ -46,6 +46,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 | Item | Issues | Release |
 |---|---|---|
+| Large ORCA MO tables a few values short: fix the parser, then Re-Parse Outputs | [#719](https://github.com/FriendsofECCE/ECCE/issues/719) | 9.4.7 / 9.5.0 |
 | Open tickets: bug fixes, both agents, in order of severity | [#753](https://github.com/FriendsofECCE/ECCE/issues/753), [#719](https://github.com/FriendsofECCE/ECCE/issues/719), [#745](https://github.com/FriendsofECCE/ECCE/issues/745), [#746](https://github.com/FriendsofECCE/ECCE/issues/746), [#747](https://github.com/FriendsofECCE/ECCE/issues/747), [#712](https://github.com/FriendsofECCE/ECCE/issues/712), [#722](https://github.com/FriendsofECCE/ECCE/issues/722), [#737](https://github.com/FriendsofECCE/ECCE/issues/737) | 9.4.7 / 9.5.0 |
 | 9.4.7: bug-fix release of the 9.4 line (fixes above marked 9.4.7) | — | 9.4.7 |
 | Ensemble table for CREST: grouped by coordination pattern, growing while CREST runs, superpose, new calculation from selected | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
