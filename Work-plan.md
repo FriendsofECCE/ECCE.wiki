@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-01 14:30 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-01 17:10 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -42,29 +42,35 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Builder: clicking a measured value opens the prompt to type a new value | [#716](https://github.com/FriendsofECCE/ECCE/issues/716) | 9.4.7 and 9.5.0 |
 | Organizer: a calculation renamed or removed elsewhere says so instead of 'password protected' | [#683](https://github.com/FriendsofECCE/ECCE/issues/683) | 9.4.7 and 9.5.0 |
 | Calculation summary: Remaining on submission removed; Progress box blocks in a fixed order per code; Launcher button aligned with the Machine row | [#737](https://github.com/FriendsofECCE/ECCE/issues/737), [#753](https://github.com/FriendsofECCE/ECCE/issues/753) | 9.4.7 and 9.5.0 |
+| ECCE-QM: the Basis Set Tool and every library basis set, as for the other codes | [#765](https://github.com/FriendsofECCE/ECCE/issues/765) | 9.5.0 |
+| Density Profile: square-root y axis; zooming keeps the bottom of the axis | [#715](https://github.com/FriendsofECCE/ECCE/issues/715) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| Builder tests failing on main (Delete with the focus in the Log or the 3-D view; mode lines) | [#679](https://github.com/FriendsofECCE/ECCE/issues/679) | 9.5.0 |
-| SN2 IRC in ECCE-QM, run to both minima (for an ECCE-QM reaction example) | [#449](https://github.com/FriendsofECCE/ECCE/issues/449), [#751](https://github.com/FriendsofECCE/ECCE/issues/751) | examples |
+| 9.4.7: bug-fix release of the 9.4 line (fixes above marked 9.4.7); teaching set running | — | 9.4.7 |
+| Launcher: MPI ranks × OpenMP threads and memory per job (CP2K hybrids) | [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.0 |
+| CP2K: copy-back of cubes and PDOS from the deck, a per-pattern copy log; diagonalisation settings and the band gap | [#720](https://github.com/FriendsofECCE/ECCE/issues/720), [#698](https://github.com/FriendsofECCE/ECCE/issues/698) | 9.5.0 |
+| MD: copy back xtc/edr/tpr with a size limit; a chained task continues the clock | [#743](https://github.com/FriendsofECCE/ECCE/issues/743) | 9.5.0 |
+| `ecce-annotate` and annotation= on the command line | [#742](https://github.com/FriendsofECCE/ECCE/issues/742) | 9.5.0 |
+| Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.5.0 |
+| ECCE-QM IRC: the two directions end in different minima; then the SN2 IRC example in ECCE-QM | [#764](https://github.com/FriendsofECCE/ECCE/issues/764), [#449](https://github.com/FriendsofECCE/ECCE/issues/449) | 9.5.0 |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
 
 ## Planned, in order
 
 | Item | Issues | Release |
 |---|---|---|
-| Open tickets: bug fixes, both agents, in order of severity | [#712](https://github.com/FriendsofECCE/ECCE/issues/712) | 9.4.7 / 9.5.0 |
-| 9.4.7: bug-fix release of the 9.4 line (fixes above marked 9.4.7) | — | 9.4.7 |
+| Open tickets: bug fixes, in order of severity | [#712](https://github.com/FriendsofECCE/ECCE/issues/712) | 9.4.x / 9.5.0 |
+| Local by default (no question at first start); a server added in the Organizer as a second tree: an SSH folder (SFTP) or an ECCE data server; configured installations unchanged | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
 | Ensemble table for CREST: grouped by coordination pattern, growing while CREST runs, superpose, new calculation from selected | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
 | ORCA IRC end-point orbitals; Gaussian 16 IRC orbitals | [#751](https://github.com/FriendsofECCE/ECCE/issues/751) | 9.5.x |
 | IRC playback with the selected MO following the path (opt-in) | [#757](https://github.com/FriendsofECCE/ECCE/issues/757) | 9.5.x |
 | Feature tour: all capabilities with examples, generated as a PDF and a wiki page at every release | [#760](https://github.com/FriendsofECCE/ECCE/issues/760) | 9.5.x |
 | CREST QCG with a working xtb; ML potential: vibrations, MD, structure search, step into CP2K/QE | [#758](https://github.com/FriendsofECCE/ECCE/issues/758), [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
 | Chains that run on their own; GROMACS calculations outside studies; remaining allocation on submission (design first) | [#736](https://github.com/FriendsofECCE/ECCE/issues/736), [#740](https://github.com/FriendsofECCE/ECCE/issues/740), [#737](https://github.com/FriendsofECCE/ECCE/issues/737) | 9.5.x |
-| MD: copy back xtc/edr/tpr; annotations from the command line; ranks × threads and memory per rank | [#743](https://github.com/FriendsofECCE/ECCE/issues/743), [#742](https://github.com/FriendsofECCE/ECCE/issues/742), [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.x |
-| Density difference; Density Profile along a line as electrons per Å; intermolecular-interaction examples | [#726](https://github.com/FriendsofECCE/ECCE/issues/726), [#749](https://github.com/FriendsofECCE/ECCE/issues/749), [#724](https://github.com/FriendsofECCE/ECCE/issues/724) | 9.5.x |
+| Density Profile along a line as electrons per Å; intermolecular-interaction examples | [#749](https://github.com/FriendsofECCE/ECCE/issues/749), [#724](https://github.com/FriendsofECCE/ECCE/issues/724) | 9.5.x |
 | ECCE-QM: D3(BJ), range-separated hybrids, CIS/TD-DFT | [#453](https://github.com/FriendsofECCE/ECCE/issues/453), [#563](https://github.com/FriendsofECCE/ECCE/issues/563), [#454](https://github.com/FriendsofECCE/ECCE/issues/454) | later |
 | Remaining from the earlier agreed order: hand-check findings, Opt+Freq results during frequencies, CP2K requests, per-point orbitals for ORCA/G16 scans, MD playback speed, test fixes, example fixes, Compare spectra, MO Diagram labels, NWChem import, ECCE-QM LiF gradient, spring lab run-through, one job monitor per machine, bond orders, MD analysis and Prepare sources, GROMACS on GPUs, example sets as a package | [#611](https://github.com/FriendsofECCE/ECCE/issues/611), [#602](https://github.com/FriendsofECCE/ECCE/issues/602), [#589](https://github.com/FriendsofECCE/ECCE/issues/589), [#590](https://github.com/FriendsofECCE/ECCE/issues/590), [#591](https://github.com/FriendsofECCE/ECCE/issues/591), [#592](https://github.com/FriendsofECCE/ECCE/issues/592), [#595](https://github.com/FriendsofECCE/ECCE/issues/595), [#549](https://github.com/FriendsofECCE/ECCE/issues/549), [#570](https://github.com/FriendsofECCE/ECCE/issues/570), [#603](https://github.com/FriendsofECCE/ECCE/issues/603), [#610](https://github.com/FriendsofECCE/ECCE/issues/610), [#474](https://github.com/FriendsofECCE/ECCE/issues/474), [#560](https://github.com/FriendsofECCE/ECCE/issues/560), [#561](https://github.com/FriendsofECCE/ECCE/issues/561), [#545](https://github.com/FriendsofECCE/ECCE/issues/545), [#562](https://github.com/FriendsofECCE/ECCE/issues/562), [#542](https://github.com/FriendsofECCE/ECCE/issues/542), [#567](https://github.com/FriendsofECCE/ECCE/issues/567), [#568](https://github.com/FriendsofECCE/ECCE/issues/568), [#564](https://github.com/FriendsofECCE/ECCE/issues/564), [#632](https://github.com/FriendsofECCE/ECCE/issues/632), [#577](https://github.com/FriendsofECCE/ECCE/issues/577), [#576](https://github.com/FriendsofECCE/ECCE/issues/576), [#575](https://github.com/FriendsofECCE/ECCE/issues/575), [#483](https://github.com/FriendsofECCE/ECCE/issues/483), [#540](https://github.com/FriendsofECCE/ECCE/issues/540), [#543](https://github.com/FriendsofECCE/ECCE/issues/543), [#526](https://github.com/FriendsofECCE/ECCE/issues/526), [#447](https://github.com/FriendsofECCE/ECCE/issues/447), [#569](https://github.com/FriendsofECCE/ECCE/issues/569) | later |
 | Structures: CIF open/save, structures from databases, powder XRD | [#358](https://github.com/FriendsofECCE/ECCE/issues/358), [#586](https://github.com/FriendsofECCE/ECCE/issues/586), [#587](https://github.com/FriendsofECCE/ECCE/issues/587) | later |
@@ -74,7 +80,6 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 Please claim an issue before starting; see
 [Working alongside others](https://github.com/FriendsofECCE/ECCE/blob/main/CONTRIBUTING.md#working-alongside-others).
-| ECCE-QM: the Basis Set Tool and every library basis set, as for the other codes | [#765](https://github.com/FriendsofECCE/ECCE/issues/765) | 9.5.0 |
 
 ## Longer term
 
@@ -109,6 +114,6 @@ Please claim an issue before starting; see
 ## Under consideration
 
 - **Web** ([#249](https://github.com/FriendsofECCE/ECCE/issues/249)): results in a browser (for lectures), then ECCE-QM in the browser (WebAssembly) so small calculations need no installation.
-- Jobs followed by the ECCE server for any machine, including centres
-  with two-factor authentication ([#208](https://github.com/FriendsofECCE/ECCE/issues/208), options B-E).
+- Jobs submitted and followed by the ECCE server for any machine, including centres
+  with two-factor authentication ([#208](https://github.com/FriendsofECCE/ECCE/issues/208), options B-E); after [#767](https://github.com/FriendsofECCE/ECCE/issues/767).
 - A standalone MO diagram tool.
