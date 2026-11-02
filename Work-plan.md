@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-02 18:04 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-02 18:36 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -51,15 +51,18 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Fixes: run dates of short jobs, launch settings that did not apply, xtb import on Windows, Incomplete reason wraps, Details button state, help pages for GROMACS and QE, scans reopen with their symmetry setting, example copies with the newer fields | [#768](https://github.com/FriendsofECCE/ECCE/issues/768), [#741](https://github.com/FriendsofECCE/ECCE/issues/741), [#686](https://github.com/FriendsofECCE/ECCE/issues/686), [#677](https://github.com/FriendsofECCE/ECCE/issues/677), [#676](https://github.com/FriendsofECCE/ECCE/issues/676), [#403](https://github.com/FriendsofECCE/ECCE/issues/403), [#774](https://github.com/FriendsofECCE/ECCE/issues/774), [#773](https://github.com/FriendsofECCE/ECCE/issues/773) | 9.5.0 |
 | Test fixes: Register Machines GUI timeout, ECCE-QM dialog layout check, workflow run-state icon check | [#771](https://github.com/FriendsofECCE/ECCE/issues/771), [#770](https://github.com/FriendsofECCE/ECCE/issues/770), [#775](https://github.com/FriendsofECCE/ECCE/issues/775) | 9.5.0 |
 | `ecce-launch` no longer moves the Organizer's selection; a launch with nothing loaded yet no longer crashes | [#781](https://github.com/FriendsofECCE/ECCE/issues/781) | 9.5.0 |
+| Workflow view: adjustable height between canvas and table; horizontal or vertical flow | [#782](https://github.com/FriendsofECCE/ECCE/issues/782) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| Organizer crash after an ssh login timed out: two fixes merged (no second login through the built-in client; logins leave the password cache to the GUI thread); crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
+| Add Server: a Port field for SSH folders; the port in the ECCE-server address | [#789](https://github.com/FriendsofECCE/ECCE/issues/789) | 9.5.0 |
+| General Chemistry atoms as restricted open-shell, plus Ca, Ti, Cr, Cu | [#788](https://github.com/FriendsofECCE/ECCE/issues/788) | 9.5.0, 9.4.8 |
+| Calculation Editor: crash when switching the code to xTB | [#785](https://github.com/FriendsofECCE/ECCE/issues/785) | 9.5.0 |
+| Organizer crash after an ssh login timed out: no second login through the built-in client; logins and launches leave the password cache to the GUI thread; crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
 | Reaction overview: ΔE/ΔG chart for a set of reactions with the spread over low-frequency treatments | [#709](https://github.com/FriendsofECCE/ECCE/issues/709) | 9.5.0 |
 | MD Compare: several calculations in one plot | [#678](https://github.com/FriendsofECCE/ECCE/issues/678) | 9.5.0 |
-| Workflow view: adjustable height, horizontal or vertical flow | [#782](https://github.com/FriendsofECCE/ECCE/issues/782) | 9.5.0 |
 | CP2K: a basis and a potential file per element row; six rows | [#697](https://github.com/FriendsofECCE/ECCE/issues/697) | 9.5.0 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.5.0 |
 | ECCE-QM IRC: the two directions end in different minima; then the SN2 IRC example in ECCE-QM | [#764](https://github.com/FriendsofECCE/ECCE/issues/764), [#449](https://github.com/FriendsofECCE/ECCE/issues/449) | 9.5.0 |
