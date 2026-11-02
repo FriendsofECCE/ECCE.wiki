@@ -1,4 +1,4 @@
-*Last updated: 2026-11-02 19:09 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-11-02 19:16 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -39,6 +39,7 @@ screenshot if something looks wrong.
 | MD Compare, several runs | File > Open Example Calculations, General Chemistry: open an argon MD calculation, Viewer > Properties > Speed Distribution, Compare..., tick three other argon runs, OK; same in MSD | Four curves in different colours with the runs' names in the legend, in the Organizer's order; Export CSV has a column per run | [#678](https://github.com/FriendsofECCE/ECCE/issues/678) | ba24bd1c |
 | Code bar switch | Open any calculation in the Calculation Editor and click each code button in turn (xtb first) | The editor stays open after every click and the title names the chosen code; the Builder button still opens the Builder | [#785](https://github.com/FriendsofECCE/ECCE/issues/785) | 8656185f |
 | SSH folder on another port | Organizer: Add Server, SSH folder, Port e.g. 2222 for a server whose sshd listens there (or 22 for a normal one); Test connection, Add; open a project in it and launch a short job | Test connection succeeds; the folder's tree works and the job's outputs land in the folder; with port 22 an existing remembered password still works | [#789](https://github.com/FriendsofECCE/ECCE/issues/789) | 7cddcf7f (not in a package yet) |
+| Code icons xTB, CREST, MLP | Organizer: a folder with an xTB, a CREST and an MLP calculation (or New > each kind); look at the tree and the table; open each in the Calculation Editor | xTB shows 'xtb' lettering on purple, CREST three superposed chains on dark violet, MLP 'MLP' on teal, in the tree, the table's Type column and the editor's code bar | [#717](https://github.com/FriendsofECCE/ECCE/issues/717) | 4771579cd (not in a package yet) |
 
 ## Windows
 
