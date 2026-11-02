@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-02 19:45 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-02 21:01 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -76,8 +76,9 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 | Item | Issues | Release |
 |---|---|---|
-| Before 9.5.0: command-line tools on PATH; Checks imaginary-mode threshold; Rank and Checks on a large folder without hanging; the Reaction overview; the Densities category in the Properties list; the Apply Recipe dialog fixes; SSH-folder trees finished; the atom examples; the SN2 workflow example; Reconnect for an incomplete job; a hand-test data pack | [#794](https://github.com/FriendsofECCE/ECCE/issues/794), [#792](https://github.com/FriendsofECCE/ECCE/issues/792), [#793](https://github.com/FriendsofECCE/ECCE/issues/793), [#709](https://github.com/FriendsofECCE/ECCE/issues/709), [#787](https://github.com/FriendsofECCE/ECCE/issues/787), [#710](https://github.com/FriendsofECCE/ECCE/issues/710), [#767](https://github.com/FriendsofECCE/ECCE/issues/767), [#788](https://github.com/FriendsofECCE/ECCE/issues/788), [#784](https://github.com/FriendsofECCE/ECCE/issues/784), [#689](https://github.com/FriendsofECCE/ECCE/issues/689) | 9.5.0 |
-| ECCE-QM restricted open-shell convergence (O, F, S, Cl, Ti); then 9.4.8 | [#790](https://github.com/FriendsofECCE/ECCE/issues/790) | 9.4.8, 9.5.0 |
+| Before 9.5.0: command-line tools on PATH; Checks imaginary-mode threshold; Rank and Checks on a large folder without hanging; the Reaction overview; the Densities category for the volume views; the Apply Recipe dialog fixes; SSH-folder trees finished; the atom examples; the SN2 workflow example; Reconnect for an incomplete job; a hand-test data pack | [#794](https://github.com/FriendsofECCE/ECCE/issues/794), [#792](https://github.com/FriendsofECCE/ECCE/issues/792), [#793](https://github.com/FriendsofECCE/ECCE/issues/793), [#709](https://github.com/FriendsofECCE/ECCE/issues/709), [#787](https://github.com/FriendsofECCE/ECCE/issues/787), [#710](https://github.com/FriendsofECCE/ECCE/issues/710), [#767](https://github.com/FriendsofECCE/ECCE/issues/767), [#788](https://github.com/FriendsofECCE/ECCE/issues/788), [#784](https://github.com/FriendsofECCE/ECCE/issues/784), [#689](https://github.com/FriendsofECCE/ECCE/issues/689) | 9.5.0 |
+| Volume densities in a Densities category: NCI, ELF and LOL, deformation density, Fukui functions (more later: [#798](https://github.com/FriendsofECCE/ECCE/issues/798)) | [#799](https://github.com/FriendsofECCE/ECCE/issues/799), [#800](https://github.com/FriendsofECCE/ECCE/issues/800), [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.0 |
+| ECCE-QM restricted open-shell convergence (O, F, S, Cl; Ti in [#797](https://github.com/FriendsofECCE/ECCE/issues/797)); then 9.4.8 | [#790](https://github.com/FriendsofECCE/ECCE/issues/790) | 9.4.8, 9.5.0 |
 | A Servers button on the toolbar | [#795](https://github.com/FriendsofECCE/ECCE/issues/795) | 9.5.x |
 | Open tickets: bug fixes, in order of severity | [#712](https://github.com/FriendsofECCE/ECCE/issues/712) | 9.4.x / 9.5.0 |
 | CP2K hybrids: HFX MAX_MEMORY from memory and ranks per node; an OOM kill reported with HFX_MEM_INFO | [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.x |
