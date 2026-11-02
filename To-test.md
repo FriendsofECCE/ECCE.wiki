@@ -1,4 +1,4 @@
-*Last updated: 2026-11-02 18:39 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-11-02 18:46 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -37,6 +37,7 @@ screenshot if something looks wrong.
 | Launch preserves selection | Keep one calculation selected in the Organizer. In a terminal, run `ecce-launch <other-calculation-folder>` using the path of another launch-ready calculation with launch settings stored. Watch the Organizer during submission and after it finishes. | The requested calculation launches and its state updates. The Organizer keeps the original tree and table selection and continues showing that calculation's summary. | [#781](https://github.com/FriendsofECCE/ECCE/issues/781) | 5209846b (not in a package yet) |
 | Start with the cluster unreachable | With calculations running or waiting on a password-login cluster (Kebnekaise), disconnect the VPN, then start `ecce` | The Organizer stays open; at most one password window for that cluster; stderr may say 'could not open the ssh connection ... no answer in time', with no 'trying the built-in client' line; the jobs show waiting for login. After reconnecting the VPN, one Run Mgmt > Reconnect brings the monitors back | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9ae7218f (not in a package yet) |
 | MD Compare, several runs | File > Open Example Calculations, General Chemistry: open an argon MD calculation, Viewer > Properties > Speed Distribution, Compare..., tick three other argon runs, OK; same in MSD | Four curves in different colours with the runs' names in the legend, in the Organizer's order; Export CSV has a column per run | [#678](https://github.com/FriendsofECCE/ECCE/issues/678) | ba24bd1c (not in a package yet) |
+| Code bar switch | Open any calculation in the Calculation Editor and click each code button in turn (xtb first) | The editor stays open after every click and the title names the chosen code; the Builder button still opens the Builder | [#785](https://github.com/FriendsofECCE/ECCE/issues/785) | 8656185f (not in a package yet) |
 
 ## Windows
 
