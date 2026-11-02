@@ -50,13 +50,13 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | ORCA: r2SCAN-3c offered; Na⁺ workflow example with MOs in every step | [#772](https://github.com/FriendsofECCE/ECCE/issues/772), [#712](https://github.com/FriendsofECCE/ECCE/issues/712) | 9.5.0 |
 | Fixes: run dates of short jobs, launch settings that did not apply, xtb import on Windows, Incomplete reason wraps, Details button state, help pages for GROMACS and QE, scans reopen with their symmetry setting, example copies with the newer fields | [#768](https://github.com/FriendsofECCE/ECCE/issues/768), [#741](https://github.com/FriendsofECCE/ECCE/issues/741), [#686](https://github.com/FriendsofECCE/ECCE/issues/686), [#677](https://github.com/FriendsofECCE/ECCE/issues/677), [#676](https://github.com/FriendsofECCE/ECCE/issues/676), [#403](https://github.com/FriendsofECCE/ECCE/issues/403), [#774](https://github.com/FriendsofECCE/ECCE/issues/774), [#773](https://github.com/FriendsofECCE/ECCE/issues/773) | 9.5.0 |
 | Test fixes: Register Machines GUI timeout, ECCE-QM dialog layout check, workflow run-state icon check | [#771](https://github.com/FriendsofECCE/ECCE/issues/771), [#770](https://github.com/FriendsofECCE/ECCE/issues/770), [#775](https://github.com/FriendsofECCE/ECCE/issues/775) | 9.5.0 |
+| `ecce-launch` no longer moves the Organizer's selection; a launch with nothing loaded yet no longer crashes | [#781](https://github.com/FriendsofECCE/ECCE/issues/781) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
 | Organizer crash after an ssh login timed out: two fixes merged (no second login through the built-in client; logins leave the password cache to the GUI thread); crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
-| `ecce-launch` no longer moves the Organizer's selection (and a crash with nothing selected); under review | [#781](https://github.com/FriendsofECCE/ECCE/issues/781) | 9.5.0 |
 | Reaction overview: ΔE/ΔG chart for a set of reactions with the spread over low-frequency treatments | [#709](https://github.com/FriendsofECCE/ECCE/issues/709) | 9.5.0 |
 | MD Compare: several calculations in one plot | [#678](https://github.com/FriendsofECCE/ECCE/issues/678) | 9.5.0 |
 | Workflow view: adjustable height, horizontal or vertical flow | [#782](https://github.com/FriendsofECCE/ECCE/issues/782) | 9.5.0 |
