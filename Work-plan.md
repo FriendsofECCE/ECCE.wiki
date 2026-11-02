@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-02 18:55 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-02 19:20 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -55,12 +55,13 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | MD Compare: up to eight calculations of a folder in one plot (Speed Distribution, MSD) | [#678](https://github.com/FriendsofECCE/ECCE/issues/678) | 9.5.0 |
 | Calculation Editor: no crash when the code is switched on the code bar (xTB) | [#785](https://github.com/FriendsofECCE/ECCE/issues/785) | 9.5.0 |
 | Add Server: a Port field for SSH folders; the ECCE-server address takes host:port | [#789](https://github.com/FriendsofECCE/ECCE/issues/789) | 9.5.0 |
+| A cached ssh password is offered only to its own host, port and user (9.4.8 backport pending) | [#791](https://github.com/FriendsofECCE/ECCE/issues/791) | 9.5.0, 9.4.8 |
+| Code icons for xTB, CREST and the ML potential | [#717](https://github.com/FriendsofECCE/ECCE/issues/717) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| A cached ssh password is offered only to its own host and user | [#791](https://github.com/FriendsofECCE/ECCE/issues/791) | 9.5.0, 9.4.8 |
 | ECCE-QM restricted open-shell: convergence for O, F, S, Cl, Ti (needed for the atom examples) | [#790](https://github.com/FriendsofECCE/ECCE/issues/790) | 9.5.0, 9.4.8 |
 | General Chemistry atoms as restricted open-shell, plus Ca, Ti, Cr, Cu | [#788](https://github.com/FriendsofECCE/ECCE/issues/788) | 9.5.0, 9.4.8 |
 | Organizer crash after an ssh login timed out: no second login through the built-in client; logins and launches leave the password cache to the GUI thread; crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
@@ -75,6 +76,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 | Item | Issues | Release |
 |---|---|---|
+| Rank on a large folder without hanging; a hand-test data pack; ECCE-QM restricted open-shell convergence and the atom examples; a Servers button on the toolbar | [#793](https://github.com/FriendsofECCE/ECCE/issues/793), [#790](https://github.com/FriendsofECCE/ECCE/issues/790), [#788](https://github.com/FriendsofECCE/ECCE/issues/788), [#795](https://github.com/FriendsofECCE/ECCE/issues/795) | 9.5.0 |
 | Open tickets: bug fixes, in order of severity | [#712](https://github.com/FriendsofECCE/ECCE/issues/712) | 9.4.x / 9.5.0 |
 | CP2K hybrids: HFX MAX_MEMORY from memory and ranks per node; an OOM kill reported with HFX_MEM_INFO | [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.x |
 | Ensemble table for CREST: grouped by coordination pattern, growing while CREST runs, superpose, new calculation from selected | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
