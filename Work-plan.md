@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-01 20:42 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-02 18:04 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -36,14 +36,31 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | SSH folders: the storage backend (SFTP over ECCE's ssh login, with a lock on the server) | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
 | CP2K: an out-of-memory kill quotes CP2K's HFX memory estimate | [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.0 |
 | CP2K: mixing alpha, Broyden history, Added MOs; Print HOMO-LUMO gap stores the gap (CP2K 2023.1 output still to check) | [#698](https://github.com/FriendsofECCE/ECCE/issues/698) | 9.5.0 |
+| Analysis of a folder: Checks table (state, convergence, imaginary modes, ⟨S²⟩, E, ZPE, G), Rank (ΔE/ΔG per cell, formula unit or site), export for Supporting Information, Exclude with a reason, core-hours booked and used | [#615](https://github.com/FriendsofECCE/ECCE/issues/615), [#703](https://github.com/FriendsofECCE/ECCE/issues/703), [#625](https://github.com/FriendsofECCE/ECCE/issues/625), [#617](https://github.com/FriendsofECCE/ECCE/issues/617), [#627](https://github.com/FriendsofECCE/ECCE/issues/627) | 9.5.0 |
+| Create a series: one setup applied to a list of structures | [#621](https://github.com/FriendsofECCE/ECCE/issues/621) | 9.5.0 |
+| Vibrations: matched bands and shifts between two calculations, difference spectrum, experimental overlay; new calculation displaced along an imaginary mode | [#707](https://github.com/FriendsofECCE/ECCE/issues/707), [#618](https://github.com/FriendsofECCE/ECCE/issues/618) | 9.5.0 |
+| Thermochemistry: G with a chosen low-frequency treatment (RRHO, quasi-RRHO), with the spread | [#692](https://github.com/FriendsofECCE/ECCE/issues/692) | 9.5.0 |
+| Viewer: displacement per element and aligned RMSD between calculations; spin per atom (largest, by element, on the structure) | [#701](https://github.com/FriendsofECCE/ECCE/issues/701), [#616](https://github.com/FriendsofECCE/ECCE/issues/616) | 9.5.0 |
+| Builder: stretch or shrink the bonds of one atom; combine structures from two calculations; Select Within Distance (atoms or whole molecules, periodic images) | [#619](https://github.com/FriendsofECCE/ECCE/issues/619), [#620](https://github.com/FriendsofECCE/ECCE/issues/620), [#662](https://github.com/FriendsofECCE/ECCE/issues/662) | 9.5.0 |
+| Density Map: best-fit and principal planes for non-planar molecules | [#659](https://github.com/FriendsofECCE/ECCE/issues/659) | 9.5.0 |
+| Compare Forces: per-element max/rms \|ΔF\| between two calculations, ΔE per atom for the same method; `ecce-si-export --compare-forces` | [#776](https://github.com/FriendsofECCE/ECCE/issues/776) | 9.5.0 |
+| SSH: reconnect after a dropped connection with the password ECCE already has; optional Remember on this computer | [#777](https://github.com/FriendsofECCE/ECCE/issues/777) | 9.4.8, 9.5.0 |
+| Job monitor: a running job whose output stopped growing is flagged Stalled | [#769](https://github.com/FriendsofECCE/ECCE/issues/769) | 9.5.0 |
+| MD tasks: traj.xtc, ener.edr and topol.tpr copied back (size limit); time continues along a study chain | [#743](https://github.com/FriendsofECCE/ECCE/issues/743) | 9.5.0 |
+| ORCA: r2SCAN-3c offered; Na⁺ workflow example with MOs in every step | [#772](https://github.com/FriendsofECCE/ECCE/issues/772), [#712](https://github.com/FriendsofECCE/ECCE/issues/712) | 9.5.0 |
+| Fixes: run dates of short jobs, launch settings that did not apply, xtb import on Windows, Incomplete reason wraps, Details button state, help pages for GROMACS and QE, scans reopen with their symmetry setting, example copies with the newer fields | [#768](https://github.com/FriendsofECCE/ECCE/issues/768), [#741](https://github.com/FriendsofECCE/ECCE/issues/741), [#686](https://github.com/FriendsofECCE/ECCE/issues/686), [#677](https://github.com/FriendsofECCE/ECCE/issues/677), [#676](https://github.com/FriendsofECCE/ECCE/issues/676), [#403](https://github.com/FriendsofECCE/ECCE/issues/403), [#774](https://github.com/FriendsofECCE/ECCE/issues/774), [#773](https://github.com/FriendsofECCE/ECCE/issues/773) | 9.5.0 |
+| Test fixes: Register Machines GUI timeout, ECCE-QM dialog layout check, workflow run-state icon check | [#771](https://github.com/FriendsofECCE/ECCE/issues/771), [#770](https://github.com/FriendsofECCE/ECCE/issues/770), [#775](https://github.com/FriendsofECCE/ECCE/issues/775) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| Progress box: the Incomplete reason wraps; the quoted scheduler text is shortened | [#677](https://github.com/FriendsofECCE/ECCE/issues/677) | 9.5.0 |
+| Organizer crash after an ssh login timed out: two fixes merged (no second login through the built-in client; logins leave the password cache to the GUI thread); crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
+| `ecce-launch` no longer moves the Organizer's selection (and a crash with nothing selected); under review | [#781](https://github.com/FriendsofECCE/ECCE/issues/781) | 9.5.0 |
+| Reaction overview: ΔE/ΔG chart for a set of reactions with the spread over low-frequency treatments | [#709](https://github.com/FriendsofECCE/ECCE/issues/709) | 9.5.0 |
+| MD Compare: several calculations in one plot | [#678](https://github.com/FriendsofECCE/ECCE/issues/678) | 9.5.0 |
+| Workflow view: adjustable height, horizontal or vertical flow | [#782](https://github.com/FriendsofECCE/ECCE/issues/782) | 9.5.0 |
 | CP2K: a basis and a potential file per element row; six rows | [#697](https://github.com/FriendsofECCE/ECCE/issues/697) | 9.5.0 |
-| MD: copy back xtc/edr/tpr with a size limit; a chained task continues the clock | [#743](https://github.com/FriendsofECCE/ECCE/issues/743) | 9.5.0 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.5.0 |
 | ECCE-QM IRC: the two directions end in different minima; then the SN2 IRC example in ECCE-QM | [#764](https://github.com/FriendsofECCE/ECCE/issues/764), [#449](https://github.com/FriendsofECCE/ECCE/issues/449) | 9.5.0 |
 | SSH folders as Organizer trees: Test connection, launching | [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
