@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-03 11:20 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-03 11:30 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -77,6 +77,7 @@ Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com
 
 | Item | Issues | Release |
 |---|---|---|
+| Rank and Checks Table without freezing the Organizer (large folder, a killed never-run calculation, an empty folder), with progress and Cancel; then the other folder tools | [#793](https://github.com/FriendsofECCE/ECCE/issues/793) | 9.5.0 |
 | Organizer crash after an ssh login timed out: no second login through the built-in client; logins and launches leave the password cache to the GUI thread; crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
 | CP2K: a basis and a potential file per element row; six rows | [#697](https://github.com/FriendsofECCE/ECCE/issues/697) | 9.5.0 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.5.0 |
