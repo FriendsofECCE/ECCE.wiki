@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-03 16:30 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-03 18:40 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -76,12 +76,12 @@ Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com
 | ECCE-QM IRC: the start is relaxed to the saddle and both branches leave from it, so they end in different minima | [#764](https://github.com/FriendsofECCE/ECCE/issues/764) | 9.5.0 |
 | Rank and Checks: a calculation's MO table is no longer loaded for every property read (60 large calculations: 17 s to 0.6 s); Rank with no energies stored | [#793](https://github.com/FriendsofECCE/ECCE/issues/793) | 9.5.0 |
 | Organizer menus: calculation menu with New from This and Run; Checks, SI export, New Series, Compare Forces and the excluded mark command line only; Rank becomes Compare Energies (reference choice, progress); Energy Calculator in Tools; project table: Type with icon, Total energy column | [#805](https://github.com/FriendsofECCE/ECCE/issues/805) | 9.5.0 |
+| CREST ensemble: New Calculation from Selected (multi-select, code asked once, geometry optimisation; workflow steps when the CREST run is a step) | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| CREST ensemble: new calculation from selected conformers | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
 | Aufbau view: textbook staircase that wraps to the left, better use of space, core order, no pi-system option for an atom | [#817](https://github.com/FriendsofECCE/ECCE/issues/817) | 9.4.9, 9.5.0 |
 | General Chemistry atoms Ca, Cr, Cu (Ti waits for #797); aufbau view for d-block atoms | [#788](https://github.com/FriendsofECCE/ECCE/issues/788) | 9.4.9, 9.5.0 |
 | Organizer crash after an ssh login timed out: no second login through the built-in client; logins and launches leave the password cache to the GUI thread; crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
@@ -91,7 +91,7 @@ Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com
 
 | Item | Issues | Release |
 |---|---|---|
-| Before 9.5.0 (feature freeze since 2 November): Organizer menus ([#805](https://github.com/FriendsofECCE/ECCE/issues/805)); CREST ensemble: new calculation from selected conformers ([#708](https://github.com/FriendsofECCE/ECCE/issues/708)); help and release-notes sweep; upgrade check from 9.4; release once the automated tests pass | [#805](https://github.com/FriendsofECCE/ECCE/issues/805), [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
+| Before 9.5.0 (feature freeze since 2 November): help and release-notes sweep; upgrade check from 9.4; release once the automated tests pass | [#805](https://github.com/FriendsofECCE/ECCE/issues/805), [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.6 |
 | Deformation density and Fukui functions (more later: [#798](https://github.com/FriendsofECCE/ECCE/issues/798)) | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.6 |
 | Windows: uninstalling takes very long | [#815](https://github.com/FriendsofECCE/ECCE/issues/815) | 9.4.x / 9.6 |
