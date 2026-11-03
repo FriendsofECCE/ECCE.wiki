@@ -64,10 +64,10 @@ Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com
 | Viewer: trackpad zoom stops with the fingers; pinch and keyboard zoom | [#811](https://github.com/FriendsofECCE/ECCE/issues/811) | 9.5.0, also in 9.4.8 |
 | Properties list: a category keeps its heading with one entry | [#804](https://github.com/FriendsofECCE/ECCE/issues/804) | 9.5.0, also in 9.4.8 |
 | SN2 workflow example: the Gaussian 16 IRC imports as an IRC; an IRC box and Progress box show the TS energy | [#784](https://github.com/FriendsofECCE/ECCE/issues/784) | 9.5.0 (import also in 9.4.8) |
-| Densities category in the Properties panel: 3-D densities, Density Map, Density Profile, NCI, ELF and LOL | [#787](https://github.com/FriendsofECCE/ECCE/issues/787), [#799](https://github.com/FriendsofECCE/ECCE/issues/799), [#800](https://github.com/FriendsofECCE/ECCE/issues/800) | 9.5.0 |
+| Surfaces category in the Properties panel: Density, Spin Density, ESP on Density, ELF, LOL, NCI, with descriptions | [#787](https://github.com/FriendsofECCE/ECCE/issues/787), [#799](https://github.com/FriendsofECCE/ECCE/issues/799), [#800](https://github.com/FriendsofECCE/ECCE/issues/800) | 9.5.0 |
 | Reaction overview: ΔE/ΔG chart for a set of reactions with the spread over low-frequency treatments | [#709](https://github.com/FriendsofECCE/ECCE/issues/709) | 9.5.0 |
 | Every command-line tool on PATH (`ecce-workflow`, `ecce-density-field` added) | [#794](https://github.com/FriendsofECCE/ECCE/issues/794) | 9.5.0 |
-| Checks table: near-zero imaginary modes are not counted; mode counts in the Progress box | [#792](https://github.com/FriendsofECCE/ECCE/issues/792) | 9.5.0 |
+| One imaginary-mode rule (below 1 cm⁻¹ counts as zero) in Checks, Progress, export and thermochemistry | [#792](https://github.com/FriendsofECCE/ECCE/issues/792) | 9.5.0 |
 | Workflow boxes: one result line per box; CREST Progress box (stage, MTD count, structures, lowest energy); a link from a CREST ensemble carries the lowest conformer | [#810](https://github.com/FriendsofECCE/ECCE/issues/810), [#812](https://github.com/FriendsofECCE/ECCE/issues/812) | 9.5.0 |
 | Recipes for CREST protonation sites, tautomers and solvation shell; make a workflow from a calculation | [#808](https://github.com/FriendsofECCE/ECCE/issues/808), [#807](https://github.com/FriendsofECCE/ECCE/issues/807) | 9.5.0 |
 | Reconnect: one rule for every menu and `ecce-reconnect`; greyed out for Completed and Killed | [#689](https://github.com/FriendsofECCE/ECCE/issues/689) | 9.5.0 |
