@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-02 21:01 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-03 10:40 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -9,7 +9,9 @@ work, not a schedule.
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
-## Done since 9.4.7 (not yet released)
+## Done on main for 9.5.0 (not yet released)
+
+Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.8).
 
 | Item | Issues | Release |
 |---|---|---|
@@ -44,7 +46,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Builder: stretch or shrink the bonds of one atom; combine structures from two calculations; Select Within Distance (atoms or whole molecules, periodic images) | [#619](https://github.com/FriendsofECCE/ECCE/issues/619), [#620](https://github.com/FriendsofECCE/ECCE/issues/620), [#662](https://github.com/FriendsofECCE/ECCE/issues/662) | 9.5.0 |
 | Density Map: best-fit and principal planes for non-planar molecules | [#659](https://github.com/FriendsofECCE/ECCE/issues/659) | 9.5.0 |
 | Compare Forces: per-element max/rms \|ΔF\| between two calculations, ΔE per atom for the same method; `ecce-si-export --compare-forces` | [#776](https://github.com/FriendsofECCE/ECCE/issues/776) | 9.5.0 |
-| SSH: reconnect after a dropped connection with the password ECCE already has; optional Remember on this computer | [#777](https://github.com/FriendsofECCE/ECCE/issues/777) | 9.4.8, 9.5.0 |
+| SSH: reconnect after a dropped connection with the password ECCE already has; optional Remember on this computer | [#777](https://github.com/FriendsofECCE/ECCE/issues/777) | 9.5.0 (fix part also in 9.4.8) |
 | Job monitor: a running job whose output stopped growing is flagged Stalled | [#769](https://github.com/FriendsofECCE/ECCE/issues/769) | 9.5.0 |
 | MD tasks: traj.xtc, ener.edr and topol.tpr copied back (size limit); time continues along a study chain | [#743](https://github.com/FriendsofECCE/ECCE/issues/743) | 9.5.0 |
 | ORCA: r2SCAN-3c offered; Na⁺ workflow example with MOs in every step | [#772](https://github.com/FriendsofECCE/ECCE/issues/772), [#712](https://github.com/FriendsofECCE/ECCE/issues/712) | 9.5.0 |
@@ -55,17 +57,27 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | MD Compare: up to eight calculations of a folder in one plot (Speed Distribution, MSD) | [#678](https://github.com/FriendsofECCE/ECCE/issues/678) | 9.5.0 |
 | Calculation Editor: no crash when the code is switched on the code bar (xTB) | [#785](https://github.com/FriendsofECCE/ECCE/issues/785) | 9.5.0 |
 | Add Server: a Port field for SSH folders; the ECCE-server address takes host:port | [#789](https://github.com/FriendsofECCE/ECCE/issues/789) | 9.5.0 |
-| A cached ssh password is offered only to its own host, port and user (9.4.8 backport pending) | [#791](https://github.com/FriendsofECCE/ECCE/issues/791) | 9.5.0, 9.4.8 |
+| A cached ssh password is offered only to its own host, port and user | [#791](https://github.com/FriendsofECCE/ECCE/issues/791) | 9.5.0, also in 9.4.8 |
 | Code icons for xTB, CREST and the ML potential | [#717](https://github.com/FriendsofECCE/ECCE/issues/717) | 9.5.0 |
+| MO Diagram for a single atom: subshell boxes with electrons, or orbital energies to scale | [#813](https://github.com/FriendsofECCE/ECCE/issues/813) | 9.5.0, also in 9.4.8 |
+| ECCE-QM restricted open-shell converges for O, F, S, Cl, Ti; General Chemistry open-shell atoms as restricted open-shell | [#790](https://github.com/FriendsofECCE/ECCE/issues/790), [#788](https://github.com/FriendsofECCE/ECCE/issues/788) | 9.5.0, also in 9.4.8 |
+| Viewer: trackpad zoom stops with the fingers; pinch and keyboard zoom | [#811](https://github.com/FriendsofECCE/ECCE/issues/811) | 9.5.0, also in 9.4.8 |
+| Properties list: a category keeps its heading with one entry | [#804](https://github.com/FriendsofECCE/ECCE/issues/804) | 9.5.0, also in 9.4.8 |
+| SN2 workflow example: the Gaussian 16 IRC imports as an IRC; an IRC box and Progress box show the TS energy | [#784](https://github.com/FriendsofECCE/ECCE/issues/784) | 9.5.0 (import also in 9.4.8) |
+| Densities category in the Properties panel: 3-D densities, Density Map, Density Profile, NCI, ELF and LOL | [#787](https://github.com/FriendsofECCE/ECCE/issues/787), [#799](https://github.com/FriendsofECCE/ECCE/issues/799), [#800](https://github.com/FriendsofECCE/ECCE/issues/800) | 9.5.0 |
+| Reaction overview: ΔE/ΔG chart for a set of reactions with the spread over low-frequency treatments | [#709](https://github.com/FriendsofECCE/ECCE/issues/709) | 9.5.0 |
+| Every command-line tool on PATH (`ecce-workflow`, `ecce-density-field` added) | [#794](https://github.com/FriendsofECCE/ECCE/issues/794) | 9.5.0 |
+| Checks table: near-zero imaginary modes are not counted; mode counts in the Progress box | [#792](https://github.com/FriendsofECCE/ECCE/issues/792) | 9.5.0 |
+| Workflow boxes: one result line per box; CREST Progress box (stage, MTD count, structures, lowest energy); a link from a CREST ensemble carries the lowest conformer | [#810](https://github.com/FriendsofECCE/ECCE/issues/810), [#812](https://github.com/FriendsofECCE/ECCE/issues/812) | 9.5.0 |
+| Recipes for CREST protonation sites, tautomers and solvation shell; make a workflow from a calculation | [#808](https://github.com/FriendsofECCE/ECCE/issues/808), [#807](https://github.com/FriendsofECCE/ECCE/issues/807) | 9.5.0 |
+| Reconnect: one rule for every menu and `ecce-reconnect`; greyed out for Completed and Killed | [#689](https://github.com/FriendsofECCE/ECCE/issues/689) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| ECCE-QM restricted open-shell: convergence for O, F, S, Cl, Ti (needed for the atom examples; 9.4.8 is released once this is fixed) | [#790](https://github.com/FriendsofECCE/ECCE/issues/790) | 9.5.0, 9.4.8 |
-| General Chemistry atoms as restricted open-shell, plus Ca, Ti, Cr, Cu | [#788](https://github.com/FriendsofECCE/ECCE/issues/788) | 9.5.0, 9.4.8 |
+| `ecce-reconnect` with several calculations does not return (test timeout) | [#814](https://github.com/FriendsofECCE/ECCE/issues/814) | 9.5.0 |
 | Organizer crash after an ssh login timed out: no second login through the built-in client; logins and launches leave the password cache to the GUI thread; crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
-| Reaction overview: ΔE/ΔG chart for a set of reactions with the spread over low-frequency treatments | [#709](https://github.com/FriendsofECCE/ECCE/issues/709) | 9.5.0 |
 | CP2K: a basis and a potential file per element row; six rows | [#697](https://github.com/FriendsofECCE/ECCE/issues/697) | 9.5.0 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.5.0 |
 | ECCE-QM IRC: the two directions end in different minima; then the SN2 IRC example in ECCE-QM | [#764](https://github.com/FriendsofECCE/ECCE/issues/764), [#449](https://github.com/FriendsofECCE/ECCE/issues/449) | 9.5.0 |
@@ -76,9 +88,9 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 | Item | Issues | Release |
 |---|---|---|
-| Before 9.5.0: command-line tools on PATH; Checks imaginary-mode threshold; Rank and Checks on a large folder without hanging; the Reaction overview; the Densities category for the volume views; the Apply Recipe dialog fixes; SSH-folder trees finished; the atom examples; the SN2 workflow example; Reconnect for an incomplete job; a hand-test data pack | [#794](https://github.com/FriendsofECCE/ECCE/issues/794), [#792](https://github.com/FriendsofECCE/ECCE/issues/792), [#793](https://github.com/FriendsofECCE/ECCE/issues/793), [#709](https://github.com/FriendsofECCE/ECCE/issues/709), [#787](https://github.com/FriendsofECCE/ECCE/issues/787), [#710](https://github.com/FriendsofECCE/ECCE/issues/710), [#767](https://github.com/FriendsofECCE/ECCE/issues/767), [#788](https://github.com/FriendsofECCE/ECCE/issues/788), [#784](https://github.com/FriendsofECCE/ECCE/issues/784), [#689](https://github.com/FriendsofECCE/ECCE/issues/689) | 9.5.0 |
-| Volume densities in a Densities category: NCI, ELF and LOL, deformation density, Fukui functions (more later: [#798](https://github.com/FriendsofECCE/ECCE/issues/798)) | [#799](https://github.com/FriendsofECCE/ECCE/issues/799), [#800](https://github.com/FriendsofECCE/ECCE/issues/800), [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.0 |
-| ECCE-QM restricted open-shell convergence (O, F, S, Cl; Ti in [#797](https://github.com/FriendsofECCE/ECCE/issues/797)); then 9.4.8 | [#790](https://github.com/FriendsofECCE/ECCE/issues/790) | 9.4.8, 9.5.0 |
+| Before 9.5.0: Rank and Checks on a large folder without hanging; the Apply Recipe dialog fixes; SSH-folder trees finished; a hand-test data pack | [#793](https://github.com/FriendsofECCE/ECCE/issues/793), [#710](https://github.com/FriendsofECCE/ECCE/issues/710), [#767](https://github.com/FriendsofECCE/ECCE/issues/767) | 9.5.0 |
+| Deformation density and Fukui functions (more later: [#798](https://github.com/FriendsofECCE/ECCE/issues/798)) | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.0 |
+| Windows: uninstalling takes very long | [#815](https://github.com/FriendsofECCE/ECCE/issues/815) | 9.4.x / 9.5.0 |
 | A Servers button on the toolbar | [#795](https://github.com/FriendsofECCE/ECCE/issues/795) | 9.5.x |
 | Open tickets: bug fixes, in order of severity | [#712](https://github.com/FriendsofECCE/ECCE/issues/712) | 9.4.x / 9.5.0 |
 | CP2K hybrids: HFX MAX_MEMORY from memory and ranks per node; an OOM kill reported with HFX_MEM_INFO | [#739](https://github.com/FriendsofECCE/ECCE/issues/739) | 9.5.x |
