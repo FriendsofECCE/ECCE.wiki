@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-03 22:00 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-03 22:30 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -94,6 +94,15 @@ Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com
 | Item | Issues | Release |
 |---|---|---|
 | Before 9.5.0 (feature freeze since 2 November): help and release-notes sweep; upgrade check from 9.4; release once the automated tests pass | [#805](https://github.com/FriendsofECCE/ECCE/issues/805), [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
+| DOS and PDOS by element and site label, Fermi level and gap (CP2K, Quantum ESPRESSO) | [#704](https://github.com/FriendsofECCE/ECCE/issues/704) | 9.6 |
+| CP2K: cell optimisation, molecular dynamics, k-points | [#412](https://github.com/FriendsofECCE/ECCE/issues/412) | 9.6 |
+| MD analysis: radial distribution functions; RMSD/RMSF and hydrogen bonds | [#483](https://github.com/FriendsofECCE/ECCE/issues/483), [#822](https://github.com/FriendsofECCE/ECCE/issues/822) | 9.6 |
+| Umbrella sampling with WHAM (GROMACS) | [#762](https://github.com/FriendsofECCE/ECCE/issues/762) | 9.6 |
+| Docking with AutoDock Vina | [#455](https://github.com/FriendsofECCE/ECCE/issues/455) | 9.6 |
+| Rigid (unrelaxed) potential-energy scans | [#818](https://github.com/FriendsofECCE/ECCE/issues/818) | 9.6 |
+| Quantum ESPRESSO: bands and phonons | [#153](https://github.com/FriendsofECCE/ECCE/issues/153) | 9.6 |
+| ORCA: relativistic Hamiltonians and EPR properties | [#820](https://github.com/FriendsofECCE/ECCE/issues/820) | 9.6 |
+| MOPAC: COSMO solvent | [#821](https://github.com/FriendsofECCE/ECCE/issues/821) | 9.6 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.6 |
 | Deformation density and Fukui functions (more later: [#798](https://github.com/FriendsofECCE/ECCE/issues/798)) | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.6 |
 | Windows: uninstalling takes very long | [#815](https://github.com/FriendsofECCE/ECCE/issues/815) | 9.4.x / 9.6 |
