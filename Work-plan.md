@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-03 12:10 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-03 13:40 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -74,12 +74,15 @@ Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com
 | `ecce-reconnect` and `ecce-fetch` with a path outside the data no longer crash the Organizer | [#814](https://github.com/FriendsofECCE/ECCE/issues/814) | 9.5.0 |
 | CP2K: a basis file and a potential file per element row (six rows) | [#697](https://github.com/FriendsofECCE/ECCE/issues/697) | 9.5.0 |
 | ECCE-QM IRC: the start is relaxed to the saddle and both branches leave from it, so they end in different minima | [#764](https://github.com/FriendsofECCE/ECCE/issues/764) | 9.5.0 |
+| Rank and Checks: a calculation's MO table is no longer loaded for every property read (60 large calculations: 17 s to 0.6 s); Rank with no energies stored | [#793](https://github.com/FriendsofECCE/ECCE/issues/793) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| Rank and Checks Table without freezing the Organizer (large folder, a killed never-run calculation, an empty folder), with progress and Cancel; then the other folder tools | [#793](https://github.com/FriendsofECCE/ECCE/issues/793) | 9.5.0 |
+| Organizer menus: calculation menu with New from This and Run; Checks, SI export, core hours, New Series, Compare Forces and contacts command line only; Rank becomes Compare Energies, today's Compare Energies becomes Energy Calculator (Tools menu); project table columns | [#805](https://github.com/FriendsofECCE/ECCE/issues/805) | 9.5.0 |
+| Aufbau view: textbook staircase that wraps to the left, better use of space, core order, no pi-system option for an atom | [#817](https://github.com/FriendsofECCE/ECCE/issues/817) | 9.4.9, 9.5.0 |
+| General Chemistry atoms Ca, Ti, Cr, Cu | [#788](https://github.com/FriendsofECCE/ECCE/issues/788) | 9.4.9, 9.5.0 |
 | Organizer crash after an ssh login timed out: no second login through the built-in client; logins and launches leave the password cache to the GUI thread; crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
 
@@ -87,7 +90,7 @@ Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com
 
 | Item | Issues | Release |
 |---|---|---|
-| Before 9.5.0 (feature freeze since 2 November): Rank and Checks without freezing ([#793](https://github.com/FriendsofECCE/ECCE/issues/793), in progress); help and release-notes sweep; upgrade check from 9.4; a hand-test data pack; release candidate | [#793](https://github.com/FriendsofECCE/ECCE/issues/793) | 9.5.0 |
+| Before 9.5.0 (feature freeze since 2 November): Organizer menus ([#805](https://github.com/FriendsofECCE/ECCE/issues/805)); CREST ensemble: new calculation from selected conformers ([#708](https://github.com/FriendsofECCE/ECCE/issues/708)); help and release-notes sweep; upgrade check from 9.4; release once the automated tests pass | [#805](https://github.com/FriendsofECCE/ECCE/issues/805), [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.6 |
 | Deformation density and Fukui functions (more later: [#798](https://github.com/FriendsofECCE/ECCE/issues/798)) | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.6 |
 | Windows: uninstalling takes very long | [#815](https://github.com/FriendsofECCE/ECCE/issues/815) | 9.4.x / 9.6 |
