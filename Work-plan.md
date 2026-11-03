@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-03 10:40 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-03 11:20 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -71,12 +71,12 @@ Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com
 | Workflow boxes: one result line per box; CREST Progress box (stage, MTD count, structures, lowest energy); a link from a CREST ensemble carries the lowest conformer | [#810](https://github.com/FriendsofECCE/ECCE/issues/810), [#812](https://github.com/FriendsofECCE/ECCE/issues/812) | 9.5.0 |
 | Recipes for CREST protonation sites, tautomers and solvation shell; make a workflow from a calculation | [#808](https://github.com/FriendsofECCE/ECCE/issues/808), [#807](https://github.com/FriendsofECCE/ECCE/issues/807) | 9.5.0 |
 | Reconnect: one rule for every menu and `ecce-reconnect`; greyed out for Completed and Killed | [#689](https://github.com/FriendsofECCE/ECCE/issues/689) | 9.5.0 |
+| `ecce-reconnect` and `ecce-fetch` with a path outside the data no longer crash the Organizer | [#814](https://github.com/FriendsofECCE/ECCE/issues/814) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| `ecce-reconnect` with several calculations does not return (test timeout) | [#814](https://github.com/FriendsofECCE/ECCE/issues/814) | 9.5.0 |
 | Organizer crash after an ssh login timed out: no second login through the built-in client; logins and launches leave the password cache to the GUI thread; crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
 | CP2K: a basis and a potential file per element row; six rows | [#697](https://github.com/FriendsofECCE/ECCE/issues/697) | 9.5.0 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.5.0 |
