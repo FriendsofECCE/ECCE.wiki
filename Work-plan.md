@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-04 01:50 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-03 21:55 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -11,7 +11,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 ## Done on main for 9.5.0 (not yet released)
 
-Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.8).
+Rows marked "also in 9.4.x" were released as fixes in that 9.4 patch release (latest [9.4.10](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.10)).
 
 | Item | Issues | Release |
 |---|---|---|
@@ -81,16 +81,18 @@ Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com
 | General Chemistry atoms Ca, Cr, Cu (Ti waits for #797) | [#788](https://github.com/FriendsofECCE/ECCE/issues/788) | 9.5.0, also in 9.4.9 |
 | 9.4 to 9.5 upgrade test (local, per-user server, own server) | | 9.5.0 |
 | No-access panel: names the missing path and where a folder of that name is now; only a path that is really gone counts as missing | [#823](https://github.com/FriendsofECCE/ECCE/issues/823) | 9.5.0 |
-| Finished jobs no longer stored with an empty output when the login is gone at the end; outputs checked against the host's size; Complete needs the code's normal end | [#732](https://github.com/FriendsofECCE/ECCE/issues/732) | 9.5.0, 9.4.x backport planned |
+| Finished jobs no longer stored with an empty output when the login is gone at the end; outputs checked against the host's size; Complete needs the code's normal end | [#732](https://github.com/FriendsofECCE/ECCE/issues/732) | 9.5.0, also in 9.4.10 |
 | ecce-move and ecce-rename through the running Organizer | [#824](https://github.com/FriendsofECCE/ECCE/issues/824) | 9.5.0 |
 | Organizer menus review fixes: Total energy after a rerun, reference chooser, numeric sort | [#819](https://github.com/FriendsofECCE/ECCE/issues/819) | 9.5.0 |
+| Progress box: Eh with 6 decimals, a summary line per stage, what the final energy contains | [#826](https://github.com/FriendsofECCE/ECCE/issues/826) | 9.5.0 |
+| MO Diagram: principal quantum number in orbital names (F 1s, H(1) 1s); Show core orbitals, on for molecules of up to 5 atoms | [#827](https://github.com/FriendsofECCE/ECCE/issues/827) | 9.5.0, also in 9.4.10 |
+| Viewer: a scan or trace step that puts atoms outside the view re-fits the camera (H2 dissociation scans opened with one atom on each side) | [#832](https://github.com/FriendsofECCE/ECCE/issues/832) | 9.5.0 |
+| ecce-rerun: a copy of a finished, killed or failed calculation, ready to launch | [#825](https://github.com/FriendsofECCE/ECCE/issues/825) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| ecce-rerun: a copy of a finished, killed or failed calculation, ready to launch | [#825](https://github.com/FriendsofECCE/ECCE/issues/825) | 9.5.0 |
-| Progress box: Eh with 6 decimals, a summary line per stage, what the final energy contains | [#826](https://github.com/FriendsofECCE/ECCE/issues/826) | 9.5.0 |
 | Organizer crash after an ssh login timed out: no second login through the built-in client; logins and launches leave the password cache to the GUI thread; crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
 
@@ -108,6 +110,11 @@ Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com
 | Quantum ESPRESSO: bands and phonons | [#153](https://github.com/FriendsofECCE/ECCE/issues/153) | 9.6 |
 | ORCA: relativistic Hamiltonians and EPR properties | [#820](https://github.com/FriendsofECCE/ECCE/issues/820) | 9.6 |
 | MOPAC: COSMO solvent | [#821](https://github.com/FriendsofECCE/ECCE/issues/821) | 9.6 |
+| ORCA Theory: RI choice RIJCOSX / RIJONX / none | [#834](https://github.com/FriendsofECCE/ECCE/issues/834) | 9.6 |
+| Compare Energies: 1 M standard-state term and a log K column | [#835](https://github.com/FriendsofECCE/ECCE/issues/835) | 9.6 |
+| ecce-rerun from the last geometry with new cores and wall time | [#837](https://github.com/FriendsofECCE/ECCE/issues/837) | 9.6 |
+| Builder: Add from SMILES; Replace group by a fragment | [#833](https://github.com/FriendsofECCE/ECCE/issues/833) | 9.6 |
+| Command line: ensemble picks with chemistry checks, lowest-G minimum per species, benchmark tables | [#836](https://github.com/FriendsofECCE/ECCE/issues/836) | 9.6 |
 | Density difference | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.6 |
 | Deformation density and Fukui functions (more later: [#798](https://github.com/FriendsofECCE/ECCE/issues/798)) | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.6 |
 | Windows: uninstalling takes very long | [#815](https://github.com/FriendsofECCE/ECCE/issues/815) | 9.4.x / 9.6 |
