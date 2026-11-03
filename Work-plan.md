@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-03 22:30 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-04 00:10 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -80,11 +80,14 @@ Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com
 | Aufbau view as a textbook staircase, energies to scale, d-block atoms and g-function basis sets | [#817](https://github.com/FriendsofECCE/ECCE/issues/817) | 9.5.0, also in 9.4.9 |
 | General Chemistry atoms Ca, Cr, Cu (Ti waits for #797) | [#788](https://github.com/FriendsofECCE/ECCE/issues/788) | 9.5.0, also in 9.4.9 |
 | 9.4 to 9.5 upgrade test (local, per-user server, own server) | | 9.5.0 |
+| No-access panel: names the missing path and where a folder of that name is now; only a path that is really gone counts as missing | [#823](https://github.com/FriendsofECCE/ECCE/issues/823) | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
+| Finished jobs stored with an empty output when the login was gone at the end (copy reported success); Complete requires the code's normal end | [#732](https://github.com/FriendsofECCE/ECCE/issues/732) | 9.5.0, 9.4.x |
+| ecce-move and ecce-rename through the running Organizer | [#824](https://github.com/FriendsofECCE/ECCE/issues/824) | 9.5.0 |
 | Review fixes for the Organizer menus: Total energy after a rerun, reference chooser, numeric sort | [#819](https://github.com/FriendsofECCE/ECCE/issues/819) | 9.5.0 |
 | Organizer crash after an ssh login timed out: no second login through the built-in client; logins and launches leave the password cache to the GUI thread; crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
