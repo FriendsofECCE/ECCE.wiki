@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-03 18:40 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-03 22:00 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -77,13 +77,15 @@ Rows marked "also in 9.4.8" were released as fixes in [9.4.8](https://github.com
 | Rank and Checks: a calculation's MO table is no longer loaded for every property read (60 large calculations: 17 s to 0.6 s); Rank with no energies stored | [#793](https://github.com/FriendsofECCE/ECCE/issues/793) | 9.5.0 |
 | Organizer menus: calculation menu with New from This and Run; Checks, SI export, New Series, Compare Forces and the excluded mark command line only; Rank becomes Compare Energies (reference choice, progress); Energy Calculator in Tools; project table: Type with icon, Total energy column | [#805](https://github.com/FriendsofECCE/ECCE/issues/805) | 9.5.0 |
 | CREST ensemble: New Calculation from Selected (multi-select, code asked once, geometry optimisation; workflow steps when the CREST run is a step) | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
+| Aufbau view as a textbook staircase, energies to scale, d-block atoms and g-function basis sets | [#817](https://github.com/FriendsofECCE/ECCE/issues/817) | 9.5.0, also in 9.4.9 |
+| General Chemistry atoms Ca, Cr, Cu (Ti waits for #797) | [#788](https://github.com/FriendsofECCE/ECCE/issues/788) | 9.5.0, also in 9.4.9 |
+| 9.4 to 9.5 upgrade test (local, per-user server, own server) | | 9.5.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| Aufbau view: textbook staircase that wraps to the left, better use of space, core order, no pi-system option for an atom | [#817](https://github.com/FriendsofECCE/ECCE/issues/817) | 9.4.9, 9.5.0 |
-| General Chemistry atoms Ca, Cr, Cu (Ti waits for #797); aufbau view for d-block atoms | [#788](https://github.com/FriendsofECCE/ECCE/issues/788) | 9.4.9, 9.5.0 |
+| Review fixes for the Organizer menus: Total energy after a rerun, reference chooser, numeric sort | [#819](https://github.com/FriendsofECCE/ECCE/issues/819) | 9.5.0 |
 | Organizer crash after an ssh login timed out: no second login through the built-in client; logins and launches leave the password cache to the GUI thread; crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.0 |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
 
