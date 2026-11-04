@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-04 05:50 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-04 09:10 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -11,7 +11,11 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 ## Done on main since 9.5.0 (not yet released)
 
-[9.5.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.0) was released on 2026-11-04; nothing has been merged since.
+[9.5.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.0) was released on 2026-11-04.
+
+| Item | Issues | Release |
+|---|---|---|
+| ORCA theory: RI approximation None, RIJCOSX or RIJONX (RI-J with exact exchange, to check COSX grid effects on small frequencies); older calculations keep their RIJCOSX setting | [#834](https://github.com/FriendsofECCE/ECCE/issues/834) | 9.6.0 |
 
 ## In progress
 

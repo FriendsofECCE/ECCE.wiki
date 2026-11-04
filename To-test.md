@@ -1,4 +1,4 @@
-*Last updated: 2026-11-04 05:50 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-11-04 09:10 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -12,6 +12,7 @@ screenshot if something looks wrong.
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
 | Core orbitals and n in orbital names | File > Open Example Calculations, General Chemistry: open an HF (or water) calculation in the Builder, MO Diagram panel; untick and tick "Show core orbitals"; open the MOs panel | With the box ticked (default for up to 5 atoms) F 1s (O 1s) sits in a band below the axis break marked "core, not to scale"; level labels unchanged (Mulliken symbol, σ/π); the MOs table names orbitals F 1s, F 2s, H(1) 1s | [#827](https://github.com/FriendsofECCE/ECCE/issues/827) | 1c770779e; 9.4.10 |
+| ORCA RI choice | New ORCA calculation, DFT B3LYP; Theory Details: RI approximation, choose RIJONX, then None, then RIJCOSX; Final Edit after each Save | The '!' line has RIJONX def2/J, then no RI keyword, then RIJCOSX def2/J; the Auxiliary Basis list is greyed out with None; an ORCA calculation saved in 9.5.0 with Use RIJCOSX ticked opens with RIJCOSX | [#834](https://github.com/FriendsofECCE/ECCE/issues/834) | e5cf9080f |
 | Scan with atoms far apart | An H2 bond scan starting at 4 Å (e.g. 35 steps of −0.1 Å): open it, show the Relaxed Scan panel and the Geometry Trace panel, go to the first point | Both H atoms in view at once without clicking in the viewer | [#832](https://github.com/FriendsofECCE/ECCE/issues/832) | fc90615db |
 | Aufbau view for an atom | File > Open Example Calculations, General Chemistry: open the oxygen atom calculation in the Builder, MO Diagram panel; tick and untick "Energies to scale"; click a box | Boxes 1s ↑↓, 2s ↑↓, 2p ↑↓ ↑ ↑, empty 3s and 3p, the line O: 1s² 2s² 2p⁴; to scale: an eV axis with 1s below a break, the two singly occupied 2p lower than the doubly occupied one; a click shows that orbital in the viewer | [#813](https://github.com/FriendsofECCE/ECCE/issues/813) | 9.4.8; main d2c3a2cb9 |
 | IRC result line | File > Open Example Calculations, Workflows, SN2: look at the IRC box, then select the IRC calculation and look at the Progress box | The box reads TS E −3071.917 Eh; the Progress box reads TS energy … Hartree | [#784](https://github.com/FriendsofECCE/ECCE/issues/784) | main fafebb9fe |
