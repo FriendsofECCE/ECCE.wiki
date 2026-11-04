@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-04 12:05 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-04 12:15 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -21,6 +21,7 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 | Recipe workflow: the next step gets its structure before its editor opens; next-step guidance, help walk-through | [#847](https://github.com/FriendsofECCE/ECCE/issues/847) | 9.5.1 |
 | Surfaces: one entry under Orbitals with a drop-down, no orbital table; MOs drop-down lists orbitals only | [#842](https://github.com/FriendsofECCE/ECCE/issues/842) | 9.5.1 |
 | Density Map and Profile: density difference, complex minus fragments (done 11-01, merged 11-04) | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.5.1 |
+| Thermochemistry panel: row labels in full, the grid scrolls instead of cutting them | [#844](https://github.com/FriendsofECCE/ECCE/issues/844) | 9.5.1 |
 | Spectrum window: the selected mode in full again; settings, Compare, Remove comparison, Match bands, Export .csv, Difference, Experimental in the window | [#846](https://github.com/FriendsofECCE/ECCE/issues/846) | 9.5.1 |
 | ORCA theory: RI approximation None, RIJCOSX or RIJONX (RI-J with exact exchange, to check COSX grid effects on small frequencies); older calculations keep their RIJCOSX setting | [#834](https://github.com/FriendsofECCE/ECCE/issues/834) | 9.6.0 |
 
@@ -38,8 +39,7 @@ Found in the 9.5.0 hand test (2026-11-04), for **9.5.1** (fixes cherry-picked on
 
 | Item | Issues | Release |
 |---|---|---|
-| [Codex, in progress] Thermochemistry panel row labels cut off | [#844](https://github.com/FriendsofECCE/ECCE/issues/844) | 9.5.1 |
-| Side panel width changes between panels | [#843](https://github.com/FriendsofECCE/ECCE/issues/843) | 9.5.1 |
+| [Codex, in progress] Side panel width changes between panels | [#843](https://github.com/FriendsofECCE/ECCE/issues/843) | 9.5.1 |
 | Vibrational Frequencies panel redesign (mock-ups first) | [#845](https://github.com/FriendsofECCE/ECCE/issues/845) | 9.5.1 |
 | Workflow examples: CREST solvation shell and protonation sites instead of Na_hydration (needs compute) | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
 | Work that was done but never merged, to rebase and merge: QE pw.x import and crystal examples ([#447](https://github.com/FriendsofECCE/ECCE/issues/447)), Structure Library by chemistry ([#405](https://github.com/FriendsofECCE/ECCE/issues/405)), native G16 dialogs ([#411](https://github.com/FriendsofECCE/ECCE/issues/411)), Na+/water example ([#341](https://github.com/FriendsofECCE/ECCE/issues/341)) | | 9.5.1 |
