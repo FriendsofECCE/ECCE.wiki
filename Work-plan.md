@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-04 12:15 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-04 21:50 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -9,45 +9,35 @@ work, not a schedule.
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14))
 receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
-## Done on main since 9.5.0 (not yet released)
+## Done on main since 9.5.1 (not yet released)
 
-[9.5.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.0) was released on 2026-11-04.
+[9.5.1](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.1) was released on 2026-11-04: Vibrational Frequencies panel and Spectrum window (#845, #846), Surfaces entry (#842), density difference (#726), Thermochemistry labels (#844), recipe steps (#847, #840).
 
 | Item | Issues | Release |
 |---|---|---|
 | `ecce-rerun --last-geometry [cores=N] [wall=...]`: terminate a running calculation, continue it from its last geometry with new launch settings | [#837](https://github.com/FriendsofECCE/ECCE/issues/837) | 9.6.0 |
 | Energy Calculator: "1 M standard state (solution)" adds Δn·RT ln 24.46 to ΔG; a log K line under the table | [#835](https://github.com/FriendsofECCE/ECCE/issues/835) | 9.6.0 |
-| CREST starts from an xTB optimisation: recipes, New step, pre-launch warning | [#840](https://github.com/FriendsofECCE/ECCE/issues/840) | 9.5.1 |
-| Recipe workflow: the next step gets its structure before its editor opens; next-step guidance, help walk-through | [#847](https://github.com/FriendsofECCE/ECCE/issues/847) | 9.5.1 |
-| Surfaces: one entry under Orbitals with a drop-down, no orbital table; MOs drop-down lists orbitals only | [#842](https://github.com/FriendsofECCE/ECCE/issues/842) | 9.5.1 |
-| Density Map and Profile: density difference, complex minus fragments (done 11-01, merged 11-04) | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | 9.5.1 |
-| Thermochemistry panel: row labels in full, the grid scrolls instead of cutting them | [#844](https://github.com/FriendsofECCE/ECCE/issues/844) | 9.5.1 |
-| Spectrum window: the selected mode in full again; settings, Compare, Remove comparison, Match bands, Export .csv, Difference, Experimental in the window | [#846](https://github.com/FriendsofECCE/ECCE/issues/846) | 9.5.1 |
+| Quantum ESPRESSO: pw.x outputs can be imported; QE crystal examples Al, Na, α-Po | [#447](https://github.com/FriendsofECCE/ECCE/issues/447) | 9.6.0 |
 | ORCA theory: RI approximation None, RIJCOSX or RIJONX (RI-J with exact exchange, to check COSX grid effects on small frequencies); older calculations keep their RIJCOSX setting | [#834](https://github.com/FriendsofECCE/ECCE/issues/834) | 9.6.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| [Claude agent] QE pw.x import and QE crystal examples (never merged, being brought onto main) | [#447](https://github.com/FriendsofECCE/ECCE/issues/447) | 9.5.1 |
 | Organizer crash after an ssh login timed out: no second login through the built-in client; logins and launches leave the password cache to the GUI thread; crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.6.0 |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
 
 ## Planned, in order
 
-Found in the 9.5.0 hand test (2026-11-04), for **9.5.1** (fixes cherry-picked onto release/9.5.1 from main), in this order:
+Left from the 9.5.0 hand test, then 9.6.0 work, in this order:
 
 | Item | Issues | Release |
 |---|---|---|
-| [Codex, in progress] Side panel width changes between panels | [#843](https://github.com/FriendsofECCE/ECCE/issues/843) | 9.5.1 |
-| Vibrational Frequencies panel redesign (mock-ups first) | [#845](https://github.com/FriendsofECCE/ECCE/issues/845) | 9.5.1 |
+| [Codex, in progress] Side panel width changes between panels | [#843](https://github.com/FriendsofECCE/ECCE/issues/843) | 9.5.2 |
 | Workflow examples: CREST solvation shell and protonation sites instead of Na_hydration (needs compute) | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
-| Work that was done but never merged, to rebase and merge: QE pw.x import and crystal examples ([#447](https://github.com/FriendsofECCE/ECCE/issues/447)), Structure Library by chemistry ([#405](https://github.com/FriendsofECCE/ECCE/issues/405)), native G16 dialogs ([#411](https://github.com/FriendsofECCE/ECCE/issues/411)), Na+/water example ([#341](https://github.com/FriendsofECCE/ECCE/issues/341)) | | 9.5.1 |
+| Work that was done but never merged, to rebase and merge: Structure Library by chemistry ([#405](https://github.com/FriendsofECCE/ECCE/issues/405)), native G16 dialogs ([#411](https://github.com/FriendsofECCE/ECCE/issues/411)), Na+/water example ([#341](https://github.com/FriendsofECCE/ECCE/issues/341)) | | 9.6.0 |
+| Dipole Moment: optional bond dipoles from the atomic charges, with the molecular dipole and the remainder | [#849](https://github.com/FriendsofECCE/ECCE/issues/849) | 9.6.0 |
 
-
-| Item | Issues | Release |
-|---|---|---|
-| Before 9.5.0 (feature freeze since 2 November): help and release-notes sweep; upgrade check from 9.4; release once the automated tests pass | [#805](https://github.com/FriendsofECCE/ECCE/issues/805), [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.0 |
 | DOS and PDOS by element and site label, Fermi level and gap (CP2K, Quantum ESPRESSO) | [#704](https://github.com/FriendsofECCE/ECCE/issues/704) | 9.6 |
 | CP2K: cell optimisation, molecular dynamics, k-points | [#412](https://github.com/FriendsofECCE/ECCE/issues/412) | 9.6 |
 | MD analysis: radial distribution functions; RMSD/RMSF and hydrogen bonds | [#483](https://github.com/FriendsofECCE/ECCE/issues/483), [#822](https://github.com/FriendsofECCE/ECCE/issues/822) | 9.6 |
