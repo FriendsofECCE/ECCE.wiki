@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-04 09:25 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-04 09:55 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -15,13 +15,13 @@ receives bug fixes only. Everything else on this page is 9.x work on `main`.
 
 | Item | Issues | Release |
 |---|---|---|
+| Energy Calculator: "1 M standard state (solution)" adds Δn·RT ln 24.46 to ΔG; a log K line under the table | [#835](https://github.com/FriendsofECCE/ECCE/issues/835) | 9.6.0 |
 | ORCA theory: RI approximation None, RIJCOSX or RIJONX (RI-J with exact exchange, to check COSX grid effects on small frequencies); older calculations keep their RIJCOSX setting | [#834](https://github.com/FriendsofECCE/ECCE/issues/834) | 9.6.0 |
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| Energy Calculator: 1 M standard-state term (Δn·RT ln 24.46) on ΔG and log K, for solution-phase reactions | [#835](https://github.com/FriendsofECCE/ECCE/issues/835) | 9.6.0 |
 | Organizer crash after an ssh login timed out: no second login through the built-in client; logins and launches leave the password cache to the GUI thread; crash not reproduced yet | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.6.0 |
 | Water ice-to-steam MD example, new run | [#626](https://github.com/FriendsofECCE/ECCE/issues/626) | examples |
 
