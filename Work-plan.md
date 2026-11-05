@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-05 08:55 CET.* This page lists what is being worked on now and
+*Last updated: 2026-11-05 13:55 CET.* This page lists what is being worked on now and
 the order of what comes next. Hand checks waiting to be done: [To test](To-test). It is updated as items are finished or the
 order changes; the [issue tracker](https://github.com/FriendsofECCE/ECCE/issues)
 has the details of each item. There are no dates; the order is the order of
@@ -33,6 +33,8 @@ Left from the 9.5.0 hand test, then 9.6.0 work, in this order:
 
 | Item | Issues | Release |
 |---|---|---|
+| General Chemistry examples: packing in solids (simple cubic, bcc, fcc, hcp) with the packing visible | [#859](https://github.com/FriendsofECCE/ECCE/issues/859) | 9.5.2 |
+| Automatic screenshots: hooks for the Energy Calculator, Assign Charges, measurements, MO Diagram size, trajectory marker | [#860](https://github.com/FriendsofECCE/ECCE/issues/860) | 9.5.2 |
 | Side panel width (merged), workflow auto-run and play buttons (merged): 9.5.2 test build, then release | [#843](https://github.com/FriendsofECCE/ECCE/issues/843), [#736](https://github.com/FriendsofECCE/ECCE/issues/736) | 9.5.2 |
 | Workflow examples: CREST solvation shell and protonation sites instead of Na_hydration (needs compute) | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
 | Work that was done but never merged, to rebase and merge: Structure Library by chemistry ([#405](https://github.com/FriendsofECCE/ECCE/issues/405)), native G16 dialogs ([#411](https://github.com/FriendsofECCE/ECCE/issues/411)), Na+/water example ([#341](https://github.com/FriendsofECCE/ECCE/issues/341)) | | 9.6.0 |
