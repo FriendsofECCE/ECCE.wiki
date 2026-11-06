@@ -1,15 +1,18 @@
 # Work plan
 
-*Last updated: 2026-11-06 19:36 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-06 21:38 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
-**8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** gets bug fixes until 16 November 2026. Everything else goes to **9.5.x**, released from `main`.
+**8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
 | Packing in solids and the pw.x importer backported, with the viewer cell fix (#723); tests and teaching set pass; test package next | [#859](https://github.com/FriendsofECCE/ECCE/issues/859), [#447](https://github.com/FriendsofECCE/ECCE/issues/447) | 9.4.11 |
-| GROMACS analysis, step 1: Speed and MSD data for every run (then trajectory/energy files back, then a gmx analysis panel with RDF first) | [#877](https://github.com/FriendsofECCE/ECCE/issues/877) | 9.5.2 |
+| GROMACS analysis, steps 2–3: box per frame, "save velocities" option, MD Analysis panel (RDF with coordination number first, then energy terms, RMSD, radius of gyration, density profile, H-bonds) | [#877](https://github.com/FriendsofECCE/ECCE/issues/877) | 9.5.2 |
+| MO diagram of a complex from its fragment calculations (fragment-orbital levels, connection lines from the shares, validity shown) | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162) | 9.5.2 |
+| Workflow examples: CREST solvation shell (Na⁺ in water) and protonation sites (4-aminopyridine), computed on radium | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
+| H₂ potential curve example (RHF, UHF, CCSD scans, computed on radium) and a Morse fit in the scan panel | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.2 |
 
 ## Ready, not released (main, 9.5.2)
 
@@ -20,6 +23,7 @@
 | ORCA RI choice; ORCA g shells in the orbital views | [#834](https://github.com/FriendsofECCE/ECCE/issues/834), [#861](https://github.com/FriendsofECCE/ECCE/issues/861) |
 | Energy Calculator 1 M standard state and log K; `ecce-rerun --last-geometry` | [#835](https://github.com/FriendsofECCE/ECCE/issues/835), [#837](https://github.com/FriendsofECCE/ECCE/issues/837) |
 | `results.h5` written for every finished calculation, read by the Density Map, Density Profile and MO composition; screenshot hooks; Terminate ends a program left behind; Structure Library by chemistry; native G16 dialogs (opt-in) | [#411](https://github.com/FriendsofECCE/ECCE/issues/411), [#405](https://github.com/FriendsofECCE/ECCE/issues/405), [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#860](https://github.com/FriendsofECCE/ECCE/issues/860), [#855](https://github.com/FriendsofECCE/ECCE/issues/855) |
+| GROMACS: Speed and MSD data for every run | [#877](https://github.com/FriendsofECCE/ECCE/issues/877) |
 | Fragment-orbital analysis: `ecce-fragorb` (FO compositions, OPDOS), checked against Multiwfn; Fragment analysis recipe (ORCA) and Fragment orbitals box with PDOS/OPDOS | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#171](https://github.com/FriendsofECCE/ECCE/issues/171) |
 | Several calculations of a folder into a workflow at once, links proposed; `ecce-workflow create` | [#874](https://github.com/FriendsofECCE/ECCE/issues/874) |
 | DirDyVTST, Polyrate and Amica removed (stored calculations still list) | [#873](https://github.com/FriendsofECCE/ECCE/issues/873) |
@@ -37,12 +41,11 @@
 | # | Item | Issues | Release |
 |---|---|---|---|
 | 1 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.x |
-| 2 | Fragment-orbital analysis step 3: MO diagrams of complexes from the fragment orbitals | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162), [#171](https://github.com/FriendsofECCE/ECCE/issues/171) | 9.5.x |
-| 3 | Workflow examples: CREST solvation shell and protonation sites (needs compute) | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
-| 4 | CREST ensemble table by coordination pattern | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.x |
-| 5 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
-| 6 | A Servers button on the toolbar | [#795](https://github.com/FriendsofECCE/ECCE/issues/795) | 9.5.x |
-| 7 | Perl job monitor to Python; MD plots in ECCE's plot panel; `ecce-mkdir`; account stored at submit | [#868](https://github.com/FriendsofECCE/ECCE/issues/868), [#869](https://github.com/FriendsofECCE/ECCE/issues/869), [#870](https://github.com/FriendsofECCE/ECCE/issues/870), [#871](https://github.com/FriendsofECCE/ECCE/issues/871) | 9.5.x |
+| 2 | CREST ensemble table by coordination pattern | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.x |
+| 3 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
+| 4 | A Servers button on the toolbar | [#795](https://github.com/FriendsofECCE/ECCE/issues/795) | 9.5.x |
+| 5 | Chirality examples: R/S-alanine, diastereomers (ECD, VCD, optical rotation) | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | examples |
+| 6 | Perl job monitor to Python; MD plots in ECCE's plot panel; `ecce-mkdir`; account stored at submit | [#868](https://github.com/FriendsofECCE/ECCE/issues/868), [#869](https://github.com/FriendsofECCE/ECCE/issues/869), [#870](https://github.com/FriendsofECCE/ECCE/issues/870), [#871](https://github.com/FriendsofECCE/ECCE/issues/871) | 9.5.x |
 
 ## Later in 9.5.x, by area (order within an area not settled)
 
