@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-06 13:04 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-06 13:35 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** gets bug fixes until 16 November 2026. Everything else goes to **9.5.x**, released from `main`.
 
@@ -9,7 +9,7 @@
 | Item | Issues | Release |
 |---|---|---|
 | Packing in solids and the pw.x importer backported, with the viewer cell fix (#723); tests and teaching set pass; test package next | [#859](https://github.com/FriendsofECCE/ECCE/issues/859), [#447](https://github.com/FriendsofECCE/ECCE/issues/447) | 9.4.11 |
-| Reaction rates: ECCE's own TST rate tool with Wigner and Eckart tunnelling (`ecce-rate`), stage 1 | [#872](https://github.com/FriendsofECCE/ECCE/issues/872) | 9.5.2 |
+| Fragment-orbital analysis, step 1: library and `ecce-fragorb` (FO compositions, OPDOS), checked against Multiwfn | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#171](https://github.com/FriendsofECCE/ECCE/issues/171) | 9.5.2 |
 | Remove DirDyVTST, Polyrate and Amica (old calculations still open) | [#873](https://github.com/FriendsofECCE/ECCE/issues/873) | 9.5.2 |
 
 ## Ready, not released (main, 9.5.2)
@@ -21,6 +21,7 @@
 | ORCA RI choice; ORCA g shells in the orbital views | [#834](https://github.com/FriendsofECCE/ECCE/issues/834), [#861](https://github.com/FriendsofECCE/ECCE/issues/861) |
 | Energy Calculator 1 M standard state and log K; `ecce-rerun --last-geometry` | [#835](https://github.com/FriendsofECCE/ECCE/issues/835), [#837](https://github.com/FriendsofECCE/ECCE/issues/837) |
 | `results.h5` written for every finished calculation, read by the Density Map, Density Profile and MO composition; screenshot hooks; Terminate ends a program left behind; Structure Library by chemistry; native G16 dialogs (opt-in) | [#411](https://github.com/FriendsofECCE/ECCE/issues/411), [#405](https://github.com/FriendsofECCE/ECCE/issues/405), [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#860](https://github.com/FriendsofECCE/ECCE/issues/860), [#855](https://github.com/FriendsofECCE/ECCE/issues/855) |
+| Reaction rates: `ecce-rate` (TST with Wigner and Eckart tunnelling, Arrhenius/Eyring fits); VTST later | [#872](https://github.com/FriendsofECCE/ECCE/issues/872) |
 | Command line: `ecce-ensemble` pick, minimum, benchmark | [#836](https://github.com/FriendsofECCE/ECCE/issues/836) |
 | Builder: Add from SMILES, Replace Group, with ECCE's own SMILES reader | [#833](https://github.com/FriendsofECCE/ECCE/issues/833), [#867](https://github.com/FriendsofECCE/ECCE/issues/867) |
 | Dipole Moment: optional bond dipoles | [#849](https://github.com/FriendsofECCE/ECCE/issues/849) |
