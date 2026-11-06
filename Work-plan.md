@@ -32,7 +32,7 @@
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 1 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780), [#712](https://github.com/FriendsofECCE/ECCE/issues/712) | 9.5.x |
+| 1 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.x |
 | 2 | Fragment-orbital analysis from real fragment calculations, set up by a recipe; MO diagrams of complexes from it, then OPDOS/PDOS on the same data | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162), [#171](https://github.com/FriendsofECCE/ECCE/issues/171) | 9.5.x |
 | 3 | Workflow examples: CREST solvation shell and protonation sites (needs compute) | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
 | 4 | CREST ensemble table by coordination pattern | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.x |
