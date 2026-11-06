@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-06 18:02 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-06 19:36 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** gets bug fixes until 16 November 2026. Everything else goes to **9.5.x**, released from `main`.
 
@@ -9,6 +9,7 @@
 | Item | Issues | Release |
 |---|---|---|
 | Packing in solids and the pw.x importer backported, with the viewer cell fix (#723); tests and teaching set pass; test package next | [#859](https://github.com/FriendsofECCE/ECCE/issues/859), [#447](https://github.com/FriendsofECCE/ECCE/issues/447) | 9.4.11 |
+| GROMACS analysis, step 1: Speed and MSD data for every run (then trajectory/energy files back, then a gmx analysis panel with RDF first) | [#877](https://github.com/FriendsofECCE/ECCE/issues/877) | 9.5.2 |
 
 ## Ready, not released (main, 9.5.2)
 
@@ -22,9 +23,10 @@
 | Fragment-orbital analysis: `ecce-fragorb` (FO compositions, OPDOS), checked against Multiwfn; Fragment analysis recipe (ORCA) and Fragment orbitals box with PDOS/OPDOS | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#171](https://github.com/FriendsofECCE/ECCE/issues/171) |
 | Several calculations of a folder into a workflow at once, links proposed; `ecce-workflow create` | [#874](https://github.com/FriendsofECCE/ECCE/issues/874) |
 | DirDyVTST, Polyrate and Amica removed (stored calculations still list) | [#873](https://github.com/FriendsofECCE/ECCE/issues/873) |
-| Reaction rates: `ecce-rate` (TST with Wigner and Eckart tunnelling, Arrhenius/Eyring fits); Rate box in TS-search-with-IRC workflows; `a, b -> [ts] -> c` in the Reaction overview; VTST later | [#872](https://github.com/FriendsofECCE/ECCE/issues/872) |
+| Reaction rates: `ecce-rate` (TST with Wigner and Eckart tunnelling, Arrhenius/Eyring fits); Rate box in TS-search-with-IRC workflows; `a, b -> [ts] -> c` in the Reaction overview with an energy profile; VTST later | [#872](https://github.com/FriendsofECCE/ECCE/issues/872) |
 | Command line: `ecce-ensemble` pick, minimum, benchmark | [#836](https://github.com/FriendsofECCE/ECCE/issues/836) |
 | Builder: Add from SMILES, Replace Group, with ECCE's own SMILES reader | [#833](https://github.com/FriendsofECCE/ECCE/issues/833), [#867](https://github.com/FriendsofECCE/ECCE/issues/867) |
+| Project table right-click on one row has Run again; geometry trace keeps the zoom | [#875](https://github.com/FriendsofECCE/ECCE/issues/875), [#876](https://github.com/FriendsofECCE/ECCE/issues/876) |
 | Dipole Moment: optional bond dipoles | [#849](https://github.com/FriendsofECCE/ECCE/issues/849) |
 | NWChem MD: the task after an optimisation starts from the optimised structure | [#865](https://github.com/FriendsofECCE/ECCE/issues/865) |
 | Na+/water workflow: water (CPCM) steps started from the gas-phase geometry and Hessian | [#341](https://github.com/FriendsofECCE/ECCE/issues/341) |
