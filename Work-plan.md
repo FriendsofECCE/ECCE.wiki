@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-06 01:30 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-06 02:10 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** gets bug fixes until 16 November 2026. Everything else goes to **9.5.x**, released from `main`.
 
@@ -9,7 +9,7 @@
 | Item | Issues | Release |
 |---|---|---|
 | Packing in solids and the pw.x importer backported, with the viewer cell fix (#723); tests and teaching set pass; test package next | [#859](https://github.com/FriendsofECCE/ECCE/issues/859), [#447](https://github.com/FriendsofECCE/ECCE/issues/447) | 9.4.11 |
-| Structure Library by chemistry (unmerged branch brought up to date) | [#405](https://github.com/FriendsofECCE/ECCE/issues/405) | 9.5.2 |
+| Native Gaussian 16 Theory/Runtype dialogs brought in step with the Python ones | [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.5.2 |
 
 ## Ready, not released (main, 9.5.2)
 
@@ -19,15 +19,15 @@
 | Packing in solids; Quantum ESPRESSO pw.x import | [#859](https://github.com/FriendsofECCE/ECCE/issues/859), [#447](https://github.com/FriendsofECCE/ECCE/issues/447) |
 | ORCA RI choice; ORCA g shells in the orbital views | [#834](https://github.com/FriendsofECCE/ECCE/issues/834), [#861](https://github.com/FriendsofECCE/ECCE/issues/861) |
 | Energy Calculator 1 M standard state and log K; `ecce-rerun --last-geometry` | [#835](https://github.com/FriendsofECCE/ECCE/issues/835), [#837](https://github.com/FriendsofECCE/ECCE/issues/837) |
-| `results.h5` written for every finished calculation, read by the Density Map, Density Profile and MO composition; screenshot hooks; Terminate ends a program left behind | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#860](https://github.com/FriendsofECCE/ECCE/issues/860), [#855](https://github.com/FriendsofECCE/ECCE/issues/855) |
+| `results.h5` written for every finished calculation, read by the Density Map, Density Profile and MO composition; screenshot hooks; Terminate ends a program left behind; Structure Library by chemistry | [#405](https://github.com/FriendsofECCE/ECCE/issues/405), [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#860](https://github.com/FriendsofECCE/ECCE/issues/860), [#855](https://github.com/FriendsofECCE/ECCE/issues/855) |
 | CREST cluster growth in the Progress box; Nonet; side panel width; Density Map layout | [#862](https://github.com/FriendsofECCE/ECCE/issues/862), [#853](https://github.com/FriendsofECCE/ECCE/issues/853), [#843](https://github.com/FriendsofECCE/ECCE/issues/843), [#852](https://github.com/FriendsofECCE/ECCE/issues/852) |
 
 ## Next, in order
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 1 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780), [#712](https://github.com/FriendsofECCE/ECCE/issues/712) | 9.5.x |
-| 2 | Finished but never merged: native G16 dialogs, Na+/water example | [#411](https://github.com/FriendsofECCE/ECCE/issues/411), [#341](https://github.com/FriendsofECCE/ECCE/issues/341) | 9.5.x |
+| 1 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down); NWChem MD test aborts | [#780](https://github.com/FriendsofECCE/ECCE/issues/780), [#712](https://github.com/FriendsofECCE/ECCE/issues/712), [#865](https://github.com/FriendsofECCE/ECCE/issues/865) | 9.5.x |
+| 2 | Finished but never merged: Na+/water example | [#341](https://github.com/FriendsofECCE/ECCE/issues/341) | 9.5.x |
 | 3 | Workflow examples: CREST solvation shell and protonation sites (needs compute) | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
 | 4 | Dipole Moment: optional bond dipoles | [#849](https://github.com/FriendsofECCE/ECCE/issues/849) | 9.5.x |
 | 5 | Builder: Add from SMILES; Replace group | [#833](https://github.com/FriendsofECCE/ECCE/issues/833) | 9.5.x |
