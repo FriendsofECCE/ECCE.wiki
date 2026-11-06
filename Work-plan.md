@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-07 00:20 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-07 00:55 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -60,7 +60,7 @@
 | Molecular dynamics | RDFs, RMSD/RMSF, hydrogen bonds; umbrella sampling with WHAM; MD chains through Slurm dependencies | [#483](https://github.com/FriendsofECCE/ECCE/issues/483), [#822](https://github.com/FriendsofECCE/ECCE/issues/822), [#762](https://github.com/FriendsofECCE/ECCE/issues/762), [#740](https://github.com/FriendsofECCE/ECCE/issues/740), [#737](https://github.com/FriendsofECCE/ECCE/issues/737) |
 | Quantum chemistry | Rigid scans; ORCA relativistic Hamiltonians and EPR; MOPAC COSMO; IRC orbitals and playback | [#818](https://github.com/FriendsofECCE/ECCE/issues/818), [#820](https://github.com/FriendsofECCE/ECCE/issues/820), [#821](https://github.com/FriendsofECCE/ECCE/issues/821), [#751](https://github.com/FriendsofECCE/ECCE/issues/751), [#757](https://github.com/FriendsofECCE/ECCE/issues/757) |
 | Structure search and ML | CREST QCG with a working xtb; ML potential: vibrations, MD, structure search; docking with AutoDock Vina | [#758](https://github.com/FriendsofECCE/ECCE/issues/758), [#728](https://github.com/FriendsofECCE/ECCE/issues/728), [#455](https://github.com/FriendsofECCE/ECCE/issues/455) |
-| Analysis views | Density Profile in electrons per Å; intermolecular-interaction examples | [#749](https://github.com/FriendsofECCE/ECCE/issues/749), [#724](https://github.com/FriendsofECCE/ECCE/issues/724) |
+| Analysis views | Density Profile in electrons per Å; intermolecular-interaction examples; scans and trajectories stored in results.h5 (smaller examples) | [#749](https://github.com/FriendsofECCE/ECCE/issues/749), [#724](https://github.com/FriendsofECCE/ECCE/issues/724), [#883](https://github.com/FriendsofECCE/ECCE/issues/883) |
 | Documentation | Feature tour as PDF and wiki page at each release | [#760](https://github.com/FriendsofECCE/ECCE/issues/760) |
 | Windows | Slow uninstall | [#815](https://github.com/FriendsofECCE/ECCE/issues/815) |
 
