@@ -11,6 +11,8 @@ screenshot if something looks wrong.
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
+| Core orbitals clickable | Builder: MO Diagram of HF or water, tick Show core orbitals, click the core level below the break | The orbital is drawn in the viewer; the tooltip gives MO number, energy and composition | — | f8cc09599 |
+| Density Map Options | Builder: Density Map | One ▸ Options toggle above the map; opened it shows the plane controls, Difference..., Export .png..., Export .csv...; folded the map gets the height; the state is remembered | — | f8cc09599 |
 | Trace keeps the zoom | Open a GROMACS MD calculation, Geometry Trace, zoom in, press Play | The view stays zoomed while frames play; Fit still fits | [#876](https://github.com/FriendsofECCE/ECCE/issues/876) | a69270a99 |
 | Reaction overview energy profile | Reaction overview with `reactant -> [ts] -> product` (SN2 example calculations); also two such lines | One profile per TS reaction (choice list), no text over lines; results text selectable and copyable; right-click on the profile > Copy values; no chart when no line has [ts] | [#872](https://github.com/FriendsofECCE/ECCE/issues/872) | a69270a99 |
 | Run menu on one table row | Organizer: select a folder, right-click one calculation row in the table | Run ▸ Launch Selected..., Reconnect Selected..., Terminate Selected..., Re-Parse Outputs, enabled by the calculation's state | [#875](https://github.com/FriendsofECCE/ECCE/issues/875) | 64cf38cfe |
