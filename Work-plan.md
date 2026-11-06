@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-06 12:11 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-06 13:04 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** gets bug fixes until 16 November 2026. Everything else goes to **9.5.x**, released from `main`.
 
@@ -9,7 +9,8 @@
 | Item | Issues | Release |
 |---|---|---|
 | Packing in solids and the pw.x importer backported, with the viewer cell fix (#723); tests and teaching set pass; test package next | [#859](https://github.com/FriendsofECCE/ECCE/issues/859), [#447](https://github.com/FriendsofECCE/ECCE/issues/447) | 9.4.11 |
-| Builder: ECCE's own SMILES reader and 3-D builder, so Add from SMILES needs no Open Babel | [#867](https://github.com/FriendsofECCE/ECCE/issues/867) | 9.5.2 |
+| Reaction rates: ECCE's own TST rate tool with Wigner and Eckart tunnelling (`ecce-rate`), stage 1 | [#872](https://github.com/FriendsofECCE/ECCE/issues/872) | 9.5.2 |
+| Remove DirDyVTST, Polyrate and Amica (old calculations still open) | [#873](https://github.com/FriendsofECCE/ECCE/issues/873) | 9.5.2 |
 
 ## Ready, not released (main, 9.5.2)
 
@@ -21,7 +22,7 @@
 | Energy Calculator 1 M standard state and log K; `ecce-rerun --last-geometry` | [#835](https://github.com/FriendsofECCE/ECCE/issues/835), [#837](https://github.com/FriendsofECCE/ECCE/issues/837) |
 | `results.h5` written for every finished calculation, read by the Density Map, Density Profile and MO composition; screenshot hooks; Terminate ends a program left behind; Structure Library by chemistry; native G16 dialogs (opt-in) | [#411](https://github.com/FriendsofECCE/ECCE/issues/411), [#405](https://github.com/FriendsofECCE/ECCE/issues/405), [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#860](https://github.com/FriendsofECCE/ECCE/issues/860), [#855](https://github.com/FriendsofECCE/ECCE/issues/855) |
 | Command line: `ecce-ensemble` pick, minimum, benchmark | [#836](https://github.com/FriendsofECCE/ECCE/issues/836) |
-| Builder: Add from SMILES, Replace Group | [#833](https://github.com/FriendsofECCE/ECCE/issues/833) |
+| Builder: Add from SMILES, Replace Group, with ECCE's own SMILES reader | [#833](https://github.com/FriendsofECCE/ECCE/issues/833), [#867](https://github.com/FriendsofECCE/ECCE/issues/867) |
 | Dipole Moment: optional bond dipoles | [#849](https://github.com/FriendsofECCE/ECCE/issues/849) |
 | NWChem MD: the task after an optimisation starts from the optimised structure | [#865](https://github.com/FriendsofECCE/ECCE/issues/865) |
 | Na+/water workflow: water (CPCM) steps started from the gas-phase geometry and Hessian | [#341](https://github.com/FriendsofECCE/ECCE/issues/341) |
@@ -32,10 +33,12 @@
 | # | Item | Issues | Release |
 |---|---|---|---|
 | 1 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780), [#712](https://github.com/FriendsofECCE/ECCE/issues/712) | 9.5.x |
-| 2 | Workflow examples: CREST solvation shell and protonation sites (needs compute) | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
-| 6 | CREST ensemble table by coordination pattern | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.x |
-| 7 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
-| 8 | A Servers button on the toolbar | [#795](https://github.com/FriendsofECCE/ECCE/issues/795) | 9.5.x |
+| 2 | Fragment-orbital analysis from real fragment calculations, set up by a recipe; MO diagrams of complexes from it, then OPDOS/PDOS on the same data | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162), [#171](https://github.com/FriendsofECCE/ECCE/issues/171) | 9.5.x |
+| 3 | Workflow examples: CREST solvation shell and protonation sites (needs compute) | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
+| 4 | CREST ensemble table by coordination pattern | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.x |
+| 5 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
+| 6 | A Servers button on the toolbar | [#795](https://github.com/FriendsofECCE/ECCE/issues/795) | 9.5.x |
+| 7 | Perl job monitor to Python; MD plots in ECCE's plot panel; `ecce-mkdir`; account stored at submit | [#868](https://github.com/FriendsofECCE/ECCE/issues/868), [#869](https://github.com/FriendsofECCE/ECCE/issues/869), [#870](https://github.com/FriendsofECCE/ECCE/issues/870), [#871](https://github.com/FriendsofECCE/ECCE/issues/871) | 9.5.x |
 
 ## Later in 9.5.x, by area (order within an area not settled)
 
