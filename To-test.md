@@ -1,4 +1,4 @@
-*Last updated: 2026-11-05 22:40 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-11-06 09:40 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -11,6 +11,7 @@ screenshot if something looks wrong.
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
+| Na+/water workflow, water steps | Organizer: Examples > Workflows, open the Na+(H2O)6 workflow | Each gas ORCA box has a water box after it; open a water calculation's Vibrations: no imaginary modes; the water energies order 5_1 < 4_2 < 6_0 | [#341](https://github.com/FriendsofECCE/ECCE/issues/341) | 6a0376b7b |
 | Terminate leaves nothing running | A running local calculation (e.g. a CREST or ORCA job on this machine): select it, Run Mgmt > Terminate; also `ecce-terminate <calculation>` in a terminal on another one | The message ends "no process left in the run directory on <host>"; `ps -u $USER` shows no program from that run directory; on a cluster the message says the job ran on its compute node and was not checked | [#855](https://github.com/FriendsofECCE/ECCE/issues/855) | 5998e16ba |
 | Packing in solids | File > Open Example Calculations, General Chemistry, Packing in solids: open na_bcc, then al_fcc, then a hexagonal one; Render > CPK | One conventional cell with the atoms on the corners, the bcc centre and the fcc face centres; the drawn box is exactly that cell; under CPK the atoms touch along the body diagonal (bcc) and face diagonal (fcc) | [#859](https://github.com/FriendsofECCE/ECCE/issues/859) | f816ff10c; 9.4.11 test deb |
 | ORCA orbitals with g functions | An ORCA calculation whose basis has g shells (e.g. def2-TZVPP on Hg, or cc-pVQZ): open it in the Builder, Orbitals > Density Map, then MOs | The map draws, no "stored basis set does not match" message; the MOs panel draws an orbital | [#861](https://github.com/FriendsofECCE/ECCE/issues/861) | 342c1ef31 |
