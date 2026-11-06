@@ -1,4 +1,4 @@
-*Last updated: 2026-11-06 10:53 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-11-06 11:40 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -11,6 +11,7 @@ screenshot if something looks wrong.
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
+| Add from SMILES, Replace Group | Builder: Tools > Add from SMILES, enter `[NH3+][C@@H](C[S-])C(=O)[O-]`; then select a C–H bond and Tools > Replace Group with `[*]C(=O)O` | 13 atoms, charge -1, L-cysteine chirality; replaced group sits on the bond without clashes; Undo removes each in one step (needs openbabel installed) | [#833](https://github.com/FriendsofECCE/ECCE/issues/833) | e6ab7375d |
 | Bond dipoles | Open a calculation with charges and a dipole (e.g. water), Properties > Dipole Moment, tick Bond dipoles, try each charge set | Purple arrows on the bonds, heads visible, lengths follow the table's \|μ\|; Sum of bonds equals Point charges for a neutral molecule | [#849](https://github.com/FriendsofECCE/ECCE/issues/849) | 515d35fbe |
 | Na+/water workflow, water steps | Organizer: Examples > Workflows, open the Na+(H2O)6 workflow | Each gas ORCA box has a water box after it; open a water calculation's Vibrations: no imaginary modes; the water energies order 5_1 < 4_2 < 6_0 | [#341](https://github.com/FriendsofECCE/ECCE/issues/341) | 6a0376b7b |
 | Terminate leaves nothing running | A running local calculation (e.g. a CREST or ORCA job on this machine): select it, Run Mgmt > Terminate; also `ecce-terminate <calculation>` in a terminal on another one | The message ends "no process left in the run directory on <host>"; `ps -u $USER` shows no program from that run directory; on a cluster the message says the job ran on its compute node and was not checked | [#855](https://github.com/FriendsofECCE/ECCE/issues/855) | 5998e16ba |
