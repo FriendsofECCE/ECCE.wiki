@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-06 14:21 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-06 15:35 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** gets bug fixes until 16 November 2026. Everything else goes to **9.5.x**, released from `main`.
 
@@ -9,7 +9,7 @@
 | Item | Issues | Release |
 |---|---|---|
 | Packing in solids and the pw.x importer backported, with the viewer cell fix (#723); tests and teaching set pass; test package next | [#859](https://github.com/FriendsofECCE/ECCE/issues/859), [#447](https://github.com/FriendsofECCE/ECCE/issues/447) | 9.4.11 |
-| Reaction rates in the GUI: a Reaction rate recipe ending in a Rate box (k(T), tunnelling, Arrhenius/Eyring) | [#872](https://github.com/FriendsofECCE/ECCE/issues/872) | 9.5.2 |
+| Several existing calculations into a workflow, with the links between them proposed; `ecce-workflow create` | [#874](https://github.com/FriendsofECCE/ECCE/issues/874) | 9.5.2 |
 
 ## Ready, not released (main, 9.5.2)
 
@@ -22,7 +22,7 @@
 | `results.h5` written for every finished calculation, read by the Density Map, Density Profile and MO composition; screenshot hooks; Terminate ends a program left behind; Structure Library by chemistry; native G16 dialogs (opt-in) | [#411](https://github.com/FriendsofECCE/ECCE/issues/411), [#405](https://github.com/FriendsofECCE/ECCE/issues/405), [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#860](https://github.com/FriendsofECCE/ECCE/issues/860), [#855](https://github.com/FriendsofECCE/ECCE/issues/855) |
 | Fragment-orbital analysis step 1: `ecce-fragorb` (FO compositions, OPDOS), checked against Multiwfn | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#171](https://github.com/FriendsofECCE/ECCE/issues/171) |
 | DirDyVTST, Polyrate and Amica removed (stored calculations still list) | [#873](https://github.com/FriendsofECCE/ECCE/issues/873) |
-| Reaction rates: `ecce-rate` (TST with Wigner and Eckart tunnelling, Arrhenius/Eyring fits); VTST later | [#872](https://github.com/FriendsofECCE/ECCE/issues/872) |
+| Reaction rates: `ecce-rate` (TST with Wigner and Eckart tunnelling, Arrhenius/Eyring fits); Rate box in TS-search-with-IRC workflows; `a, b -> [ts] -> c` in the Reaction overview; VTST later | [#872](https://github.com/FriendsofECCE/ECCE/issues/872) |
 | Command line: `ecce-ensemble` pick, minimum, benchmark | [#836](https://github.com/FriendsofECCE/ECCE/issues/836) |
 | Builder: Add from SMILES, Replace Group, with ECCE's own SMILES reader | [#833](https://github.com/FriendsofECCE/ECCE/issues/833), [#867](https://github.com/FriendsofECCE/ECCE/issues/867) |
 | Dipole Moment: optional bond dipoles | [#849](https://github.com/FriendsofECCE/ECCE/issues/849) |
@@ -35,7 +35,7 @@
 | # | Item | Issues | Release |
 |---|---|---|---|
 | 1 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.x |
-| 2 | Workflow from existing calculations with their links ([#874](https://github.com/FriendsofECCE/ECCE/issues/874)); rates in the Reaction overview; fragment-orbital analysis, step 2 on: a recipe for the fragment calculations; MO diagrams of complexes from it, then OPDOS/PDOS on the same data | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162), [#171](https://github.com/FriendsofECCE/ECCE/issues/171) | 9.5.x |
+| 2 | Fragment-orbital analysis, step 2 on: a recipe for the fragment calculations; MO diagrams of complexes from it, then OPDOS/PDOS on the same data | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162), [#171](https://github.com/FriendsofECCE/ECCE/issues/171) | 9.5.x |
 | 3 | Workflow examples: CREST solvation shell and protonation sites (needs compute) | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
 | 4 | CREST ensemble table by coordination pattern | [#708](https://github.com/FriendsofECCE/ECCE/issues/708) | 9.5.x |
 | 5 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
