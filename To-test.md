@@ -1,4 +1,4 @@
-*Last updated: 2026-11-07 14:05 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-11-07 17:35 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -11,6 +11,7 @@ screenshot if something looks wrong.
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
+| Organizer follows changes | 1. Organizer: click a project folder; in a terminal copy a calculation folder into that project's folder on disk (e.g. `cp -r ~/.ECCE-local/users/local/<project>/<calc> ~/.ECCE-local/users/local/<project>/<calc>_copy`).<br>2. Select a row in the project table, copy another calculation in.<br>3. Delete the copies on disk.<br>4. Open Edit > Preferences and copy a calculation in while the dialog is open; close it. | 1: the copy appears in the tree and table within a few seconds, no Refresh needed.<br>2: the selected row stays selected and the table keeps its scroll position.<br>3: the copies disappear by themselves.<br>4: nothing changes while the dialog is open; the copy appears after it closes. | [#889](https://github.com/FriendsofECCE/ECCE/issues/889) | 845af8614 |
 | MO panel graphs | 1. File > Open Example Calculations..., Getting Started, OK; open **orca-benzene** (ORCA) in the Builder.<br>2. Open the **MOs** panel; right-click inside the panel > **Graph**; then right-click > **Graph by Symmetries**; then back to **Table**. | Graph: a level plot of the orbital energies (occupied and virtual levels, one column labelled by MO number), not an empty panel; Graph by Symmetries the same (one column for a run without symmetry labels); Table comes back. | [#882](https://github.com/FriendsofECCE/ECCE/issues/882) | 6e199154e |
 | Core orbitals clickable | Builder: MO Diagram of HF or water, tick Show core orbitals, click the core level below the break | The orbital is drawn in the viewer; the tooltip gives MO number, energy and composition | — | f8cc09599 |
 | Density Map Options | Builder: Density Map | One ▸ Options toggle above the map; opened it shows the plane controls, Difference..., Export .png..., Export .csv...; folded the map gets the height; the state is remembered | — | f8cc09599 |
