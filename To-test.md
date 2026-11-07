@@ -1,4 +1,4 @@
-*Last updated: 2026-11-07 11:55 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-11-07 09:23 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
