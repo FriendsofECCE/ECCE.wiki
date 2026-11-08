@@ -1,22 +1,20 @@
 # Work plan
 
-*Last updated: 2026-11-08 10:46 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-08 22:00 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
-**8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
+**8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.11](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.11), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
 ## In progress
 
 | Item | Issues | Release |
 |---|---|---|
-| Packing in solids and the pw.x importer backported, with the viewer cell fix (#723); tests and teaching set pass; test package next | [#859](https://github.com/FriendsofECCE/ECCE/issues/859), [#447](https://github.com/FriendsofECCE/ECCE/issues/447) | 9.4.11 |
 | GROMACS MD Analysis panel (RDF with coordination number, energy terms, RMSD, radius of gyration, density profile, H-bonds; `ecce-gmxanalysis`), box per frame, "save velocities" option; trajectory, energy and topology files now kept with the calculation. Done on its branch, waiting for its NerdEgg tests | [#877](https://github.com/FriendsofECCE/ECCE/issues/877) | 9.5.2 |
 | MO diagram of a complex from its fragment calculations: levels with Mulliken symbols, lines from the fragment-orbital shares, coverage shown; metal fragment in its state in the complex by default. Its own research-style look, separate from the Builder's teaching diagram | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162) | 9.5.2 |
-| H₂ potential curve: the basic curve in General Chemistry, "why RHF fails" (RHF, UHF, CCSD) in Computational; Morse fit in the scan panel and `ecce-morse`. H₂ examples rerun with MOs; stored copies to be regenerated | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.2, 9.4.11 |
+| H₂ potential curve: the basic curve in General Chemistry, "why RHF fails" (RHF, UHF, CCSD) in Computational; Morse fit in the scan panel and `ecce-morse`. H₂ examples rerun with MOs; stored copies to be regenerated (in 9.4.11 already) | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.2 |
 | Workflow examples: CREST solvation shell (urea + 10 waters), protonation sites (4-aminopyridine), and a Na⁺(H₂O)₆ chain (CREST conformers → coordination patterns → ORCA) that replaces the old Na_hydration example; computed on radium, round 4 next | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
 | Reactions picked instead of typed in the Reaction overview and Compare Energies (design agreed); testing on NerdEgg | [#900](https://github.com/FriendsofECCE/ECCE/issues/900) | 9.5.2 |
 | Builder OPDOS/PDOS panel, stage 1; check against an independent program | [#171](https://github.com/FriendsofECCE/ECCE/issues/171) | 9.5.2 |
 | General Chemistry preparsed-example test fails on main; being investigated | [#919](https://github.com/FriendsofECCE/ECCE/issues/919) | 9.5.2 |
-| Dipole Moment bond dipoles backported (cherry-picked); application test pending | [#849](https://github.com/FriendsofECCE/ECCE/issues/849) | 9.4.11 |
 | Waiting for a design decision: Display tab for rendering settings (mock-up made); transparent atoms, which need a renderer change (per-sphere sorting or order-independent transparency); workflow boxes saying what each step does, links horizontal or vertical only | [#881](https://github.com/FriendsofECCE/ECCE/issues/881), [#879](https://github.com/FriendsofECCE/ECCE/issues/879), [#905](https://github.com/FriendsofECCE/ECCE/issues/905) | 9.5.2 |
 
 ## Ready, not released (main, 9.5.2)
@@ -27,7 +25,7 @@
 | Builder Replace Group accepts the two atoms of a bond; MO Diagram for MOPAC as a level diagram with symmetry labels | [#909](https://github.com/FriendsofECCE/ECCE/issues/909), [#911](https://github.com/FriendsofECCE/ECCE/issues/911) |
 | Waiting for a hand check: periodic cell labels and no stray mark (Periodic Builder); sphere quality by displayed atom count (real GPU); workflow focus after creating a step (expected fixed by #901/#902); Thermochemistry note wrapping in a narrow pane | [#723](https://github.com/FriendsofECCE/ECCE/issues/723), [#880](https://github.com/FriendsofECCE/ECCE/issues/880), [#903](https://github.com/FriendsofECCE/ECCE/issues/903), [#908](https://github.com/FriendsofECCE/ECCE/issues/908) |
 | ORCA import: -3c composites give their theory and basis; def2-mTZVP, def2-mTZVPP and vDZP in the basis library. ma-def2-SVP on its branch, checked against ORCA, waiting for an import test and the examples to be re-stored | [#898](https://github.com/FriendsofECCE/ECCE/issues/898) |
-| Test example set: data for 8 of the 9 hand checks; #621 and #707 need hand-made files | [#915](https://github.com/FriendsofECCE/ECCE/issues/915) |
+| Test example set: data for 7 of the 9 hand checks on main; data for #621 (series from structures) and #707 (bands and spectra) on its branch, then a test package with all nine | [#915](https://github.com/FriendsofECCE/ECCE/issues/915) |
 | Workflow auto-run and play buttons; Protonation Sites recipe | [#736](https://github.com/FriendsofECCE/ECCE/issues/736), [#851](https://github.com/FriendsofECCE/ECCE/issues/851) |
 | Packing in solids; Quantum ESPRESSO pw.x import | [#859](https://github.com/FriendsofECCE/ECCE/issues/859), [#447](https://github.com/FriendsofECCE/ECCE/issues/447) |
 | ORCA RI choice; ORCA g shells in the orbital views | [#834](https://github.com/FriendsofECCE/ECCE/issues/834), [#861](https://github.com/FriendsofECCE/ECCE/issues/861) |
