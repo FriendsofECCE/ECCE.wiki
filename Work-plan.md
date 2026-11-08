@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-07 00:55 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-08 10:46 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -11,14 +11,24 @@
 | Packing in solids and the pw.x importer backported, with the viewer cell fix (#723); tests and teaching set pass; test package next | [#859](https://github.com/FriendsofECCE/ECCE/issues/859), [#447](https://github.com/FriendsofECCE/ECCE/issues/447) | 9.4.11 |
 | GROMACS MD Analysis panel (RDF with coordination number, energy terms, RMSD, radius of gyration, density profile, H-bonds; `ecce-gmxanalysis`), box per frame, "save velocities" option; trajectory, energy and topology files now kept with the calculation. Done on its branch, waiting for its NerdEgg tests | [#877](https://github.com/FriendsofECCE/ECCE/issues/877) | 9.5.2 |
 | MO diagram of a complex from its fragment calculations: levels with Mulliken symbols, lines from the fragment-orbital shares, coverage shown; metal fragment in its state in the complex by default. Its own research-style look, separate from the Builder's teaching diagram | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162) | 9.5.2 |
-| H₂ potential curve: the basic curve in General Chemistry, "why RHF fails" (RHF, UHF, CCSD) in Computational; Morse fit in the scan panel and `ecce-morse`. Scans running | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.2, 9.4.11 |
+| H₂ potential curve: the basic curve in General Chemistry, "why RHF fails" (RHF, UHF, CCSD) in Computational; Morse fit in the scan panel and `ecce-morse`. H₂ examples rerun with MOs; stored copies to be regenerated | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.2, 9.4.11 |
 | Workflow examples: CREST solvation shell (urea + 10 waters), protonation sites (4-aminopyridine), and a Na⁺(H₂O)₆ chain (CREST conformers → coordination patterns → ORCA) that replaces the old Na_hydration example; computed on radium, round 4 next | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
-| Codex queue (one at a time): Servers button on the toolbar (running), then the red/blue mark in the Periodic Builder, smooth spheres by default, transparent atoms and a clipping plane | [#795](https://github.com/FriendsofECCE/ECCE/issues/795), [#723](https://github.com/FriendsofECCE/ECCE/issues/723), [#880](https://github.com/FriendsofECCE/ECCE/issues/880), [#879](https://github.com/FriendsofECCE/ECCE/issues/879) | 9.5.2 |
+| Codex queue (one at a time): Servers button on the toolbar (running) | [#795](https://github.com/FriendsofECCE/ECCE/issues/795) | 9.5.2 |
+| Reactions picked instead of typed in the Reaction overview and Compare Energies (design agreed); testing on NerdEgg | [#900](https://github.com/FriendsofECCE/ECCE/issues/900) | 9.5.2 |
+| Builder OPDOS/PDOS panel, stage 1; check against an independent program | [#171](https://github.com/FriendsofECCE/ECCE/issues/171) | 9.5.2 |
+| General Chemistry preparsed-example test fails on main; being investigated | [#919](https://github.com/FriendsofECCE/ECCE/issues/919) | 9.5.2 |
+| Dipole Moment bond dipoles backported (cherry-picked); application test pending | [#849](https://github.com/FriendsofECCE/ECCE/issues/849) | 9.4.11 |
+| Waiting for a design decision: Display tab for rendering settings (mock-up made); transparent atoms, which need a renderer change (per-sphere sorting or order-independent transparency); workflow boxes saying what each step does, links horizontal or vertical only | [#881](https://github.com/FriendsofECCE/ECCE/issues/881), [#879](https://github.com/FriendsofECCE/ECCE/issues/879), [#905](https://github.com/FriendsofECCE/ECCE/issues/905) | 9.5.2 |
 
 ## Ready, not released (main, 9.5.2)
 
 | Item | Issues |
 |---|---|
+| Workflow fixes: recipe steps get their input and become Ready; a step without launch settings opens the Launcher; auto-run keeps the workflow view open; a CREST step gets its xTB optimisation first; the SN2 example has its Rate box; CREST and xTB steps show Theory and Runtype; a CREST protomer shows its proton | [#901](https://github.com/FriendsofECCE/ECCE/issues/901), [#902](https://github.com/FriendsofECCE/ECCE/issues/902), [#904](https://github.com/FriendsofECCE/ECCE/issues/904), [#906](https://github.com/FriendsofECCE/ECCE/issues/906), [#910](https://github.com/FriendsofECCE/ECCE/issues/910), [#912](https://github.com/FriendsofECCE/ECCE/issues/912) |
+| Builder Replace Group accepts the two atoms of a bond; MO Diagram for MOPAC as a level diagram with symmetry labels | [#909](https://github.com/FriendsofECCE/ECCE/issues/909), [#911](https://github.com/FriendsofECCE/ECCE/issues/911) |
+| Waiting for a hand check: periodic cell labels and no stray mark (Periodic Builder); sphere quality by displayed atom count (real GPU); workflow focus after creating a step (expected fixed by #901/#902); Thermochemistry note wrapping in a narrow pane | [#723](https://github.com/FriendsofECCE/ECCE/issues/723), [#880](https://github.com/FriendsofECCE/ECCE/issues/880), [#903](https://github.com/FriendsofECCE/ECCE/issues/903), [#908](https://github.com/FriendsofECCE/ECCE/issues/908) |
+| ORCA import: -3c composites give their theory and basis; def2-mTZVP, def2-mTZVPP and vDZP in the basis library. ma-def2-SVP on its branch, checked against ORCA, waiting for an import test and the examples to be re-stored | [#898](https://github.com/FriendsofECCE/ECCE/issues/898) |
+| Test example set: data for 8 of the 9 hand checks; #621 and #707 need hand-made files | [#915](https://github.com/FriendsofECCE/ECCE/issues/915) |
 | Workflow auto-run and play buttons; Protonation Sites recipe | [#736](https://github.com/FriendsofECCE/ECCE/issues/736), [#851](https://github.com/FriendsofECCE/ECCE/issues/851) |
 | Packing in solids; Quantum ESPRESSO pw.x import | [#859](https://github.com/FriendsofECCE/ECCE/issues/859), [#447](https://github.com/FriendsofECCE/ECCE/issues/447) |
 | ORCA RI choice; ORCA g shells in the orbital views | [#834](https://github.com/FriendsofECCE/ECCE/issues/834), [#861](https://github.com/FriendsofECCE/ECCE/issues/861) |
@@ -42,15 +52,14 @@
 | # | Item | Issues | Release |
 |---|---|---|---|
 | 1 | ECCE-QM: D3(BJ) dispersion (started, paused for the two-agent limit) | [#453](https://github.com/FriendsofECCE/ECCE/issues/453) | 9.5.x |
-| 2 | Builder OPDOS/PDOS panel for any single calculation | [#171](https://github.com/FriendsofECCE/ECCE/issues/171) | 9.5.x |
-| 3 | Duplicate with Final Orbitals for MOPAC, CP2K, QE; results.h5 for the remaining codes | [#407](https://github.com/FriendsofECCE/ECCE/issues/407), [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
-| 4 | ECCE-QM: CIS/TD-DFT, then range-separated hybrids, then the DFT/open-shell/solvent analytic Hessian | [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563), [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
-| 5 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
-| 6 | One job monitor per compute machine; ssh key setup in Register Machines | [#632](https://github.com/FriendsofECCE/ECCE/issues/632), [#245](https://github.com/FriendsofECCE/ECCE/issues/245) | 9.5.x |
-| 7 | Workflow canvas editor; battery electrodes with Quantum ESPRESSO (DFT+U, moments, voltages) | [#763](https://github.com/FriendsofECCE/ECCE/issues/763), [#181](https://github.com/FriendsofECCE/ECCE/issues/181) | 9.5.x |
-| 8 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.x |
-| 9 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
-| 10 | Perl job monitor to Python; MD plots in ECCE's plot panel; `ecce-mkdir`; account stored at submit | [#868](https://github.com/FriendsofECCE/ECCE/issues/868), [#869](https://github.com/FriendsofECCE/ECCE/issues/869), [#870](https://github.com/FriendsofECCE/ECCE/issues/870), [#871](https://github.com/FriendsofECCE/ECCE/issues/871) | 9.5.x |
+| 2 | Duplicate with Final Orbitals for MOPAC, CP2K, QE; results.h5 for the remaining codes | [#407](https://github.com/FriendsofECCE/ECCE/issues/407), [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
+| 3 | ECCE-QM: CIS/TD-DFT, then range-separated hybrids, then the DFT/open-shell/solvent analytic Hessian | [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563), [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
+| 4 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
+| 5 | One job monitor per compute machine; ssh key setup in Register Machines | [#632](https://github.com/FriendsofECCE/ECCE/issues/632), [#245](https://github.com/FriendsofECCE/ECCE/issues/245) | 9.5.x |
+| 6 | Workflow canvas editor; battery electrodes with Quantum ESPRESSO (DFT+U, moments, voltages) | [#763](https://github.com/FriendsofECCE/ECCE/issues/763), [#181](https://github.com/FriendsofECCE/ECCE/issues/181) | 9.5.x |
+| 7 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.x |
+| 8 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
+| 9 | Perl job monitor to Python; MD plots in ECCE's plot panel; `ecce-mkdir`; account stored at submit | [#868](https://github.com/FriendsofECCE/ECCE/issues/868), [#869](https://github.com/FriendsofECCE/ECCE/issues/869), [#870](https://github.com/FriendsofECCE/ECCE/issues/870), [#871](https://github.com/FriendsofECCE/ECCE/issues/871) | 9.5.x |
 
 ## Later in 9.5.x, by area (order within an area not settled)
 
