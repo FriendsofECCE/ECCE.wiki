@@ -1,4 +1,4 @@
-*Last updated: 2026-11-09 15:00 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-11-09 22:40 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -6,6 +6,17 @@ commit that contains the fix: the package you test must be that build or later.
 [CI run](https://github.com/FriendsofECCE/ECCE/actions) on `main`, or build as in `GETTING_STARTED.md`), follow
 "How to test", and comment on the linked issue: what you did, what you saw, operating system and version, and a
 screenshot if something looks wrong.
+
+## Next round: layouts (at most 10)
+
+Checks that need a person: does it look right and work by hand. The rest of this page is checked by Claude with the test hooks first.
+
+| Check | How to test | What to look for | Issue | In build |
+|---|---|---|---|---|
+| 9.4.12 start on caesium | caesium: Start menu > ECCE. | The start-up card reads "Starting ECCE 9.4.12…"; the Organizer opens; no "ECCE 9.5.1 is available" banner. | [#922](https://github.com/FriendsofECCE/ECCE/issues/922) | v9.4.12 |
+| Selecting several calculations | Organizer: File > Open Example Calculations..., Getting Started, OK. In the table: click benzene, Shift+click water, then Ctrl+click ethanol; right-click one of the selected rows. Then open Examples > Workflows > SN2 and do the same in its table. | Shift+click selects the range, Ctrl+click toggles one row, right-click keeps the selection and its menu offers Compare Energies... and Make Workflow from Selected... | [#925](https://github.com/FriendsofECCE/ECCE/issues/925) | next deb |
+| Make Workflow name dialog | Organizer: select one finished calculation (e.g. Getting Started > water), right-click > Make Workflow... (Cancel at the end). | The dialog is narrow: the explanation is in short lines, the name field and buttons fit without a wide empty area. | [#905](https://github.com/FriendsofECCE/ECCE/issues/905) | next deb |
+| Reaction overview table | Examples > Workflows > SN2: select all its calculations (click the first, Shift+click the last), right-click > Compare Energies..., then Reaction overview... | Column headers carry their units (ΔG / kJ mol⁻¹, k (TST) / s⁻¹); the note under the table explains Spread in words; nothing cut off at the left edge. | [#900](https://github.com/FriendsofECCE/ECCE/issues/900) | next deb |
 
 ## Linux, on main
 
