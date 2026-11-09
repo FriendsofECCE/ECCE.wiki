@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-08 22:00 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-09 13:30 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.11](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.11), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -15,12 +15,14 @@
 | Reactions picked instead of typed in the Reaction overview and Compare Energies (design agreed); testing on NerdEgg | [#900](https://github.com/FriendsofECCE/ECCE/issues/900) | 9.5.2 |
 | Builder OPDOS/PDOS panel, stage 1; check against an independent program | [#171](https://github.com/FriendsofECCE/ECCE/issues/171) | 9.5.2 |
 | General Chemistry preparsed-example test fails on main; being investigated | [#919](https://github.com/FriendsofECCE/ECCE/issues/919) | 9.5.2 |
-| Waiting for a design decision: Display tab for rendering settings (mock-up made); transparent atoms, which need a renderer change (per-sphere sorting or order-independent transparency); workflow boxes saying what each step does, links horizontal or vertical only | [#881](https://github.com/FriendsofECCE/ECCE/issues/881), [#879](https://github.com/FriendsofECCE/ECCE/issues/879), [#905](https://github.com/FriendsofECCE/ECCE/issues/905) | 9.5.2 |
+| Windows start: profile names with a space or å/ä/ö, a start-up error always shown (not hidden by antivirus), version on the splash, timed start log; for 9.4.12 | [#922](https://github.com/FriendsofECCE/ECCE/issues/922) | 9.4.12, 9.5.2 |
+| macOS: minimum version follows the build (Intel 10.15, Apple silicon 11); an extra Intel dmg for macOS 10.13 (experimental); for 9.4.12 | [#923](https://github.com/FriendsofECCE/ECCE/issues/923) | 9.4.12, 9.5.2 |
 
 ## Ready, not released (main, 9.5.2)
 
 | Item | Issues |
 |---|---|
+| Display settings pane (Render > Display Settings...); transparent atoms and a clipping plane; workflow boxes show their step, links horizontal/vertical only; Gaussian 16 orbitals for re-contracted basis sets (cc-pVXZ) | [#881](https://github.com/FriendsofECCE/ECCE/issues/881), [#879](https://github.com/FriendsofECCE/ECCE/issues/879), [#905](https://github.com/FriendsofECCE/ECCE/issues/905), [#921](https://github.com/FriendsofECCE/ECCE/issues/921) |
 | Workflow fixes: recipe steps get their input and become Ready; a step without launch settings opens the Launcher; auto-run keeps the workflow view open; a CREST step gets its xTB optimisation first; the SN2 example has its Rate box; CREST and xTB steps show Theory and Runtype; a CREST protomer shows its proton | [#901](https://github.com/FriendsofECCE/ECCE/issues/901), [#902](https://github.com/FriendsofECCE/ECCE/issues/902), [#904](https://github.com/FriendsofECCE/ECCE/issues/904), [#906](https://github.com/FriendsofECCE/ECCE/issues/906), [#910](https://github.com/FriendsofECCE/ECCE/issues/910), [#912](https://github.com/FriendsofECCE/ECCE/issues/912) |
 | Builder Replace Group accepts the two atoms of a bond; MO Diagram for MOPAC as a level diagram with symmetry labels | [#909](https://github.com/FriendsofECCE/ECCE/issues/909), [#911](https://github.com/FriendsofECCE/ECCE/issues/911) |
 | Waiting for a hand check: periodic cell labels and no stray mark (Periodic Builder); sphere quality by displayed atom count (real GPU); workflow focus after creating a step (expected fixed by #901/#902); Thermochemistry note wrapping in a narrow pane | [#723](https://github.com/FriendsofECCE/ECCE/issues/723), [#880](https://github.com/FriendsofECCE/ECCE/issues/880), [#903](https://github.com/FriendsofECCE/ECCE/issues/903), [#908](https://github.com/FriendsofECCE/ECCE/issues/908) |
