@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-10 22:23 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-10 23:20 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.12), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -9,7 +9,8 @@
 | Item | Issues | Release |
 |---|---|---|
 | ORCA IRC structures live: the job monitor follows ORCA's IRC trajectory files during the run (done and tested on its branch; held there until the 9.5.2 freeze is decided) | [#949](https://github.com/FriendsofECCE/ECCE/issues/949) | 9.5.x |
-| Organizer crash opening a workflow with auto-run on; wrong rows selected in a workflow folder's table | [#950](https://github.com/FriendsofECCE/ECCE/issues/950), [#951](https://github.com/FriendsofECCE/ECCE/issues/951) | 9.5.2 |
+| Workflow fixes on a branch: no crash without a theory, table and boxes select as in a project (and feed Energy Calculator), CREST goes Ready after xTB, no Back to Table button | [#950](https://github.com/FriendsofECCE/ECCE/issues/950), [#951](https://github.com/FriendsofECCE/ECCE/issues/951), [#926](https://github.com/FriendsofECCE/ECCE/issues/926), [#931](https://github.com/FriendsofECCE/ECCE/issues/931) | 9.5.2 |
+| Auto-run: ticking only arms it, opening a workflow launches nothing, the run button starts it; no editor opens by itself | [#926](https://github.com/FriendsofECCE/ECCE/issues/926) | 9.5.2 |
 | Orbitals of the selected scan step for Gaussian 16: done on its branch (per-point orbitals for scans; IRC still to do) | [#549](https://github.com/FriendsofECCE/ECCE/issues/549) | 9.5.x |
 | Builder spin control squeezed to nothing at 1366x768 (classic layout, Residue Table open) | [#839](https://github.com/FriendsofECCE/ECCE/issues/839) | 9.5.2 |
 | Slow Calculation Editor Save: 21 processes per Save down to 6 on its branch; 7 tests and the Windows measurement left | [#940](https://github.com/FriendsofECCE/ECCE/issues/940) | 9.5.x |
