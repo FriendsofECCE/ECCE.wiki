@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-11 00:00 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-11 00:18 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.12), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -76,7 +76,7 @@
 | # | Item | Issues | Release |
 |---|---|---|---|
 | 1 | Example update drops the CREST calculation from the aminopyridine workflow (blocks a hand check) | [#954](https://github.com/FriendsofECCE/ECCE/issues/954) | 9.5.2 |
-| 2 | Machine-learned potential (MACE), stage 2: Vibration and MD run types, a workflow step into CP2K/Quantum ESPRESSO, GPU queue | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
+| 2 | Machine-learned potential (MACE), stage 2: ECCE's own optimiser, cell relaxation and MD instead of ASE; one-step Set up of PyTorch and the model; Vibration and MD run types; site screening on a host with the best sites passed to CP2K/QE | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
 | 3 | Docking with AutoDock Vina: Vina as a code (receptor from PDB, ligand from the Builder, search box in the viewer), then a Docking panel with ranked poses | [#455](https://github.com/FriendsofECCE/ECCE/issues/455) | 9.5.x |
 | 4 | ECCE-QM: the analytic Hessian for DFT, open-shell and solvent first, then CIS/TD-DFT, then range-separated hybrids | [#394](https://github.com/FriendsofECCE/ECCE/issues/394), [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563) | 9.5.x |
 | 5 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
@@ -101,6 +101,7 @@
 
 | Area | Items | Issues |
 |---|---|---|
+| ML potentials | MACE evaluated by ECCE's own C++, so MACE needs no PyTorch | [#955](https://github.com/FriendsofECCE/ECCE/issues/955) |
 | Workflows | Templates per field (redox potentials, battery voltages), then an editor for the boxes; orbitals and Hessians carried between steps | [#341](https://github.com/FriendsofECCE/ECCE/issues/341), [#181](https://github.com/FriendsofECCE/ECCE/issues/181), [#763](https://github.com/FriendsofECCE/ECCE/issues/763), [#690](https://github.com/FriendsofECCE/ECCE/issues/690) |
 | Results file | Converters for MOPAC, CP2K, QE, GROMACS, NWChem; ECCE-QM writes it itself | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) |
 | Periodic | QE NEB; layer builder; CIF, structures from databases, powder XRD | [#182](https://github.com/FriendsofECCE/ECCE/issues/182), [#357](https://github.com/FriendsofECCE/ECCE/issues/357), [#358](https://github.com/FriendsofECCE/ECCE/issues/358), [#586](https://github.com/FriendsofECCE/ECCE/issues/586), [#587](https://github.com/FriendsofECCE/ECCE/issues/587) |
