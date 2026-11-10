@@ -25,7 +25,20 @@ The full group/dataset list with shapes and units is in the user page. Source of
 | `mo/coefficient`, `energy`, `occupation`, `spin`, `symmetry` | `mo/<n>/...` | one subgroup per spin and geometry |
 | `electron/up_num`, `dn_num` | root attributes `nelectron_alpha`, `nelectron_beta` | |
 
-ECCE groups with no TREXIO counterpart: `hessian/<n>`, `gradient/<n>`, `charges/<scheme>`, `multipoles/<n>`, `vib/<n>`, `tensors/<name>`, `cell`, `bands`, `trajectory/<n>`, `series/<n>`, `provenance`. Hessians store the upper triangle of the Cartesian matrix row by row.
+ECCE groups with no TREXIO counterpart: `hessian/<n>`, `gradient/<n>`, `charges/<scheme>`, `multipoles/<n>`, `vib/<n>`, `tensors/<name>`, `cell`, `bands`, `trajectory/<n>`, `series/<n>`, `trace/<name>`, `provenance`. Hessians store the upper triangle of the Cartesian matrix row by row.
+
+### Vibrations and traces (on branch `wip/690-results-trace`)
+
+- `vib/<n>`: `frequency` (cm-1), `ir_intensity` (km/mol), `raman_activity` (A^4/amu), `reduced_mass`, `mode` [nmodes, 3N]: Cartesian displacements as the code printed them (each code normalises its own way).
+- `trace/<name>`, one group per path, `name` = `optimization`, `scan`, `irc`, `md` or `ensemble`; attribute `npoint`. Per point: `coord` [npoint, natoms, 3] (bohr), `energy` (hartree), `value` (scan or IRC coordinate; attribute `unit`: bohr, radian, or the code's IRC unit), `gradient` [npoint, natoms, 3] (hartree/bohr), `cell` [npoint, 3, 3] (bohr, rows a, b, c), `time` (ps, MD). Absent quantities are not written. A scan has both `scan` (one optimised structure per point) and `optimization` (every step).
+- From the job store: VIB, VIBFREQ, VIBIR, VIBRAM; SCANGEOM/SCANENERGY/SCANCOORD, IRCGEOM/IRCENERGY/IRCCOORD, GEOMTRACE with TEVEC, TIMEVEC, LATTICEVEC. ECCE parses no Hessian and no per-step gradient vectors, so those come only from ECCE-QM.
+- A calculation without Gaussian orbitals (MD, MOPAC) gets a file with atoms, vibrations and traces; its `checks` reads `ok: no orbitals (...)`.
+
+### ECCE-QM
+
+`ecce-qm --results results.h5` writes the file from its own data: orbitals at full precision, the Hessian, the 3N-6 vibrations with IR and Raman, the optimisation path with gradients, scan points. It applies the job store's checks (tr(PS) = N to 1e-4 relative, C'SC = 1 to 1e-5) and sets `provenance/writer` = `ecce-qm`. The job store keeps such a file when it passes the same checks and otherwise rebuilds it from the parsed properties. The two are not byte-identical: ECCE-QM lists an atom's s shells first, the parsed basis keeps the library order, and the parsed properties have fewer digits and no Hessian.
+
+`ecce-results show` lists the vib and trace groups; `ecce-results dump FILE` prints the arrays at full precision (used by `tests/resultsh5/trace_vib_test.py`).
 
 The model covers all target codes now, even where the converter is still missing: `basis/type` is GTO, STO (MOPAC; needs `shell_n`) or none (plane waves); `basis/orthonormal` marks semiempirical bases whose S is 1; `ecp/kind` allows GTH; `cell` holds lattice and pbc; `bands` holds QE band energies per k point and spin; `trajectory` and `series` hold MD (reference to the `.xtc`/`.trr`, never the coordinates); several `geometry` frames hold scans, IRC and optimisation paths, and MOs, Hessians and charges attach to a frame by a `geometry` attribute.
 
@@ -55,14 +68,14 @@ Programs disagree on primitive normalisation, on whether Cartesian xy is scaled 
 | xtb | geometry, basis, MOs | `--molden` | done |
 | ORCA | geometry, basis, MOs, Hessian, vib | `orca_2mkl -molden`, `.hess` | done |
 | Gaussian 16 | geometry, basis, MOs, force constants, gradient, charges, dipole, vib | `.fchk` | done (no Cartesian g) |
-| ECCE-QM | MOs, Hessian, CPCM, polarizabilities and Raman tensors (`tensors/`) | written natively | later, no converter |
+| ECCE-QM | geometry, basis, MOs, Hessian, vib (IR, Raman), optimisation and scan traces | written natively (`--results`) | done |
 | MOPAC | STO basis (`basis/type` = STO, `shell_n`), `orthonormal`, MOs, charges | `.aux` | planned |
 | NWChem | MOs from its Molden output or ECCE's parsed MO properties; Hessian from `.hess`/`.fd_ddipole` | Molden, `.hess` | planned |
 | CP2K | GTO basis, GTH `ecp`, `cell`, k = Gamma, MOs | Molden output | planned |
 | Quantum ESPRESSO | `cell`, k-points and weights, `bands`, Fermi energy, cutoffs, pseudopotential names and checksums; no wavefunctions (the `.save` directory is referenced in `provenance`) | XML output | planned |
 | GROMACS | `cell`, `series` (energy, temperature, pressure, MSD, speed), `trajectory` reference | `.edr`, `.xtc` | planned |
 | Any MD (xtb, CP2K) | `trajectory` reference | | same as GROMACS |
-| Scans, IRC, optimisation | several `geometry` frames with energies | | with each code's converter |
+| Scans, IRC, optimisation, MD | `trace/<name>` | parsed properties | done (job store) |
 
 ## Sizes
 
