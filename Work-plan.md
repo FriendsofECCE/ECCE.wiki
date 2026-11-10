@@ -54,8 +54,8 @@
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| | Duplicate with Final Orbitals for MOPAC (.den) and CP2K (.wfn), then Quantum ESPRESSO (.save) | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) | 9.5.x |
-| | results.h5: ECCE-QM writes it itself; Hessian and normal modes stored; orbital isosurfaces and the MO diagram read it; NWChem and CP2K converters; MOPAC Slater basis | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
+| 1 | Duplicate with Final Orbitals for MOPAC (.den) and CP2K (.wfn), then Quantum ESPRESSO (.save) | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) | 9.5.x |
+| 2 | results.h5: ECCE-QM writes it itself; Hessian and normal modes stored; orbital isosurfaces and the MO diagram read it; NWChem and CP2K converters; MOPAC Slater basis | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | 3 | ECCE-QM: D3(BJ) dispersion (started, paused for the two-agent limit) | [#453](https://github.com/FriendsofECCE/ECCE/issues/453) | 9.5.x |
 | 4 | ECCE-QM: CIS/TD-DFT, then range-separated hybrids, then the DFT/open-shell/solvent analytic Hessian | [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563), [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
 | 5 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
