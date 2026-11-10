@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-10 21:34 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-10 22:06 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.12), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | ORCA IRC structures live: the job monitor follows ORCA's IRC trajectory files during the run (done and tested on its branch; held there until the 9.5.2 freeze is decided) | [#949](https://github.com/FriendsofECCE/ECCE/issues/949) | 9.5.x |
 | Organizer crash opening a workflow with auto-run on; wrong rows selected in a workflow folder's table | [#950](https://github.com/FriendsofECCE/ECCE/issues/950), [#951](https://github.com/FriendsofECCE/ECCE/issues/951) | 9.5.2 |
+| Orbitals of the selected scan step for Gaussian 16 (as already for ECCE-QM and ORCA) | [#549](https://github.com/FriendsofECCE/ECCE/issues/549) | 9.5.x |
 | Slow Calculation Editor Save: 21 processes per Save down to 6 on its branch; 7 tests and the Windows measurement left | [#940](https://github.com/FriendsofECCE/ECCE/issues/940) | 9.5.x |
 | GROMACS MD Analysis panel (RDF with coordination number, energy terms, RMSD, radius of gyration, density profile, H-bonds; `ecce-gmxanalysis`), box per frame, "save velocities" option; trajectory, energy and topology files now kept with the calculation. Done on its branch, waiting for its NerdEgg tests | [#877](https://github.com/FriendsofECCE/ECCE/issues/877) | 9.5.2 |
 | MO diagram of a complex from its fragment calculations: levels with Mulliken symbols, lines from the fragment-orbital shares, coverage shown; metal fragment in its state in the complex by default. Its own research-style look, separate from the Builder's teaching diagram | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162) | 9.5.2 |
@@ -72,7 +73,6 @@
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 1 | Orbitals of the selected scan step for Gaussian 16 (as for ECCE-QM) | [#549](https://github.com/FriendsofECCE/ECCE/issues/549) | 9.5.x |
 | 2 | ECCE-QM: CIS/TD-DFT, then range-separated hybrids, then the DFT/open-shell/solvent analytic Hessian | [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563), [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
 | 3 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
 | 4 | One job monitor per compute machine; ssh key setup in Register Machines | [#632](https://github.com/FriendsofECCE/ECCE/issues/632), [#245](https://github.com/FriendsofECCE/ECCE/issues/245) | 9.5.x |
