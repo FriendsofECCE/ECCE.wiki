@@ -1,4 +1,4 @@
-*Last updated: 2026-11-10 09:12 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-11-10 09:18 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -22,6 +22,7 @@ Checks that need a person: does it look right and work by hand. The rest of this
 | Reaction overview chart | Examples > Workflows > SN2: select all calculations (click the first, Shift+click the last), right-click > Compare Energies..., Reaction overview.... Make the window smaller than its content. | The energy-profile chart and the 'Energy profile of' list have a usable height; the result text scrolls and can be selected and copied (Ctrl+C). | [#899](https://github.com/FriendsofECCE/ECCE/issues/899) | dev-7e06f6896 |
 | Surface switch | Open a calculation with orbitals in the Viewer, Properties > Densities (3-D surfaces): show **ELF**, then switch the kind to **MOs** without computing an orbital. | The ELF surface disappears at once; the viewer shows no surface until an MO is computed. | [#907](https://github.com/FriendsofECCE/ECCE/issues/907) | dev-7e06f6896 |
 | Density of States panel | Open an ORCA calculation in the Viewer, Properties > Orbitals > Density of States. Type atoms in A, click **Use selection** under B after selecting atoms in the viewer. | A progress bar appears if it takes more than a moment; the **Use selection** buttons sit under their fields; no 'atom in both A and B' note unless an atom really is in both. | [#934](https://github.com/FriendsofECCE/ECCE/issues/934) | dev-7e06f6896 |
+| Workflow step states | A workflow with an ECCE-QM Opt step (run it to Complete), then on it New step > CREST Conformer search (ECCE puts an xTB Opt step in between). Tick 'Run the remaining steps automatically'. | The xTB step becomes Ready by itself when the Opt step is Complete; CREST stays Created until xTB has finished, then becomes Ready; the automatic run does not stop at the xTB step. | [#926](https://github.com/FriendsofECCE/ECCE/issues/926) | 4af84bf4d |
 
 ## Linux, on main
 
