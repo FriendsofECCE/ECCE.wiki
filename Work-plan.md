@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-10 08:51 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-10 08:53 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.12), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -14,7 +14,7 @@
 | H₂ potential curve: the basic curve in General Chemistry, "why RHF fails" (RHF, UHF, CCSD) in Computational; Morse fit in the scan panel and `ecce-morse`. H₂ examples rerun with MOs; stored copies to be regenerated (in 9.4.11 already) | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.2 |
 | Workflow examples: CREST solvation shell (urea + 10 waters), protonation sites (4-aminopyridine), and a Na⁺(H₂O)₆ chain (CREST conformers → coordination patterns → ORCA) that replaces the old Na_hydration example; computed on radium, round 4 next | [#841](https://github.com/FriendsofECCE/ECCE/issues/841) | examples |
 | Reactions picked instead of typed in the Reaction overview and Compare Energies (design agreed); testing on NerdEgg | [#900](https://github.com/FriendsofECCE/ECCE/issues/900) | 9.5.2 |
-| Density of States panel, stage 2 (next, after the current tests): click a peak to list and show its orbitals; open-shell alpha/beta curves; coefficient norm check with a warning; Gaussian/Lorentzian, sticks, HOMO marker, population scheme shown; checks against Multiwfn for d shells and open shell. Then a bond-order DOS for MOPAC and the MO diagram's fragments as default | [#171](https://github.com/FriendsofECCE/ECCE/issues/171) | 9.5.2 or 9.5.3 |
+| Density of States panel, stage 2 (next, after the current tests): click a peak to list and show its orbitals; open-shell alpha/beta curves; coefficient norm check with a warning; Gaussian/Lorentzian, sticks, HOMO marker, population scheme shown; checks against Multiwfn for d shells and open shell. Then a bond-order DOS for MOPAC and the MO diagram's fragments as default | [#171](https://github.com/FriendsofECCE/ECCE/issues/171) | 9.5.2 |
 
 ## Ready, not released (main, 9.5.2)
 
@@ -54,10 +54,10 @@
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 1 | General Chemistry examples: intermolecular interactions in the Density Map and Density Profile (water dimer, Na⁺·H₂O, NaCl, Ar₂; ORCA first, ECCE-QM after D3(BJ)) | [#724](https://github.com/FriendsofECCE/ECCE/issues/724) | examples |
-| 2 | results.h5: ECCE-QM writes it itself; Hessian and normal modes stored; orbital isosurfaces and the MO diagram read it; NWChem and CP2K converters; MOPAC Slater basis; scans and trajectories (energy and geometry per point) so examples can drop large outputs | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#883](https://github.com/FriendsofECCE/ECCE/issues/883) | 9.5.x |
-| 3 | Density Profile along a line: density integrated over each perpendicular plane (electrons per Å), optionally within a cylinder | [#749](https://github.com/FriendsofECCE/ECCE/issues/749) | 9.5.x |
-| 4 | Duplicate with Final Orbitals for MOPAC (.den) and CP2K (.wfn), then Quantum ESPRESSO (.save) | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) | 9.5.x |
+| 1 | General Chemistry examples: intermolecular interactions in the Density Map and Density Profile (water dimer, Na⁺·H₂O, NaCl, Ar₂; ORCA first, ECCE-QM after D3(BJ)) | [#724](https://github.com/FriendsofECCE/ECCE/issues/724) | 9.5.2 |
+| 2 | results.h5: ECCE-QM writes it itself; Hessian and normal modes stored; orbital isosurfaces and the MO diagram read it; NWChem and CP2K converters; MOPAC Slater basis; scans and trajectories (energy and geometry per point) so examples can drop large outputs | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#883](https://github.com/FriendsofECCE/ECCE/issues/883) | 9.5.2 |
+| 3 | Density Profile along a line: density integrated over each perpendicular plane (electrons per Å), optionally within a cylinder | [#749](https://github.com/FriendsofECCE/ECCE/issues/749) | 9.5.2 |
+| 4 | Duplicate with Final Orbitals for MOPAC (.den) and CP2K (.wfn), then Quantum ESPRESSO (.save) | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) | 9.5.2 |
 | 5 | ECCE-QM: D3(BJ) dispersion (started, paused for the two-agent limit) | [#453](https://github.com/FriendsofECCE/ECCE/issues/453) | 9.5.x |
 | 6 | ECCE-QM: CIS/TD-DFT, then range-separated hybrids, then the DFT/open-shell/solvent analytic Hessian | [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563), [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
 | 7 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
