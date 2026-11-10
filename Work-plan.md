@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-10 15:29 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-10 15:56 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.12), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -8,7 +8,7 @@
 
 | Item | Issues | Release |
 |---|---|---|
-| Gaussian 16 parser: IRC and optimisation traces one point out of step with their energies; gradient from an earlier table | [#947](https://github.com/FriendsofECCE/ECCE/issues/947) | 9.5.2 |
+| Quantum ESPRESSO: NiO input stops with 'conflicting values for icorr' | [#945](https://github.com/FriendsofECCE/ECCE/issues/945) | 9.5.2 |
 | GROMACS MD Analysis panel (RDF with coordination number, energy terms, RMSD, radius of gyration, density profile, H-bonds; `ecce-gmxanalysis`), box per frame, "save velocities" option; trajectory, energy and topology files now kept with the calculation. Done on its branch, waiting for its NerdEgg tests | [#877](https://github.com/FriendsofECCE/ECCE/issues/877) | 9.5.2 |
 | MO diagram of a complex from its fragment calculations: levels with Mulliken symbols, lines from the fragment-orbital shares, coverage shown; metal fragment in its state in the complex by default. Its own research-style look, separate from the Builder's teaching diagram | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162) | 9.5.2 |
 | H₂ potential curve: the basic curve in General Chemistry, "why RHF fails" (RHF, UHF, CCSD) in Computational; Morse fit in the scan panel and `ecce-morse`. H₂ examples rerun with MOs; stored copies to be regenerated (in 9.4.11 already) | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.2 |
@@ -19,7 +19,7 @@
 
 | Item | Issues |
 |---|---|
-| Gaussian 16 coordinates in traces labelled with the right unit, so G16 optimisations and IRCs reach results.h5 | [#946](https://github.com/FriendsofECCE/ECCE/issues/946) |
+| Gaussian 16: trace coordinates labelled with the right unit; the IRC includes the TS structure; optimisation traces line up with their energies; the gradient comes from the last forces table | [#946](https://github.com/FriendsofECCE/ECCE/issues/946), [#947](https://github.com/FriendsofECCE/ECCE/issues/947) |
 | The vibration, scan, IRC and geometry-trace views read results.h5, with the parsed properties as fallback | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#883](https://github.com/FriendsofECCE/ECCE/issues/883) |
 | ECCE-QM: D3(BJ) dispersion (tick box in Theory Details) for HF, PBE, B3LYP, PBE0, energies and gradients; agrees with ORCA's D3BJ to 1e-9 Eh | [#453](https://github.com/FriendsofECCE/ECCE/issues/453) |
 | results.h5 for every example regenerated; the check accepts an empty spin channel (H₂⁺, H atom); NWChem orbitals read at full precision from nwchem.movecs | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#943](https://github.com/FriendsofECCE/ECCE/issues/943), [#944](https://github.com/FriendsofECCE/ECCE/issues/944) |
@@ -74,7 +74,6 @@
 | 6 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.x |
 | 7 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
 | 8 | Perl job monitor to Python; MD plots in ECCE's plot panel; `ecce-mkdir` | [#868](https://github.com/FriendsofECCE/ECCE/issues/868), [#869](https://github.com/FriendsofECCE/ECCE/issues/869), [#870](https://github.com/FriendsofECCE/ECCE/issues/870) | 9.5.x |
-| 9 | Quantum ESPRESSO: NiO input stops with 'conflicting values for icorr' (functional vs pseudopotentials) | [#945](https://github.com/FriendsofECCE/ECCE/issues/945) | 9.5.x |
 
 ## Later in 9.5.x, by area (order within an area not settled)
 
