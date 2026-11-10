@@ -65,9 +65,6 @@ Checks that need a person: does it look right and work by hand. The rest of this
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
-| Scan playback speed | On caesium (9.4.10): open the Morse_potential relaxed scan, show the Relaxed Scan panel and press Play; also open a calculation's summary | Playback steps quickly with no "Building MO diagram" at each step; both H atoms in view; the summary's tool row has a Viewer button | [#838](https://github.com/FriendsofECCE/ECCE/issues/838), [#832](https://github.com/FriendsofECCE/ECCE/issues/832), [#826](https://github.com/FriendsofECCE/ECCE/issues/826) | 9.4.10 |
-| ORCA integration grid | New ORCA calculation, DFT; Theory Details: Integration Grid, choose DefGrid3; Save, then Final Edit (or Verify) | The input's '!' line has DEFGRID3 next to the functional; with Default there is none; closing and reopening the editor keeps DefGrid3 | [#644](https://github.com/FriendsofECCE/ECCE/issues/644) | 8024634a |
-| Hand-edited input kept | Any new calculation: Save; Final Edit, change a line of the input and save it there; then change a setting in the editor and Save | A question 'The input file was changed by hand' with Keep my input (highlighted, Return chooses it), Regenerate and Cancel; Keep leaves your edited line in the input (Final Edit shows it); Regenerate replaces it | [#622](https://github.com/FriendsofECCE/ECCE/issues/622) | e7cdbcf3 |
 
 ## macOS
 
