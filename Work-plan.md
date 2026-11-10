@@ -75,9 +75,9 @@
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 1 || Example update drops the CREST calculation from the aminopyridine workflow (blocks a hand check) | [#954](https://github.com/FriendsofECCE/ECCE/issues/954) | 9.5.2 |
-| 2 || Machine-learned potential (MACE), stage 2: Vibration and MD run types, a workflow step into CP2K/Quantum ESPRESSO, GPU queue | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
-| 3 || Docking with AutoDock Vina: Vina as a code (receptor from PDB, ligand from the Builder, search box in the viewer), then a Docking panel with ranked poses | [#455](https://github.com/FriendsofECCE/ECCE/issues/455) | 9.5.x |
+| 1 | Example update drops the CREST calculation from the aminopyridine workflow (blocks a hand check) | [#954](https://github.com/FriendsofECCE/ECCE/issues/954) | 9.5.2 |
+| 2 | Machine-learned potential (MACE), stage 2: Vibration and MD run types, a workflow step into CP2K/Quantum ESPRESSO, GPU queue | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
+| 3 | Docking with AutoDock Vina: Vina as a code (receptor from PDB, ligand from the Builder, search box in the viewer), then a Docking panel with ranked poses | [#455](https://github.com/FriendsofECCE/ECCE/issues/455) | 9.5.x |
 | 4 | ECCE-QM: the analytic Hessian for DFT, open-shell and solvent first, then CIS/TD-DFT, then range-separated hybrids | [#394](https://github.com/FriendsofECCE/ECCE/issues/394), [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563) | 9.5.x |
 | 5 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
 | 6 | One job monitor per compute machine; ssh key setup in Register Machines | [#632](https://github.com/FriendsofECCE/ECCE/issues/632), [#245](https://github.com/FriendsofECCE/ECCE/issues/245) | 9.5.x |
