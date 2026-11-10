@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-10 13:51 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-10 14:54 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.12), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -8,7 +8,7 @@
 
 | Item | Issues | Release |
 |---|---|---|
-| results.h5 stage B: orbital isosurfaces, vibrations, geometry trace, scan and IRC panels read the file (properties as fallback) | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#883](https://github.com/FriendsofECCE/ECCE/issues/883) | 9.5.2 |
+| General Chemistry intermolecular examples redone in ECCE-QM with D3(BJ) | [#724](https://github.com/FriendsofECCE/ECCE/issues/724) | 9.5.2 |
 | GROMACS MD Analysis panel (RDF with coordination number, energy terms, RMSD, radius of gyration, density profile, H-bonds; `ecce-gmxanalysis`), box per frame, "save velocities" option; trajectory, energy and topology files now kept with the calculation. Done on its branch, waiting for its NerdEgg tests | [#877](https://github.com/FriendsofECCE/ECCE/issues/877) | 9.5.2 |
 | MO diagram of a complex from its fragment calculations: levels with Mulliken symbols, lines from the fragment-orbital shares, coverage shown; metal fragment in its state in the complex by default. Its own research-style look, separate from the Builder's teaching diagram | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162) | 9.5.2 |
 | H₂ potential curve: the basic curve in General Chemistry, "why RHF fails" (RHF, UHF, CCSD) in Computational; Morse fit in the scan panel and `ecce-morse`. H₂ examples rerun with MOs; stored copies to be regenerated (in 9.4.11 already) | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.2 |
@@ -19,6 +19,7 @@
 
 | Item | Issues |
 |---|---|
+| The vibration, scan, IRC and geometry-trace views read results.h5, with the parsed properties as fallback | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#883](https://github.com/FriendsofECCE/ECCE/issues/883) |
 | ECCE-QM: D3(BJ) dispersion (tick box in Theory Details) for HF, PBE, B3LYP, PBE0, energies and gradients; agrees with ORCA's D3BJ to 1e-9 Eh | [#453](https://github.com/FriendsofECCE/ECCE/issues/453) |
 | results.h5 for every example regenerated; the check accepts an empty spin channel (H₂⁺, H atom); NWChem orbitals read at full precision from nwchem.movecs | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#943](https://github.com/FriendsofECCE/ECCE/issues/943), [#944](https://github.com/FriendsofECCE/ECCE/issues/944) |
 | ORCA with a basis given by name (cc-pVXZ): ECCE now uses ORCA's segmented contraction, read from the output, so the density views, MO composition and isosurfaces of these calculations are right (stored calculations: Re-Parse Outputs); H₂ scan examples regenerated with per-point orbitals | [#942](https://github.com/FriendsofECCE/ECCE/issues/942), [#549](https://github.com/FriendsofECCE/ECCE/issues/549) |
@@ -64,7 +65,7 @@
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 1 | General Chemistry intermolecular examples redone in ECCE-QM with D3(BJ) | [#724](https://github.com/FriendsofECCE/ECCE/issues/724) | 9.5.x |
+| 1 | Gaussian 16 traces labelled 'Hartree' instead of Ångström, so they miss results.h5 | [#946](https://github.com/FriendsofECCE/ECCE/issues/946) | 9.5.x |
 | 2 | Orbitals of the selected scan step for Gaussian 16 (as for ECCE-QM); slow Calculation Editor Save on Windows | [#549](https://github.com/FriendsofECCE/ECCE/issues/549), [#940](https://github.com/FriendsofECCE/ECCE/issues/940) | 9.5.x |
 | 3 | ECCE-QM: CIS/TD-DFT, then range-separated hybrids, then the DFT/open-shell/solvent analytic Hessian | [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563), [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
 | 4 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
