@@ -54,15 +54,16 @@
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 1 | ECCE-QM: D3(BJ) dispersion (started, paused for the two-agent limit) | [#453](https://github.com/FriendsofECCE/ECCE/issues/453) | 9.5.x |
-| 2 | Duplicate with Final Orbitals for MOPAC, CP2K, QE; results.h5 for the remaining codes | [#407](https://github.com/FriendsofECCE/ECCE/issues/407), [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
-| 3 | ECCE-QM: CIS/TD-DFT, then range-separated hybrids, then the DFT/open-shell/solvent analytic Hessian | [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563), [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
-| 4 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
-| 5 | One job monitor per compute machine; ssh key setup in Register Machines | [#632](https://github.com/FriendsofECCE/ECCE/issues/632), [#245](https://github.com/FriendsofECCE/ECCE/issues/245) | 9.5.x |
-| 6 | Workflow canvas editor; battery electrodes with Quantum ESPRESSO (DFT+U, moments, voltages) | [#763](https://github.com/FriendsofECCE/ECCE/issues/763), [#181](https://github.com/FriendsofECCE/ECCE/issues/181) | 9.5.x |
-| 7 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.x |
-| 8 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
-| 9 | Perl job monitor to Python; MD plots in ECCE's plot panel; `ecce-mkdir` | [#868](https://github.com/FriendsofECCE/ECCE/issues/868), [#869](https://github.com/FriendsofECCE/ECCE/issues/869), [#870](https://github.com/FriendsofECCE/ECCE/issues/870) | 9.5.x |
+| | Duplicate with Final Orbitals for MOPAC (.den) and CP2K (.wfn), then Quantum ESPRESSO (.save) | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) | 9.5.x |
+| | results.h5: ECCE-QM writes it itself; Hessian and normal modes stored; orbital isosurfaces and the MO diagram read it; NWChem and CP2K converters; MOPAC Slater basis | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
+| 3 | ECCE-QM: D3(BJ) dispersion (started, paused for the two-agent limit) | [#453](https://github.com/FriendsofECCE/ECCE/issues/453) | 9.5.x |
+| 4 | ECCE-QM: CIS/TD-DFT, then range-separated hybrids, then the DFT/open-shell/solvent analytic Hessian | [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563), [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
+| 5 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
+| 6 | One job monitor per compute machine; ssh key setup in Register Machines | [#632](https://github.com/FriendsofECCE/ECCE/issues/632), [#245](https://github.com/FriendsofECCE/ECCE/issues/245) | 9.5.x |
+| 7 | Workflow canvas editor; battery electrodes with Quantum ESPRESSO (DFT+U, moments, voltages) | [#763](https://github.com/FriendsofECCE/ECCE/issues/763), [#181](https://github.com/FriendsofECCE/ECCE/issues/181) | 9.5.x |
+| 8 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.x |
+| 9 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
+| 10 | Perl job monitor to Python; MD plots in ECCE's plot panel; `ecce-mkdir` | [#868](https://github.com/FriendsofECCE/ECCE/issues/868), [#869](https://github.com/FriendsofECCE/ECCE/issues/869), [#870](https://github.com/FriendsofECCE/ECCE/issues/870) | 9.5.x |
 
 ## Later in 9.5.x, by area (order within an area not settled)
 
