@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-10 10:52 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-10 11:29 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.12), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -8,8 +8,7 @@
 
 | Item | Issues | Release |
 |---|---|---|
-| Orbitals of the selected scan step for ORCA (as for ECCE-QM) | [#549](https://github.com/FriendsofECCE/ECCE/issues/549) | 9.5.2 |
-| Test examples for the hand checks: Compare Forces pair, a CREST run the topology check empties, a folder with xTB, CREST and MLP calculations | [#915](https://github.com/FriendsofECCE/ECCE/issues/915) | 9.5.2 |
+| H₂ scan examples regenerated with per-point orbitals; their results.h5 check (orbitals paired with the wrong geometry) | [#942](https://github.com/FriendsofECCE/ECCE/issues/942), [#549](https://github.com/FriendsofECCE/ECCE/issues/549) | 9.5.2 |
 | results.h5 stage A: Hessian, frequencies and normal modes; scans, optimisation paths and trajectories per point; ECCE-QM writes the file itself | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#883](https://github.com/FriendsofECCE/ECCE/issues/883) | 9.5.2 |
 | Three tests failing on main (workflow protonation, workflow auto-run, a help page) | [#941](https://github.com/FriendsofECCE/ECCE/issues/941) | 9.5.2 |
 | GROMACS MD Analysis panel (RDF with coordination number, energy terms, RMSD, radius of gyration, density profile, H-bonds; `ecce-gmxanalysis`), box per frame, "save velocities" option; trajectory, energy and topology files now kept with the calculation. Done on its branch, waiting for its NerdEgg tests | [#877](https://github.com/FriendsofECCE/ECCE/issues/877) | 9.5.2 |
@@ -22,6 +21,8 @@
 
 | Item | Issues |
 |---|---|
+| ORCA relaxed scans keep every point's orbitals: MOs, MO Diagram, Density Map and Density Profile follow the selected scan point | [#549](https://github.com/FriendsofECCE/ECCE/issues/549) |
+| Test examples for hand checks (Compare Forces pair, a CREST run the topology check empties, code icons); the CREST topology warning also for imported calculations; CREST pre-launch check fixed; help-page check fixed | [#915](https://github.com/FriendsofECCE/ECCE/issues/915), [#831](https://github.com/FriendsofECCE/ECCE/issues/831), [#941](https://github.com/FriendsofECCE/ECCE/issues/941) |
 | Density Profile along a line: electrons per length (the density integrated over each perpendicular plane), optionally within a cylinder about the line; a π orbital, zero on the axis, shows its charge | [#749](https://github.com/FriendsofECCE/ECCE/issues/749) |
 | Duplicate with Final Orbitals for MOPAC and CP2K (Quantum ESPRESSO later) | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) |
 | General Chemistry examples: Intermolecular interactions (water dimer and monomer, Na⁺·H₂O, NaCl ion pair, HCl, Ar₂; ORCA), seen with the Density Profile and Density Map. The ECCE-QM version follows D3(BJ) | [#724](https://github.com/FriendsofECCE/ECCE/issues/724) |
