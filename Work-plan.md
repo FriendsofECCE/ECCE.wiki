@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-10 11:35 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-10 12:09 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.12), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -8,7 +8,7 @@
 
 | Item | Issues | Release |
 |---|---|---|
-| ORCA calculations with a basis given by name (cc-pVXZ): ORCA uses its own segmented contraction, ECCE stored the general one, so the density views of these calculations were wrong; then the H₂ scan examples regenerated | [#942](https://github.com/FriendsofECCE/ECCE/issues/942) | 9.5.2 |
+| Example sets: stored copies regenerated for the new results.h5 contents; isosurface and aug-cc-pVDZ checks of the ORCA basis fix | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#942](https://github.com/FriendsofECCE/ECCE/issues/942) | 9.5.2 |
 | Three tests failing on main (workflow protonation, workflow auto-run, a help page) | [#941](https://github.com/FriendsofECCE/ECCE/issues/941) | 9.5.2 |
 | GROMACS MD Analysis panel (RDF with coordination number, energy terms, RMSD, radius of gyration, density profile, H-bonds; `ecce-gmxanalysis`), box per frame, "save velocities" option; trajectory, energy and topology files now kept with the calculation. Done on its branch, waiting for its NerdEgg tests | [#877](https://github.com/FriendsofECCE/ECCE/issues/877) | 9.5.2 |
 | MO diagram of a complex from its fragment calculations: levels with Mulliken symbols, lines from the fragment-orbital shares, coverage shown; metal fragment in its state in the complex by default. Its own research-style look, separate from the Builder's teaching diagram | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162) | 9.5.2 |
@@ -20,6 +20,7 @@
 
 | Item | Issues |
 |---|---|
+| ORCA with a basis given by name (cc-pVXZ): ECCE now uses ORCA's segmented contraction, read from the output, so the density views, MO composition and isosurfaces of these calculations are right (stored calculations: Re-Parse Outputs); H₂ scan examples regenerated with per-point orbitals | [#942](https://github.com/FriendsofECCE/ECCE/issues/942), [#549](https://github.com/FriendsofECCE/ECCE/issues/549) |
 | results.h5 holds vibrations (frequencies, IR, Raman, modes) and every point of scans, optimisations, IRC and MD runs; ECCE-QM writes its own file at full precision | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#883](https://github.com/FriendsofECCE/ECCE/issues/883) |
 | ORCA relaxed scans keep every point's orbitals: MOs, MO Diagram, Density Map and Density Profile follow the selected scan point | [#549](https://github.com/FriendsofECCE/ECCE/issues/549) |
 | Test examples for hand checks (Compare Forces pair, a CREST run the topology check empties, code icons); the CREST topology warning also for imported calculations; CREST pre-launch check fixed; help-page check fixed | [#915](https://github.com/FriendsofECCE/ECCE/issues/915), [#831](https://github.com/FriendsofECCE/ECCE/issues/831), [#941](https://github.com/FriendsofECCE/ECCE/issues/941) |
