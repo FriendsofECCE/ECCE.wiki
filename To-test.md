@@ -1,4 +1,4 @@
-*Last updated: 2026-11-09 22:40 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-11-10 09:12 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -38,7 +38,6 @@ Checks that need a person: does it look right and work by hand. The rest of this
 | Rate box and [ts] in the Reaction overview | 1. Organizer: **File > Open Example Calculations...**, Example set **Workflows**, OK; open the workflow **SN2_Cl-_and_CH3Br** and scroll to the **Rate** box.<br>2. Type 310 in **T / K**, press Enter; then **Details...**.<br>3. Close the workflow. Click the folder **SN2_Cl-_and_CH3Br**, in the table click **sn2_reactant**, Ctrl-click **sn2_product**, **Tools > Energy Calculator...**, **Reaction overview...**.<br>4. Change the line to `sn2_reactant -> [sn2_qst3] -> sn2_product`, press **Update**. | 1: the box shows ΔG‡ about 28 kJ/mol, k TST, Wigner and Eckart κ and k, reverse k and K_eq.<br>2: the values change with T; Details lists 250–400 K with Arrhenius and Eyring fits.<br>4: the chart has the ΔE‡/ΔG‡ levels and the text lists the same k as the Rate box. | [#872](https://github.com/FriendsofECCE/ECCE/issues/872) | next deb (with [#899](https://github.com/FriendsofECCE/ECCE/issues/899)) |
 | Terminate leaves nothing running | A running local calculation (e.g. a CREST or ORCA job on this machine): select it, Run Mgmt > Terminate; also `ecce-terminate <calculation>` in a terminal on another one | The message ends "no process left in the run directory on <host>"; `ps -u $USER` shows no program from that run directory; on a cluster the message says the job ran on its compute node and was not checked | [#855](https://github.com/FriendsofECCE/ECCE/issues/855) | 5998e16ba |
 | Continue from last geometry | A running optimisation (local is fine): in a terminal `ecce-rerun --last-geometry cores=2 <calculation>` | The running job is terminated; a copy appears whose annotation begins "continued from ... (last geometry)", starting from the last stored geometry with 2 cores | [#837](https://github.com/FriendsofECCE/ECCE/issues/837) | 355b7cdc9 |
-| Density difference | File > Open Example Calculations..., Test: Density difference: open water_dimer, Orbitals > Density Map, Difference..., pick water_A and water_B; then Density Profile | The map shows Δρ filled on a blue/red scale centred on zero with its range; the profile one signed curve; fragments that do not match the complex's atoms are refused with a message | [#726](https://github.com/FriendsofECCE/ECCE/issues/726) | dev-c2e64287a |
 | 1 M standard state and log K | File > Open Example Calculations..., Test: Reaction overview; Tools > Energy Calculator: side A butadiene + ethylene, side B cyclohexene; tick "1 M standard state (solution)" | Under the table: "1 M standard state: Δn = -1, RT ln(24.47) per species, -7.93 kJ/mol added to ΔG"; the G row's B − A drops by 7.93 kJ/mol, E, E + ZPE and H do not change; the log K line follows ΔG | [#835](https://github.com/FriendsofECCE/ECCE/issues/835) | dev-c2e64287a |
 | ORCA RI choice | New ORCA calculation, DFT B3LYP; Theory Details: RI approximation, choose RIJONX, then None, then RIJCOSX; Final Edit after each Save | The '!' line has RIJONX def2/J, then no RI keyword, then RIJCOSX def2/J; the Auxiliary Basis list is greyed out with None; an ORCA calculation saved in 9.5.0 with Use RIJCOSX ticked opens with RIJCOSX | [#834](https://github.com/FriendsofECCE/ECCE/issues/834) | e5cf9080f |
 | GROMACS launch messages | Any GROMACS study (e.g. File > Open Example Calculations, General Chemistry, an MD study): duplicate its Dynamics task and open the copy in the Calculation Editor. GROMACS Dynamics: Dynamics tab, constant pressure on, pressure relaxation time 0.5 ps; Run settings, barostat interval 100; time step 2 fs (the default). Launch | The launch check stops on grompp's warning; the message says 'Dynamics tab, pressure relaxation time (tau-p)' and 'Run settings, barostat interval (nstpcouple)' instead of bare .mdp keys, and suggests a larger relaxation time | [#527](https://github.com/FriendsofECCE/ECCE/issues/527) | 169c1982 |
@@ -63,8 +62,7 @@ Checks that need a person: does it look right and work by hand. The rest of this
 
 ## Windows
 
-| Check | How to test | What to look for | Issue | In build |
-|---|---|---|---|---|
+None waiting (scan playback, ORCA integration grid and hand-edited input checked on 9.4.12, 2026-11-10).
 
 ## macOS
 
