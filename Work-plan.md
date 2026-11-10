@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-10 09:33 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-10 10:01 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.12), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -8,7 +8,8 @@
 
 | Item | Issues | Release |
 |---|---|---|
-| General Chemistry examples: intermolecular interactions (water dimer, Na⁺·H₂O, NaCl, Ar₂; ORCA) | [#724](https://github.com/FriendsofECCE/ECCE/issues/724) | 9.5.2 |
+| results.h5 stage A: Hessian, frequencies and normal modes; scans, optimisation paths and trajectories per point; ECCE-QM writes the file itself | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#883](https://github.com/FriendsofECCE/ECCE/issues/883) | 9.5.2 |
+| Duplicate with Final Orbitals for MOPAC and CP2K | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) | 9.5.2 |
 | Three tests failing on main (workflow protonation, workflow auto-run, a help page) | [#941](https://github.com/FriendsofECCE/ECCE/issues/941) | 9.5.2 |
 | GROMACS MD Analysis panel (RDF with coordination number, energy terms, RMSD, radius of gyration, density profile, H-bonds; `ecce-gmxanalysis`), box per frame, "save velocities" option; trajectory, energy and topology files now kept with the calculation. Done on its branch, waiting for its NerdEgg tests | [#877](https://github.com/FriendsofECCE/ECCE/issues/877) | 9.5.2 |
 | MO diagram of a complex from its fragment calculations: levels with Mulliken symbols, lines from the fragment-orbital shares, coverage shown; metal fragment in its state in the complex by default. Its own research-style look, separate from the Builder's teaching diagram | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162) | 9.5.2 |
@@ -20,6 +21,7 @@
 
 | Item | Issues |
 |---|---|
+| General Chemistry examples: Intermolecular interactions (water dimer and monomer, Na⁺·H₂O, NaCl ion pair, HCl, Ar₂; ORCA), seen with the Density Profile and Density Map. The ECCE-QM version follows D3(BJ) | [#724](https://github.com/FriendsofECCE/ECCE/issues/724) |
 | Density of States panel: click a peak to list its orbitals and draw one; Gaussian or Lorentzian line shape; the coefficient check names the worst orbital and warns below the refusal level; open-shell curves checked; independent check with d functions and open shell | [#171](https://github.com/FriendsofECCE/ECCE/issues/171) |
 | Folders with many calculations open about 3.5× faster (200 calculations 2.1 s → 0.6 s); workflow step states (the xTB step before CREST becomes Ready by itself, hand-made steps through the editor); MOPAC COSMO solvent | [#928](https://github.com/FriendsofECCE/ECCE/issues/928), [#926](https://github.com/FriendsofECCE/ECCE/issues/926), [#821](https://github.com/FriendsofECCE/ECCE/issues/821) |
 | Organizer: Shift+click after an auto-refresh extends from the clicked calculation, and a Ctrl+click deselection survives the refresh; calculations can be copied out of a workflow (pasting into one is refused with a message); Back to Table closes the workflow view; Move to... in crowded folders; temporary job folders removed after use; a reload during a progress dialog no longer crashes (Windows) | [#925](https://github.com/FriendsofECCE/ECCE/issues/925), [#939](https://github.com/FriendsofECCE/ECCE/issues/939), [#935](https://github.com/FriendsofECCE/ECCE/issues/935), [#931](https://github.com/FriendsofECCE/ECCE/issues/931), [#929](https://github.com/FriendsofECCE/ECCE/issues/929), [#924](https://github.com/FriendsofECCE/ECCE/issues/924), [#932](https://github.com/FriendsofECCE/ECCE/issues/932) |
@@ -56,9 +58,9 @@
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 1 | results.h5: ECCE-QM writes it itself; Hessian and normal modes stored; orbital isosurfaces and the MO diagram read it; NWChem and CP2K converters; MOPAC Slater basis; scans and trajectories (energy and geometry per point) so examples can drop large outputs | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#883](https://github.com/FriendsofECCE/ECCE/issues/883) | 9.5.2 |
+| 1 | results.h5 stages B and C: orbital isosurfaces and the MO diagram read it; NWChem and CP2K converters; MOPAC Slater basis; scans and trajectories (energy and geometry per point) so examples can drop large outputs | [#690](https://github.com/FriendsofECCE/ECCE/issues/690), [#883](https://github.com/FriendsofECCE/ECCE/issues/883) | 9.5.2 |
 | 2 | Density Profile along a line: density integrated over each perpendicular plane (electrons per Å), optionally within a cylinder | [#749](https://github.com/FriendsofECCE/ECCE/issues/749) | 9.5.2 |
-| 3 | Duplicate with Final Orbitals for MOPAC (.den) and CP2K (.wfn), then Quantum ESPRESSO (.save) | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) | 9.5.2 |
+| 3 | Duplicate with Final Orbitals for Quantum ESPRESSO (.save) | [#407](https://github.com/FriendsofECCE/ECCE/issues/407) | 9.5.x |
 | 4 | Orbitals of the selected scan step for ORCA and Gaussian 16 (as for ECCE-QM); slow Calculation Editor Save on Windows | [#549](https://github.com/FriendsofECCE/ECCE/issues/549), [#940](https://github.com/FriendsofECCE/ECCE/issues/940) | 9.5.x |
 | 5 | ECCE-QM: D3(BJ) dispersion (started, paused for the two-agent limit) | [#453](https://github.com/FriendsofECCE/ECCE/issues/453) | 9.5.x |
 | 6 | ECCE-QM: CIS/TD-DFT, then range-separated hybrids, then the DFT/open-shell/solvent analytic Hessian | [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563), [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
