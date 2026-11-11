@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-11 07:26 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-11 08:19 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.12), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -14,7 +14,7 @@
 | Example workflows: a lost step is reported and topped up at start (done on its branch) | [#954](https://github.com/FriendsofECCE/ECCE/issues/954) | 9.5.2 |
 | MACE stage 2 done on branches (2A Set up, Vibration; 2B ECCE's own optimiser, cell relaxation and MD in place of ASE; 2C site screening with a Sites table), not merged | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
 | Docking with AutoDock Vina: done on branches, not merged (ECCE's own input preparation, Vina as a code, box picked and drawn in the viewer, Poses panel, pocket view; 1IEP imatinib redocked to 0.93 Å from the editor) | [#455](https://github.com/FriendsofECCE/ECCE/issues/455) | 9.5.x |
-| ECCE-QM analytic Hessian: closed-shell DFT (LDA, GGA, global hybrids) with IR intensities done on its branch (24 test cases within 1e-4 Eh/bohr² and 0.1 cm⁻¹; benzene B3LYP frequencies 3× faster); now open-shell (UHF, UKS) | [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
+| ECCE-QM analytic Hessian: closed-shell DFT (LDA, GGA, global hybrids) with IR intensities done on its branch (24 test cases within 1e-4 Eh/bohr² and 0.1 cm⁻¹; benzene B3LYP frequencies 3× faster); open-shell (UHF, UKS; 40 cases within 1e-4 Eh/bohr² and 0.12 cm⁻¹) and DFT transition-state searches done on branches; now CPCM solvent | [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
 | Orbitals of the selected scan step for Gaussian 16: done on its branch (per-point orbitals for scans; IRC still to do) | [#549](https://github.com/FriendsofECCE/ECCE/issues/549) | 9.5.x |
 | Builder spin control squeezed to nothing at 1366x768: done on its branch, in the test deb | [#839](https://github.com/FriendsofECCE/ECCE/issues/839) | 9.5.2 |
 | Slow Calculation Editor Save: done on its branch (21 processes per Save down to 5 on Linux); a Windows build is running on CI, then a timing on Windows | [#940](https://github.com/FriendsofECCE/ECCE/issues/940) | 9.5.x |
