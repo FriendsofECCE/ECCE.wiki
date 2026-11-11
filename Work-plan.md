@@ -14,6 +14,7 @@
 | Example workflows: a lost step is reported and topped up at start (done on its branch) | [#954](https://github.com/FriendsofECCE/ECCE/issues/954) | 9.5.2 |
 | MACE stage 2 done on branches (2A Set up, Vibration; 2B ECCE's own optimiser, cell relaxation and MD in place of ASE; 2C site screening with a Sites table), not merged | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
 | Docking with AutoDock Vina: done on branches, not merged (ECCE's own input preparation, Vina as a code, box picked and drawn in the viewer, Poses panel, pocket view; 1IEP imatinib redocked to 0.93 Å from the editor) | [#455](https://github.com/FriendsofECCE/ECCE/issues/455) | 9.5.x |
+| ECCE-QM analytic Hessian for closed-shell DFT (LDA, GGA, global hybrids) with IR intensities | [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
 | Orbitals of the selected scan step for Gaussian 16: done on its branch (per-point orbitals for scans; IRC still to do) | [#549](https://github.com/FriendsofECCE/ECCE/issues/549) | 9.5.x |
 | Builder spin control squeezed to nothing at 1366x768: done on its branch, in the test deb | [#839](https://github.com/FriendsofECCE/ECCE/issues/839) | 9.5.2 |
 | Slow Calculation Editor Save: done on its branch (21 processes per Save down to 5 on Linux); a Windows build is running on CI, then a timing on Windows | [#940](https://github.com/FriendsofECCE/ECCE/issues/940) | 9.5.x |
@@ -78,7 +79,7 @@
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 1 | ECCE-QM: the analytic Hessian for DFT, open-shell and solvent first, then CIS/TD-DFT, then range-separated hybrids | [#394](https://github.com/FriendsofECCE/ECCE/issues/394), [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563) | 9.5.x |
+| 1 | ECCE-QM after the closed-shell DFT Hessian: open-shell and solvent Hessian, then CIS/TD-DFT, then range-separated hybrids | [#394](https://github.com/FriendsofECCE/ECCE/issues/394), [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563) | 9.5.x |
 | 2 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
 | 3 | One job monitor per compute machine; ssh key setup in Register Machines | [#632](https://github.com/FriendsofECCE/ECCE/issues/632), [#245](https://github.com/FriendsofECCE/ECCE/issues/245) | 9.5.x |
 | 4 | Workflow canvas editor; battery electrodes with Quantum ESPRESSO (DFT+U, moments, voltages) | [#763](https://github.com/FriendsofECCE/ECCE/issues/763), [#181](https://github.com/FriendsofECCE/ECCE/issues/181) | 9.5.x |
