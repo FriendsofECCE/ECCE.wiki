@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-11 09:16 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-11 14:05 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.12), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -93,6 +93,7 @@
 
 | Area | Items | Issues |
 |---|---|---|
+| Structures | Find and download structures (PDB, COD, ICSD and CSD with the user's own login) from the Organizer and Builder, and as a command | [#959](https://github.com/FriendsofECCE/ECCE/issues/959) |
 | Periodic codes | DOS/PDOS with Fermi level and gap; CP2K cell optimisation, MD, k-points; CP2K HFX memory; QE bands and phonons | [#704](https://github.com/FriendsofECCE/ECCE/issues/704), [#412](https://github.com/FriendsofECCE/ECCE/issues/412), [#739](https://github.com/FriendsofECCE/ECCE/issues/739), [#153](https://github.com/FriendsofECCE/ECCE/issues/153) |
 | Molecular dynamics | RDFs, RMSD/RMSF, hydrogen bonds; umbrella sampling with WHAM; MD chains through Slurm dependencies | [#483](https://github.com/FriendsofECCE/ECCE/issues/483), [#822](https://github.com/FriendsofECCE/ECCE/issues/822), [#762](https://github.com/FriendsofECCE/ECCE/issues/762), [#740](https://github.com/FriendsofECCE/ECCE/issues/740), [#737](https://github.com/FriendsofECCE/ECCE/issues/737) |
 | Quantum chemistry | Rigid scans; ORCA relativistic Hamiltonians and EPR; IRC orbitals and playback | [#818](https://github.com/FriendsofECCE/ECCE/issues/818), [#820](https://github.com/FriendsofECCE/ECCE/issues/820), [#751](https://github.com/FriendsofECCE/ECCE/issues/751), [#757](https://github.com/FriendsofECCE/ECCE/issues/757) |
