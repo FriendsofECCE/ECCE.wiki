@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-11 01:44 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-11 04:40 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.12](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.12), 2026-11-08) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -12,7 +12,8 @@
 | Workflow fixes on a branch: no crash without a theory, table and boxes select as in a project (and feed Energy Calculator), CREST goes Ready after xTB, no Back to Table button | [#950](https://github.com/FriendsofECCE/ECCE/issues/950), [#951](https://github.com/FriendsofECCE/ECCE/issues/951), [#926](https://github.com/FriendsofECCE/ECCE/issues/926), [#931](https://github.com/FriendsofECCE/ECCE/issues/931) | 9.5.2 |
 | Auto-run: ticking only arms it, opening a workflow launches nothing, the run button starts it; no editor opens by itself (done on its branch; in the test deb being built) | [#926](https://github.com/FriendsofECCE/ECCE/issues/926) | 9.5.2 |
 | Example workflows: a lost step is reported and topped up at start (done on its branch) | [#954](https://github.com/FriendsofECCE/ECCE/issues/954) | 9.5.2 |
-| MACE stage 2A done on its branch (one-step Set up, 'MLP (MACE)', screening note and charge/spin warning, Vibration). Stage 2B: ECCE's own optimiser, cell relaxation and MD in place of ASE; CPU/GPU choice in Set up; Set up over ssh | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
+| MACE stage 2 done on branches (2A Set up, Vibration; 2B ECCE's own optimiser, cell relaxation and MD in place of ASE; 2C site screening with a Sites table), not merged | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
+| Docking with AutoDock Vina, stage 1: ECCE's own input preparation (no Open Babel), Vina as a code, poses in the ensemble panel | [#455](https://github.com/FriendsofECCE/ECCE/issues/455) | 9.5.x |
 | Orbitals of the selected scan step for Gaussian 16: done on its branch (per-point orbitals for scans; IRC still to do) | [#549](https://github.com/FriendsofECCE/ECCE/issues/549) | 9.5.x |
 | Builder spin control squeezed to nothing at 1366x768: done on its branch, in the test deb | [#839](https://github.com/FriendsofECCE/ECCE/issues/839) | 9.5.2 |
 | Slow Calculation Editor Save: done on its branch (21 processes per Save down to 5 on Linux); a Windows build is running on CI, then a timing on Windows | [#940](https://github.com/FriendsofECCE/ECCE/issues/940) | 9.5.x |
@@ -77,15 +78,13 @@
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 1 | Machine-learned potential (MACE), stage 2: ECCE's own optimiser, cell relaxation and MD instead of ASE; one-step Set up of PyTorch and the model; Vibration and MD run types; site screening on a host with the best sites passed to CP2K/QE | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
-| 2 | Docking with AutoDock Vina: Vina as a code (receptor from PDB, ligand from the Builder, search box in the viewer), then a Docking panel with ranked poses | [#455](https://github.com/FriendsofECCE/ECCE/issues/455) | 9.5.x |
-| 3 | ECCE-QM: the analytic Hessian for DFT, open-shell and solvent first, then CIS/TD-DFT, then range-separated hybrids | [#394](https://github.com/FriendsofECCE/ECCE/issues/394), [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563) | 9.5.x |
-| 4 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
-| 5 | One job monitor per compute machine; ssh key setup in Register Machines | [#632](https://github.com/FriendsofECCE/ECCE/issues/632), [#245](https://github.com/FriendsofECCE/ECCE/issues/245) | 9.5.x |
-| 6 | Workflow canvas editor; battery electrodes with Quantum ESPRESSO (DFT+U, moments, voltages) | [#763](https://github.com/FriendsofECCE/ECCE/issues/763), [#181](https://github.com/FriendsofECCE/ECCE/issues/181) | 9.5.x |
-| 7 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.x |
-| 8 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
-| 9 | Perl job monitor to Python; MD plots in ECCE's plot panel; `ecce-mkdir` | [#868](https://github.com/FriendsofECCE/ECCE/issues/868), [#869](https://github.com/FriendsofECCE/ECCE/issues/869), [#870](https://github.com/FriendsofECCE/ECCE/issues/870) | 9.5.x |
+| 1 | ECCE-QM: the analytic Hessian for DFT, open-shell and solvent first, then CIS/TD-DFT, then range-separated hybrids | [#394](https://github.com/FriendsofECCE/ECCE/issues/394), [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563) | 9.5.x |
+| 2 | Chiroptical spectra (ECD, VCD, optical rotation), then the chirality examples | [#878](https://github.com/FriendsofECCE/ECCE/issues/878), [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
+| 3 | One job monitor per compute machine; ssh key setup in Register Machines | [#632](https://github.com/FriendsofECCE/ECCE/issues/632), [#245](https://github.com/FriendsofECCE/ECCE/issues/245) | 9.5.x |
+| 4 | Workflow canvas editor; battery electrodes with Quantum ESPRESSO (DFT+U, moments, voltages) | [#763](https://github.com/FriendsofECCE/ECCE/issues/763), [#181](https://github.com/FriendsofECCE/ECCE/issues/181) | 9.5.x |
+| 5 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.x |
+| 6 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
+| 7 | Perl job monitor to Python; MD plots in ECCE's plot panel; `ecce-mkdir` | [#868](https://github.com/FriendsofECCE/ECCE/issues/868), [#869](https://github.com/FriendsofECCE/ECCE/issues/869), [#870](https://github.com/FriendsofECCE/ECCE/issues/870) | 9.5.x |
 
 ## Later in 9.5.x, by area (order within an area not settled)
 
