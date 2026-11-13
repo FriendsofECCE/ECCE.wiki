@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-13 20:31 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-13 21:35 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.15](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.15), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -31,7 +31,7 @@
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 1 | ECCE as one program on Linux, macOS and Windows: Organizer, Builder and Calculation Editor in one process first, then tabs (the default, separate windows as a choice), the other tools, one menu bar and taskbar icon; local sessions on every system use the built-in broker, Mosquitto only for servers | [#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1007](https://github.com/FriendsofECCE/ECCE/issues/1007) | 9.5.x (after 9.5.2 and 9.4.16) |
+| 1 | ECCE as one program on Linux, macOS and Windows: Organizer, Builder and Calculation Editor in one process first, then tabs (the default, separate windows as a choice), the other tools, one menu bar and taskbar icon; local sessions on every system use the built-in broker, Mosquitto only for servers | [#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1007](https://github.com/FriendsofECCE/ECCE/issues/1007) | 9.6.0 (with #1007) |
 | 2 | Properties list: Geometry Step Plots only when there is no Geometry Trace | [#1008](https://github.com/FriendsofECCE/ECCE/issues/1008) | 9.5.3 |
 | 3 | Diffraction: Debye scattering pattern of a molecule or non-periodic structure (ordered vs disordered matter) | [#1009](https://github.com/FriendsofECCE/ECCE/issues/1009) | 9.5.3 |
 | 4 | Fragment-orbital diagram window: mock-ups from a real calculation in the agreed style, then the window; Reaction overview text (design question) | [#930](https://github.com/FriendsofECCE/ECCE/issues/930), [#899](https://github.com/FriendsofECCE/ECCE/issues/899) | 9.5.3 |
