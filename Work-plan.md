@@ -90,7 +90,7 @@
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 1 | ECCE as one program on Linux, macOS and Windows: Organizer, Builder and Calculation Editor in one process first, then tabs (the default, separate windows as a choice), the other tools, one menu bar and taskbar icon; local sessions on every system use the built-in broker, Mosquitto only for servers | [#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1007](https://github.com/FriendsofECCE/ECCE/issues/1007) | 9.5.x (from 2026-11-16) |
+| 1 | ECCE as one program on Linux, macOS and Windows: Organizer, Builder and Calculation Editor in one process first, then tabs (the default, separate windows as a choice), the other tools, one menu bar and taskbar icon; local sessions on every system use the built-in broker, Mosquitto only for servers | [#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1007](https://github.com/FriendsofECCE/ECCE/issues/1007) | 9.5.x (after 9.5.2 and 9.4.16) |
 | 2 | Codex branches waiting for review: workflow link tables cleared, fragment orbital diagram readable, Reaction overview heights, workflow focus | [#956](https://github.com/FriendsofECCE/ECCE/issues/956), [#930](https://github.com/FriendsofECCE/ECCE/issues/930), [#899](https://github.com/FriendsofECCE/ECCE/issues/899), [#903](https://github.com/FriendsofECCE/ECCE/issues/903) | 9.5.3 |
 | 3 | Vina Poses: the box shown is the one the run used; thumbnail rows not clipped | [#1001](https://github.com/FriendsofECCE/ECCE/issues/1001) | 9.5.3 |
 | 4 | Viewer: a better-looking Wireframe (mock-ups first) | [#1005](https://github.com/FriendsofECCE/ECCE/issues/1005) | 9.5.3 |
