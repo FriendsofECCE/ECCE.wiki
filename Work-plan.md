@@ -1,8 +1,8 @@
 # Work plan
 
-*Last updated: 2026-11-13 21:48 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-13 22:30 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
-**8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.15](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.15), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
+**8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
 ## In progress
 
@@ -24,7 +24,6 @@
 | Item | Issues | Release |
 |---|---|---|
 | Windows: local sessions use the broker built into ECCE (as in 9.4.15) | [#990](https://github.com/FriendsofECCE/ECCE/issues/990) | 9.5.3 |
-| Bug-fix backports for 9.4: Gaussian 16 orbitals for cc-pVXZ, Gaussian 16 IRC and traces, hydrogen bonds, Builder selection and zoom, table clicks, MO panel, Terminate, job folders, units, Nonet, the Tail freeze on Windows | [#921](https://github.com/FriendsofECCE/ECCE/issues/921), [#946](https://github.com/FriendsofECCE/ECCE/issues/946), [#947](https://github.com/FriendsofECCE/ECCE/issues/947), [#978](https://github.com/FriendsofECCE/ECCE/issues/978), [#982](https://github.com/FriendsofECCE/ECCE/issues/982), [#975](https://github.com/FriendsofECCE/ECCE/issues/975), [#977](https://github.com/FriendsofECCE/ECCE/issues/977), [#925](https://github.com/FriendsofECCE/ECCE/issues/925), [#882](https://github.com/FriendsofECCE/ECCE/issues/882), [#843](https://github.com/FriendsofECCE/ECCE/issues/843), [#855](https://github.com/FriendsofECCE/ECCE/issues/855), [#924](https://github.com/FriendsofECCE/ECCE/issues/924), [#998](https://github.com/FriendsofECCE/ECCE/issues/998), [#853](https://github.com/FriendsofECCE/ECCE/issues/853), [#1006](https://github.com/FriendsofECCE/ECCE/issues/1006) | 9.4.16 (CI running) |
 
 ## Next, in order
 
