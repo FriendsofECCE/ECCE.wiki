@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-13 16:17 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-13 19:10 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.15](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.15), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -8,8 +8,10 @@
 
 | Item | Issues | Release |
 |---|---|---|
-| Release 9.5.2: full test run done (stale tests and data fixed), release commit with notes and screenshots ready; waits for the #1006 fix, then CI, package checks and the tag | | 9.5.2 |
-| Windows: the Organizer froze when the live output view (tail -F) was opened on a finished local job; fix on branches for main and 9.4, Windows CI running | [#1006](https://github.com/FriendsofECCE/ECCE/issues/1006) | 9.5.2, 9.4.16 |
+| ECCE as one program, stage 1: in-process message bus, Organizer, Builder and Calculation Editor in one process (behind a switch at first) | [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.5.x |
+| Geometry Step Plots only without a Geometry Trace; Make Workflow selects the moved calculation | [#1008](https://github.com/FriendsofECCE/ECCE/issues/1008), [#1010](https://github.com/FriendsofECCE/ECCE/issues/1010) | 9.5.3 |
+| Release 9.4.16 (bug-fix backports and the Tail freeze fix): teaching set passed, CI running | [#1006](https://github.com/FriendsofECCE/ECCE/issues/1006) | 9.4.16 |
+| Release 9.5.2: release commit on main, CI running; then package checks and the tag | | 9.5.2 |
 | Windows built-in message broker (released in 9.4.15) brought to main; Windows CI running; merged after the 9.5.2 tag | [#990](https://github.com/FriendsofECCE/ECCE/issues/990) | 9.5.3 |
 | Builder: loading a PDB flashes the window black. Found: the first frame after the import is drawn black, and every frame had a transparent background; the transparency fix and a test are on a branch, the black frame's source is still to be found | [#999](https://github.com/FriendsofECCE/ECCE/issues/999) | 9.5.3 |
 | MACE stage 2 done on branches (2A Set up, Vibration; 2B ECCE's own optimiser, cell relaxation and MD in place of ASE; 2C site screening with a Sites table), not merged | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
