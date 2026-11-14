@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-14 15:15 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-14 15:40 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -18,7 +18,7 @@
 | QSAR next stage: PCA and PLS compared with scikit-learn in the tests | [#961](https://github.com/FriendsofECCE/ECCE/issues/961) | 9.5.x |
 | Properties list keeps its height when a large pane is docked | [#1022](https://github.com/FriendsofECCE/ECCE/issues/1022) | 9.5.3 |
 | Broker sockets inherited by job programs and terminals (close-on-exec): fixed on its branch, last session-end checks running | [#1025](https://github.com/FriendsofECCE/ECCE/issues/1025) | 9.5.3 |
-| Fixed-size line buffers: calculation import, trajectory and property readers (Codex) | [#1026](https://github.com/FriendsofECCE/ECCE/issues/1026) | 9.5.3 |
+| Fixed-size line buffers: calculation import, trajectory and property readers: done on its branch, tests running | [#1026](https://github.com/FriendsofECCE/ECCE/issues/1026) | 9.5.3 |
 | Diffraction research parts (patterns that look like measurements, publication output) | [#985](https://github.com/FriendsofECCE/ECCE/issues/985) | 9.5.x |
 
 ## Ready, not released
