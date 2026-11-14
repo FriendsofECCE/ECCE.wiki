@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-13 22:30 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-14 07:15 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -9,7 +9,6 @@
 | Item | Issues | Release |
 |---|---|---|
 | ECCE as one program, stage 1: in-process message bus, Organizer, Builder and Calculation Editor in one process (behind a switch at first) | [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.5.x |
-| Builder: loading a PDB flashes the window black. Found: the first frame after the import is drawn black, and every frame had a transparent background; the transparency fix and a test are on a branch, the black frame's source is still to be found | [#999](https://github.com/FriendsofECCE/ECCE/issues/999) | 9.5.3 |
 | MACE stage 2 done on branches (2A Set up, Vibration; 2B ECCE's own optimiser, cell relaxation and MD in place of ASE; 2C site screening with a Sites table), not merged | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
 | Teaching-lab run-through in ECCE (Gaussian 16 scan, QST3, IRC, thermochemistry, Raman); umbrella sampling itself is in 9.5.2 | [#762](https://github.com/FriendsofECCE/ECCE/issues/762), [#564](https://github.com/FriendsofECCE/ECCE/issues/564) | 9.5.x (course mid-February 2027) |
 | ECCE-QM analytic Hessian: closed-shell DFT with IR intensities, open shell (UHF, UKS), DFT transition-state searches, CPCM solvent and D3 done on branches | [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
@@ -23,6 +22,11 @@
 
 | Item | Issues | Release |
 |---|---|---|
+| Linux and macOS: local sessions use ECCE's own broker; servers keep Mosquitto | [#1007](https://github.com/FriendsofECCE/ECCE/issues/1007) | 9.5.3 |
+| Builder: no black flash when a large PDB is loaded | [#999](https://github.com/FriendsofECCE/ECCE/issues/999) | 9.5.3 |
+| Diffraction: Debye scattering of molecules and clusters; helical fibre transform (clean B-DNA and α-helix layer lines); readable labels and symbols | [#1009](https://github.com/FriendsofECCE/ECCE/issues/1009), [#991](https://github.com/FriendsofECCE/ECCE/issues/991) | 9.5.3 |
+| QSAR Table: each column explained (tooltip, Key..., ecce-qsar --describe) | [#1011](https://github.com/FriendsofECCE/ECCE/issues/1011) | 9.5.3 |
+| Geometry Step Plots only without a Geometry Trace; Reaction overview Copy Details | [#1008](https://github.com/FriendsofECCE/ECCE/issues/1008), [#899](https://github.com/FriendsofECCE/ECCE/issues/899) | 9.5.3 |
 | Windows: local sessions use the broker built into ECCE (as in 9.4.15) | [#990](https://github.com/FriendsofECCE/ECCE/issues/990) | 9.5.3 |
 
 ## Next, in order
