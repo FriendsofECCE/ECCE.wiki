@@ -1,8 +1,17 @@
 # Work plan
 
-*Last updated: 2026-11-14 16:20 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-14 16:30 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
+
+## Major projects
+
+1. **ECCE as one program** ([#983](https://github.com/FriendsofECCE/ECCE/issues/983)): one GUI process, then tabs with three layouts (Normal, Small, Wide, and Customize...).
+2. **ECCE by Example**, the manual: chapters by field with real calculations and screenshots, kept current with each ECCE release.
+3. **No unsignable code in the packages** ([#1028](https://github.com/FriendsofECCE/ECCE/issues/1028)): MACE evaluated by ECCE's own C++, without PyTorch ([#955](https://github.com/FriendsofECCE/ECCE/issues/955)); the wxPython dialogs in C++ ([#411](https://github.com/FriendsofECCE/ECCE/issues/411)); the Perl scripts in Python ([#868](https://github.com/FriendsofECCE/ECCE/issues/868)); the MinGW runtime and libraries linked statically.
+4. **New codes**: LAMMPS ([#1030](https://github.com/FriendsofECCE/ECCE/issues/1030)); ECCE-MD, a teaching-scale classical MD engine ([#1031](https://github.com/FriendsofECCE/ECCE/issues/1031)); ECCE-PW, a teaching-scale plane-wave DFT code ([#1032](https://github.com/FriendsofECCE/ECCE/issues/1032)).
+
+The results file ([#690](https://github.com/FriendsofECCE/ECCE/issues/690)) is the foundation 3 and 4 build on.
 
 ## In progress
 
