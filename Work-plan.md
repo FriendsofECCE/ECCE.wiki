@@ -29,7 +29,6 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | Properties list keeps its height when a large pane is docked | [#1022](https://github.com/FriendsofECCE/ECCE/issues/1022) | 9.5.3 |
 | Fixed-size line buffers: calculation import, trajectory and property readers: done on its branch, tests running | [#1026](https://github.com/FriendsofECCE/ECCE/issues/1026) | 9.5.3 |
 | Builder: the last GTK spin-control warning at start: fixed on its branch, tests running | [#995](https://github.com/FriendsofECCE/ECCE/issues/995) | 9.5.3 |
-| Basis Set Tool fits the screen and its content: done on its branch, tests running | [#1029](https://github.com/FriendsofECCE/ECCE/issues/1029) | 9.5.3 |
 | Results file: CP2K converter | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | Test harness: a test's Xvfb never takes display :0 | [#1024](https://github.com/FriendsofECCE/ECCE/issues/1024) | 9.5.3 |
 | Diffraction research parts (patterns that look like measurements, publication output) | [#985](https://github.com/FriendsofECCE/ECCE/issues/985) | 9.5.x |
