@@ -1,12 +1,12 @@
 # Work plan
 
-*Last updated: 2026-11-14 16:30 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-14 16:50 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
 ## Major projects
 
-1. **ECCE as one program** ([#983](https://github.com/FriendsofECCE/ECCE/issues/983)): one GUI process, then tabs with three layouts (Normal, Small, Wide, and Customize...).
+1. **ECCE as one program** (roadmap board: [ECCE roadmap](https://github.com/orgs/FriendsofECCE/projects/1); [#983](https://github.com/FriendsofECCE/ECCE/issues/983)): one GUI process, then tabs with three layouts (Normal, Small, Wide, and Customize...).
 2. **ECCE by Example**, the manual: chapters by field with real calculations and screenshots, kept current with each ECCE release.
 3. **No unsignable code in the packages** ([#1028](https://github.com/FriendsofECCE/ECCE/issues/1028)): MACE evaluated by ECCE's own C++, without PyTorch ([#955](https://github.com/FriendsofECCE/ECCE/issues/955)); the wxPython dialogs in C++ ([#411](https://github.com/FriendsofECCE/ECCE/issues/411)); the Perl scripts in Python ([#868](https://github.com/FriendsofECCE/ECCE/issues/868)); the MinGW runtime and libraries linked statically.
 4. **New codes**: LAMMPS ([#1030](https://github.com/FriendsofECCE/ECCE/issues/1030)); ECCE-MD, a teaching-scale classical MD engine ([#1031](https://github.com/FriendsofECCE/ECCE/issues/1031)); ECCE-PW, a teaching-scale plane-wave DFT code ([#1032](https://github.com/FriendsofECCE/ECCE/issues/1032)).
@@ -26,9 +26,8 @@ The results file ([#690](https://github.com/FriendsofECCE/ECCE/issues/690)) is t
 | H₂ potential curve and chirality examples: H₂ part done; chirality waits for the chiroptical spectra | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
 | QSAR next stage: PCA and PLS compared with scikit-learn in the tests | [#961](https://github.com/FriendsofECCE/ECCE/issues/961) | 9.5.x |
 | Properties list keeps its height when a large pane is docked | [#1022](https://github.com/FriendsofECCE/ECCE/issues/1022) | 9.5.3 |
-| Broker sockets inherited by job programs and terminals (close-on-exec): fixed on its branch, last session-end checks running | [#1025](https://github.com/FriendsofECCE/ECCE/issues/1025) | 9.5.3 |
 | Fixed-size line buffers: calculation import, trajectory and property readers: done on its branch, tests running | [#1026](https://github.com/FriendsofECCE/ECCE/issues/1026) | 9.5.3 |
-| Builder: the last GTK spin-control warning at start (Codex) | [#995](https://github.com/FriendsofECCE/ECCE/issues/995) | 9.5.3 |
+| Builder: the last GTK spin-control warning at start: fixed on its branch, tests running | [#995](https://github.com/FriendsofECCE/ECCE/issues/995) | 9.5.3 |
 | Diffraction research parts (patterns that look like measurements, publication output) | [#985](https://github.com/FriendsofECCE/ECCE/issues/985) | 9.5.x |
 
 ## Ready, not released
@@ -44,6 +43,7 @@ The results file ([#690](https://github.com/FriendsofECCE/ECCE/issues/690)) is t
 | Diffraction as a docked Properties pane: Pattern breakout window, automatic recalculation, Options windows per view, hover tooltips; \|F\| and extinct flags in detector frames | [#1013](https://github.com/FriendsofECCE/ECCE/issues/1013) | 9.5.3 |
 | Stress tensor shown on the cell: principal stresses as arrows, pressure, von Mises and shear | [#1015](https://github.com/FriendsofECCE/ECCE/issues/1015) | 9.5.3 |
 | Organizer menus: a help page for the menu bar, toolbar and Preferences; right-click page completed | [#1020](https://github.com/FriendsofECCE/ECCE/issues/1020) | 9.5.3 |
+| Broker sockets no longer inherited by job programs and terminals | [#1025](https://github.com/FriendsofECCE/ECCE/issues/1025) | 9.5.3 |
 | Launch: regression test for input lines of any length (fix already on main) | [#957](https://github.com/FriendsofECCE/ECCE/issues/957) | 9.5.3 |
 | Windows: local sessions use the broker built into ECCE (as in 9.4.15) | [#990](https://github.com/FriendsofECCE/ECCE/issues/990) | 9.5.3 |
 
@@ -56,7 +56,7 @@ The results file ([#690](https://github.com/FriendsofECCE/ECCE/issues/690)) is t
 | 3 | Theory and Runtype details and the other wxPython windows in C++ (needed for the tabbed Set-up layout; code packs stay files only) | [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.5.x |
 | 3c | Perl job monitor and machine-registration scripts to Python (no Perl in the Windows package) | [#868](https://github.com/FriendsofECCE/ECCE/issues/868) | 9.5.x |
 | 3d | Code signing groundwork: inventory of bundled binaries; static linking of the MinGW runtime and libraries | [#1028](https://github.com/FriendsofECCE/ECCE/issues/1028) | 9.5.x |
-| 3a | Bugs: Basis Set Tool opens too large ([#1029](https://github.com/FriendsofECCE/ECCE/issues/1029)); test displays never :0; mqtt-builtin-interop; apps_builder_constraints helper link | [#995](https://github.com/FriendsofECCE/ECCE/issues/995), [#1024](https://github.com/FriendsofECCE/ECCE/issues/1024), [#1027](https://github.com/FriendsofECCE/ECCE/issues/1027), [#1023](https://github.com/FriendsofECCE/ECCE/issues/1023) | 9.5.3 |
+| 3a | Bugs: Basis Set Tool opens too large ([#1029](https://github.com/FriendsofECCE/ECCE/issues/1029), Codex working on it); test displays never :0; mqtt-builtin-interop; apps_builder_constraints helper link | [#995](https://github.com/FriendsofECCE/ECCE/issues/995), [#1024](https://github.com/FriendsofECCE/ECCE/issues/1024), [#1027](https://github.com/FriendsofECCE/ECCE/issues/1027), [#1023](https://github.com/FriendsofECCE/ECCE/issues/1023) | 9.5.3 |
 | 3b | Diffraction examples (A/B-DNA, coiled coil, β-sheets, collagen, polymers); stress arrows hidden by atoms (mock-ups first) | [#1016](https://github.com/FriendsofECCE/ECCE/issues/1016), [#1021](https://github.com/FriendsofECCE/ECCE/issues/1021) | 9.5.3 |
 | 3e | LAMMPS as a supported code; ECCE-MD (teaching-scale classical MD built in); then ECCE-PW (teaching-scale plane-wave DFT built in, after the results file and native MACE) | [#1030](https://github.com/FriendsofECCE/ECCE/issues/1030), [#1031](https://github.com/FriendsofECCE/ECCE/issues/1031), [#1032](https://github.com/FriendsofECCE/ECCE/issues/1032) | 9.5.x |
 | 4 | Fragment-orbital diagram window: mock-ups from a real calculation in the agreed style, then the window; Reaction overview text (design question) | [#930](https://github.com/FriendsofECCE/ECCE/issues/930), [#899](https://github.com/FriendsofECCE/ECCE/issues/899) | 9.5.3 |
