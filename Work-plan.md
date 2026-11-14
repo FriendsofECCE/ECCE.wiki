@@ -1,17 +1,18 @@
 # Work plan
 
-*Last updated: 2026-11-14 16:50 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-14 16:10 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
 ## Major projects
 
-1. **ECCE as one program** (roadmap board: [ECCE roadmap](https://github.com/orgs/FriendsofECCE/projects/1); [#983](https://github.com/FriendsofECCE/ECCE/issues/983)): one GUI process, then tabs with three layouts (Normal, Small, Wide, and Customize...).
-2. **ECCE by Example**, the manual: chapters by field with real calculations and screenshots, kept current with each ECCE release.
-3. **No unsignable code in the packages** ([#1028](https://github.com/FriendsofECCE/ECCE/issues/1028)): MACE evaluated by ECCE's own C++, without PyTorch ([#955](https://github.com/FriendsofECCE/ECCE/issues/955)); the wxPython dialogs in C++ ([#411](https://github.com/FriendsofECCE/ECCE/issues/411)); the Perl scripts in Python ([#868](https://github.com/FriendsofECCE/ECCE/issues/868)); the MinGW runtime and libraries linked statically.
-4. **New codes**: LAMMPS ([#1030](https://github.com/FriendsofECCE/ECCE/issues/1030)); ECCE-MD, a teaching-scale classical MD engine ([#1031](https://github.com/FriendsofECCE/ECCE/issues/1031)); ECCE-PW, a teaching-scale plane-wave DFT code ([#1032](https://github.com/FriendsofECCE/ECCE/issues/1032)).
+1. **ECCE as one program** (project board: [Monolith](https://github.com/orgs/FriendsofECCE/projects/1); [#983](https://github.com/FriendsofECCE/ECCE/issues/983)): one GUI process, then tabs with three layouts (Normal, Small, Wide, and Customize...).
+2. **ECCE by Example**, the manual (project board: [Manual](https://github.com/orgs/FriendsofECCE/projects/2)): chapters by field with real calculations and screenshots, kept current with each ECCE release.
+3. **No unsignable code in the packages** (project board: [Unsignable code](https://github.com/orgs/FriendsofECCE/projects/3); [#1028](https://github.com/FriendsofECCE/ECCE/issues/1028)): MACE evaluated by ECCE's own C++, without PyTorch ([#955](https://github.com/FriendsofECCE/ECCE/issues/955)); the wxPython dialogs in C++ ([#411](https://github.com/FriendsofECCE/ECCE/issues/411)); the Perl scripts in Python ([#868](https://github.com/FriendsofECCE/ECCE/issues/868)); the MinGW runtime and libraries linked statically.
+4. **New codes** (project board: [New codes](https://github.com/orgs/FriendsofECCE/projects/4)): LAMMPS ([#1030](https://github.com/FriendsofECCE/ECCE/issues/1030)); ECCE-MD, a teaching-scale classical MD engine ([#1031](https://github.com/FriendsofECCE/ECCE/issues/1031)); ECCE-PW, a teaching-scale plane-wave DFT code ([#1032](https://github.com/FriendsofECCE/ECCE/issues/1032)).
+5. **The ECCE server** (project board: [Server](https://github.com/orgs/FriendsofECCE/projects/6); [#208](https://github.com/FriendsofECCE/ECCE/issues/208)): the server submits and monitors remote computations and authenticates to the cluster.
 
-The results file ([#690](https://github.com/FriendsofECCE/ECCE/issues/690)) is the foundation 3 and 4 build on.
+The results file (project board: [Results file](https://github.com/orgs/FriendsofECCE/projects/5); [#690](https://github.com/FriendsofECCE/ECCE/issues/690)) is the foundation 3 and 4 build on.
 
 ## In progress
 
@@ -28,6 +29,9 @@ The results file ([#690](https://github.com/FriendsofECCE/ECCE/issues/690)) is t
 | Properties list keeps its height when a large pane is docked | [#1022](https://github.com/FriendsofECCE/ECCE/issues/1022) | 9.5.3 |
 | Fixed-size line buffers: calculation import, trajectory and property readers: done on its branch, tests running | [#1026](https://github.com/FriendsofECCE/ECCE/issues/1026) | 9.5.3 |
 | Builder: the last GTK spin-control warning at start: fixed on its branch, tests running | [#995](https://github.com/FriendsofECCE/ECCE/issues/995) | 9.5.3 |
+| Basis Set Tool fits the screen and its content: done on its branch, tests running | [#1029](https://github.com/FriendsofECCE/ECCE/issues/1029) | 9.5.3 |
+| Results file: CP2K converter | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
+| Test harness: a test's Xvfb never takes display :0 | [#1024](https://github.com/FriendsofECCE/ECCE/issues/1024) | 9.5.3 |
 | Diffraction research parts (patterns that look like measurements, publication output) | [#985](https://github.com/FriendsofECCE/ECCE/issues/985) | 9.5.x |
 
 ## Ready, not released
