@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-14 15:45 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-14 16:00 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -44,7 +44,9 @@
 |---|---|---|---|
 | 1 | Results file (results.h5) for all codes, the base other work builds on | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | 2 | MACE evaluated by ECCE's own C++ (no PyTorch) | [#955](https://github.com/FriendsofECCE/ECCE/issues/955) | 9.5.x |
-| 3 | Theory and Runtype details and the other wxPython windows in C++ (needed for the tabbed Set-up layout) | [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.5.x |
+| 3 | Theory and Runtype details and the other wxPython windows in C++ (needed for the tabbed Set-up layout; code packs stay files only) | [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.5.x |
+| 3c | Perl job monitor and machine-registration scripts to Python (no Perl in the Windows package) | [#868](https://github.com/FriendsofECCE/ECCE/issues/868) | 9.5.x |
+| 3d | Code signing groundwork: inventory of bundled binaries; static linking of the MinGW runtime and libraries | [#1028](https://github.com/FriendsofECCE/ECCE/issues/1028) | 9.5.x |
 | 3a | Bugs: Builder GTK spin-control warning; test displays never :0; mqtt-builtin-interop; apps_builder_constraints helper link | [#995](https://github.com/FriendsofECCE/ECCE/issues/995), [#1024](https://github.com/FriendsofECCE/ECCE/issues/1024), [#1027](https://github.com/FriendsofECCE/ECCE/issues/1027), [#1023](https://github.com/FriendsofECCE/ECCE/issues/1023) | 9.5.3 |
 | 3b | Diffraction examples (A/B-DNA, coiled coil, β-sheets, collagen, polymers); stress arrows hidden by atoms (mock-ups first) | [#1016](https://github.com/FriendsofECCE/ECCE/issues/1016), [#1021](https://github.com/FriendsofECCE/ECCE/issues/1021) | 9.5.3 |
 | 4 | Fragment-orbital diagram window: mock-ups from a real calculation in the agreed style, then the window; Reaction overview text (design question) | [#930](https://github.com/FriendsofECCE/ECCE/issues/930), [#899](https://github.com/FriendsofECCE/ECCE/issues/899) | 9.5.3 |
@@ -57,7 +59,7 @@
 | 11 | Workflow canvas editor; battery electrodes with Quantum ESPRESSO (DFT+U, moments, voltages) | [#763](https://github.com/FriendsofECCE/ECCE/issues/763), [#181](https://github.com/FriendsofECCE/ECCE/issues/181) | 9.5.x |
 | 12 | Open bugs: crash after an ssh timeout (waits for a hand test with the VPN down) | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | 9.5.x |
 | 13 | Deformation density and Fukui functions | [#801](https://github.com/FriendsofECCE/ECCE/issues/801), [#802](https://github.com/FriendsofECCE/ECCE/issues/802) | 9.5.x |
-| 14 | Perl job monitor to Python; MD plots in ECCE's plot panel; `ecce-mkdir` | [#868](https://github.com/FriendsofECCE/ECCE/issues/868), [#869](https://github.com/FriendsofECCE/ECCE/issues/869), [#870](https://github.com/FriendsofECCE/ECCE/issues/870) | 9.5.x |
+| 14 | MD plots in ECCE's plot panel; `ecce-mkdir` | [#869](https://github.com/FriendsofECCE/ECCE/issues/869), [#870](https://github.com/FriendsofECCE/ECCE/issues/870) | 9.5.x |
 
 ## Later in 9.5.x, by area (order within an area not settled)
 
