@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-14 15:00 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-14 15:15 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -8,7 +8,7 @@
 
 | Item | Issues | Release |
 |---|---|---|
-| ECCE as one program. Stage 1 (behind a switch): Organizer, Builder, Calculation Editor, MD editors, MD Prepare and the Basis Set Tool in one process; Launcher next (broker sockets first, [#1025](https://github.com/FriendsofECCE/ECCE/issues/1025)). Stage 2: tabs, layouts Normal / Small / Wide with Customize..., design agreed, mock-ups in docs/design/tabs | [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.5.x |
+| ECCE as one program. Stage 1 (behind a switch): Organizer, Builder, Calculation Editor, MD editors, MD Prepare and the Basis Set Tool in one process; Launcher next (broker sockets first, [#1025](https://github.com/FriendsofECCE/ECCE/issues/1025)). Stage 2 started: the tab container (Small layout, Organizer and Builder first); layouts Normal / Small / Wide with Customize..., design agreed, mock-ups in docs/design/tabs | [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.5.x |
 | MACE stage 2 done on branches (2A Set up, Vibration; 2B ECCE's own optimiser, cell relaxation and MD in place of ASE; 2C site screening with a Sites table), not merged | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
 | Teaching-lab run-through in ECCE (Gaussian 16 scan, QST3, IRC, thermochemistry, Raman); umbrella sampling itself is in 9.5.2 | [#762](https://github.com/FriendsofECCE/ECCE/issues/762), [#564](https://github.com/FriendsofECCE/ECCE/issues/564) | 9.5.x (course mid-February 2027) |
 | ECCE-QM analytic Hessian: closed-shell DFT with IR intensities, open shell (UHF, UKS), DFT transition-state searches, CPCM solvent and D3 done on branches | [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
@@ -17,7 +17,7 @@
 | H₂ potential curve and chirality examples: H₂ part done; chirality waits for the chiroptical spectra | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
 | QSAR next stage: PCA and PLS compared with scikit-learn in the tests | [#961](https://github.com/FriendsofECCE/ECCE/issues/961) | 9.5.x |
 | Properties list keeps its height when a large pane is docked | [#1022](https://github.com/FriendsofECCE/ECCE/issues/1022) | 9.5.3 |
-| Broker sockets inherited by job programs and terminals (close-on-exec) | [#1025](https://github.com/FriendsofECCE/ECCE/issues/1025) | 9.5.3 |
+| Broker sockets inherited by job programs and terminals (close-on-exec): fixed on its branch, last session-end checks running | [#1025](https://github.com/FriendsofECCE/ECCE/issues/1025) | 9.5.3 |
 | Fixed-size line buffers: calculation import, trajectory and property readers (Codex) | [#1026](https://github.com/FriendsofECCE/ECCE/issues/1026) | 9.5.3 |
 | Diffraction research parts (patterns that look like measurements, publication output) | [#985](https://github.com/FriendsofECCE/ECCE/issues/985) | 9.5.x |
 
