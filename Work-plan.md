@@ -18,7 +18,6 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
-| ECCE as one program. Stage 1 (behind a switch): Organizer, Builder, Calculation Editor, MD editors, MD Prepare and the Basis Set Tool in one process; Launcher next (broker sockets first, [#1025](https://github.com/FriendsofECCE/ECCE/issues/1025)). Stage 2 started: the tab container (Small layout, Organizer and Builder first); layouts Normal / Small / Wide with Customize..., design agreed, mock-ups in docs/design/tabs | [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.5.x |
 | ECCE as one program, stage 2: Builder, Calculation Editor, Basis Set Tool, MD editors and MD Prepare open as tabs (scrolling pages, menus per tab, Open in Window / Move to Tabs); dialogs over the Organizer next. Stage 1 merge into main under test | [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.5.x |
 | Results file: CP2K converter done; automatic conversion after a CP2K job waits on molecular CP2K input (decision) | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | Make Workflow...: the moved calculation selected in the new workflow; fix under test | [#1010](https://github.com/FriendsofECCE/ECCE/issues/1010) | 9.5.3 |
