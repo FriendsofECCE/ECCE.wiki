@@ -18,7 +18,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
-| ECCE as one program, stage 2: Builder, Calculation Editor, Basis Set Tool, MD editors and MD Prepare open as tabs (scrolling pages, menus per tab, Open in Window / Move to Tabs); dialogs over the Organizer next. Stage 1 merge into main under test | [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.5.x |
+| ECCE as one program, stage 2: Builder, Calculation Editor, Basis Set Tool, MD editors and MD Prepare open as tabs (scrolling pages, menus per tab, Open in Window / Move to Tabs); dialogs over the Organizer next. Stage 1 (one process behind ECCE_ONE_PROCESS=1) is on main since 3893aab7b | [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.5.x |
 | Results file: CP2K converter done; automatic conversion after a CP2K job waits on molecular CP2K input (decision) | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | Make Workflow...: the moved calculation selected in the new workflow; fix under test | [#1010](https://github.com/FriendsofECCE/ECCE/issues/1010) | 9.5.3 |
 | MACE stage 2 done on branches (2A Set up, Vibration; 2B ECCE's own optimiser, cell relaxation and MD in place of ASE; 2C site screening with a Sites table), not merged | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
