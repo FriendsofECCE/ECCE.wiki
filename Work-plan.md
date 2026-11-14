@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-14 16:10 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-14 16:20 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -49,6 +49,7 @@
 | 3d | Code signing groundwork: inventory of bundled binaries; static linking of the MinGW runtime and libraries | [#1028](https://github.com/FriendsofECCE/ECCE/issues/1028) | 9.5.x |
 | 3a | Bugs: Basis Set Tool opens too large ([#1029](https://github.com/FriendsofECCE/ECCE/issues/1029)); test displays never :0; mqtt-builtin-interop; apps_builder_constraints helper link | [#995](https://github.com/FriendsofECCE/ECCE/issues/995), [#1024](https://github.com/FriendsofECCE/ECCE/issues/1024), [#1027](https://github.com/FriendsofECCE/ECCE/issues/1027), [#1023](https://github.com/FriendsofECCE/ECCE/issues/1023) | 9.5.3 |
 | 3b | Diffraction examples (A/B-DNA, coiled coil, β-sheets, collagen, polymers); stress arrows hidden by atoms (mock-ups first) | [#1016](https://github.com/FriendsofECCE/ECCE/issues/1016), [#1021](https://github.com/FriendsofECCE/ECCE/issues/1021) | 9.5.3 |
+| 3e | LAMMPS as a supported code; ECCE-MD (teaching-scale classical MD built in); then ECCE-PW (teaching-scale plane-wave DFT built in, after the results file and native MACE) | [#1030](https://github.com/FriendsofECCE/ECCE/issues/1030), [#1031](https://github.com/FriendsofECCE/ECCE/issues/1031), [#1032](https://github.com/FriendsofECCE/ECCE/issues/1032) | 9.5.x |
 | 4 | Fragment-orbital diagram window: mock-ups from a real calculation in the agreed style, then the window; Reaction overview text (design question) | [#930](https://github.com/FriendsofECCE/ECCE/issues/930), [#899](https://github.com/FriendsofECCE/ECCE/issues/899) | 9.5.3 |
 | 5 | Viewer: a better-looking Wireframe (mock-ups first) | [#1005](https://github.com/FriendsofECCE/ECCE/issues/1005) | 9.5.3 |
 | 6 | Command line: put a file on a registered machine and run a command there | [#1002](https://github.com/FriendsofECCE/ECCE/issues/1002) | 9.5.x |
