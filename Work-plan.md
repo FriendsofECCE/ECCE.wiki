@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-15 20:51 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-15 20:57 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -20,6 +20,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 |---|---|---|
 | ECCE as one program, stage 2: Builder, Calculation Editor, Basis Set Tool, MD editors and MD Prepare open as tabs. Set-up tab layout fixed at the default size and at 1024 px ([#1062](https://github.com/FriendsofECCE/ECCE/issues/1062)); now verifying that nothing changes with one-process mode off, before the tabs branch goes to main behind ECCE_ONE_PROCESS ([#1061](https://github.com/FriendsofECCE/ECCE/issues/1061)) | [#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1061](https://github.com/FriendsofECCE/ECCE/issues/1061), [#1062](https://github.com/FriendsofECCE/ECCE/issues/1062) | 9.6.0 |
 | ECCE by Example: orbital and surface figures retaken with File > Save Image (2x, blended transparency), ethene π orbitals also from the side | [Manual board](https://github.com/orgs/FriendsofECCE/projects/2), [#1059](https://github.com/FriendsofECCE/ECCE/issues/1059) | manual |
+| ECCE by Example, xTB chapter: caffeine displaced along its imaginary methyl mode and optimised again, so the chapter ends at a minimum | [Manual board](https://github.com/orgs/FriendsofECCE/projects/2) | manual |
 | Quantum ESPRESSO on a cluster: a pseudopotential directory per machine in Register Machines, written into the deck at launch; a warning before launch when files the deck names are missing there | [#989](https://github.com/FriendsofECCE/ECCE/issues/989) | 9.6.0 |
 | Results file: CP2K converter done; automatic conversion after a CP2K job waits on molecular CP2K input (decision) | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | MACE stage 2 done on branches (2A Set up, Vibration; 2B ECCE's own optimiser, cell relaxation and MD in place of ASE; 2C site screening with a Sites table), not merged | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
@@ -65,6 +66,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | # | Item | Issues | Release |
 |---|---|---|---|
+| 0 | Organizer: feedback after clicking a tool (busy cursor and status line at once, a small 'Starting…' window if it takes longer than about 1.5 s) | [#1071](https://github.com/FriendsofECCE/ECCE/issues/1071) | 9.6.0 |
 | 1 | Results file (results.h5) for all codes, the base other work builds on | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | 2 | MACE evaluated by ECCE's own C++ (no PyTorch) | [#955](https://github.com/FriendsofECCE/ECCE/issues/955) | 9.5.x |
 | 3 | Theory and Runtype details and the other wxPython windows in C++ (needed for the tabbed Set-up layout; code packs stay files only) | [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.5.x |
