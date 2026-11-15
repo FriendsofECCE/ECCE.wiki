@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-14 21:10 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-15 20:43 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -18,9 +18,9 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
-| ECCE as one program, stage 2: Builder, Calculation Editor, Basis Set Tool, MD editors and MD Prepare open as tabs (scrolling pages, menus per tab, Open in Window / Move to Tabs); dialogs over the Organizer next. Stage 1 (one process behind ECCE_ONE_PROCESS=1) is on main since 3893aab7b | [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.5.x |
+| ECCE as one program, stage 2: Builder, Calculation Editor, Basis Set Tool, MD editors and MD Prepare open as tabs. Set-up tab layout fixed at the default size and at 1024 px ([#1062](https://github.com/FriendsofECCE/ECCE/issues/1062)); now verifying that nothing changes with one-process mode off, before the tabs branch goes to main behind ECCE_ONE_PROCESS ([#1061](https://github.com/FriendsofECCE/ECCE/issues/1061)) | [#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1061](https://github.com/FriendsofECCE/ECCE/issues/1061), [#1062](https://github.com/FriendsofECCE/ECCE/issues/1062) | 9.6.0 |
+| Quantum ESPRESSO on a cluster: a pseudopotential directory per machine in Register Machines, written into the deck at launch; a warning before launch when files the deck names are missing there | [#989](https://github.com/FriendsofECCE/ECCE/issues/989) | 9.6.0 |
 | Results file: CP2K converter done; automatic conversion after a CP2K job waits on molecular CP2K input (decision) | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
-| Make Workflow...: the moved calculation selected in the new workflow; fix under test | [#1010](https://github.com/FriendsofECCE/ECCE/issues/1010) | 9.5.3 |
 | MACE stage 2 done on branches (2A Set up, Vibration; 2B ECCE's own optimiser, cell relaxation and MD in place of ASE; 2C site screening with a Sites table), not merged | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
 | Teaching-lab run-through in ECCE (Gaussian 16 scan, QST3, IRC, thermochemistry, Raman); umbrella sampling itself is in 9.5.2 | [#762](https://github.com/FriendsofECCE/ECCE/issues/762), [#564](https://github.com/FriendsofECCE/ECCE/issues/564) | 9.5.x (course mid-February 2027) |
 | ECCE-QM analytic Hessian: closed-shell DFT with IR intensities, open shell (UHF, UKS), DFT transition-state searches, CPCM solvent and D3 done on branches | [#394](https://github.com/FriendsofECCE/ECCE/issues/394) | 9.5.x |
@@ -28,26 +28,37 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | MO diagram of a complex from its fragment calculations (research-style look, separate from the Builder's teaching diagram) | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162) | 9.5.x |
 | H₂ potential curve and chirality examples: H₂ part done; chirality waits for the chiroptical spectra | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
 | QSAR next stage: PCA and PLS compared with scikit-learn in the tests | [#961](https://github.com/FriendsofECCE/ECCE/issues/961) | 9.5.x |
-| Fixed-size line buffers: calculation import, trajectory and property readers: done on its branch, tests running | [#1026](https://github.com/FriendsofECCE/ECCE/issues/1026) | 9.5.3 |
-| Builder: the last GTK spin-control warning at start: fixed on its branch, tests running | [#995](https://github.com/FriendsofECCE/ECCE/issues/995) | 9.5.3 |
+| Builder: the last GTK spin-control warning at start: fixed on its branch, tests running | [#995](https://github.com/FriendsofECCE/ECCE/issues/995) | 9.6.0 |
 | Diffraction research parts (patterns that look like measurements, publication output) | [#985](https://github.com/FriendsofECCE/ECCE/issues/985) | 9.5.x |
 
 ## Ready, not released
 
 | Item | Issues | Release |
 |---|---|---|
-| Linux and macOS: local sessions use ECCE's own broker; servers keep Mosquitto | [#1007](https://github.com/FriendsofECCE/ECCE/issues/1007) | 9.5.3 |
-| Builder: no black flash when a large PDB is loaded | [#999](https://github.com/FriendsofECCE/ECCE/issues/999) | 9.5.3 |
-| Diffraction: Debye scattering of molecules and clusters; helical fibre transform (clean B-DNA and α-helix layer lines); readable labels and symbols | [#1009](https://github.com/FriendsofECCE/ECCE/issues/1009), [#991](https://github.com/FriendsofECCE/ECCE/issues/991) | 9.5.3 |
-| QSAR: each column explained; a readable report (summary in words, copyable tables, VIP, scree plot, plots with hover and round ticks) | [#1011](https://github.com/FriendsofECCE/ECCE/issues/1011), [#1012](https://github.com/FriendsofECCE/ECCE/issues/1012) | 9.5.3 |
-| Diffraction: zoom and pan in the detector frame, precession and fibre images | [#1014](https://github.com/FriendsofECCE/ECCE/issues/1014) | 9.5.3 |
-| Geometry Step Plots only without a Geometry Trace; Reaction overview Copy Details | [#1008](https://github.com/FriendsofECCE/ECCE/issues/1008), [#899](https://github.com/FriendsofECCE/ECCE/issues/899) | 9.5.3 |
-| Diffraction as a docked Properties pane: Pattern breakout window, automatic recalculation, Options windows per view, hover tooltips; \|F\| and extinct flags in detector frames | [#1013](https://github.com/FriendsofECCE/ECCE/issues/1013) | 9.5.3 |
-| Stress tensor shown on the cell: principal stresses as arrows, pressure, von Mises and shear | [#1015](https://github.com/FriendsofECCE/ECCE/issues/1015) | 9.5.3 |
-| Organizer menus: a help page for the menu bar, toolbar and Preferences; right-click page completed | [#1020](https://github.com/FriendsofECCE/ECCE/issues/1020) | 9.5.3 |
-| Broker sockets no longer inherited by job programs and terminals | [#1025](https://github.com/FriendsofECCE/ECCE/issues/1025) | 9.5.3 |
-| Launch: regression test for input lines of any length (fix already on main) | [#957](https://github.com/FriendsofECCE/ECCE/issues/957) | 9.5.3 |
-| Windows: local sessions use the broker built into ECCE (as in 9.4.15) | [#990](https://github.com/FriendsofECCE/ECCE/issues/990) | 9.5.3 |
+| File > Save Image...: print-quality PNG of the 3-D view (1x, 2x, 4x; blended transparency, smooth edges, no corner text) | [#1059](https://github.com/FriendsofECCE/ECCE/issues/1059) | 9.6.0 |
+| ORCA numerical frequencies write NumFreq alone, so B3LYP Raman runs | [#1058](https://github.com/FriendsofECCE/ECCE/issues/1058) | 9.6.0 |
+| launchjob -pipe removes only a FIFO or ECCE's own credentials file, never a device or the caller's file | [#1060](https://github.com/FriendsofECCE/ECCE/issues/1060) | 9.6.0 |
+| results.h5 for an ORCA basis named only on the route card; ECP cores recorded | [#1055](https://github.com/FriendsofECCE/ECCE/issues/1055) | 9.6.0 |
+| ecce-npa and the Viewer row 'Natural (NPA) Charges, computed by ECCE' | [#1054](https://github.com/FriendsofECCE/ECCE/issues/1054) | 9.6.0 |
+| Builder script: constraints scan for relaxed scans | [#1053](https://github.com/FriendsofECCE/ECCE/issues/1053) | 9.6.0 |
+| Readers take lines of any length (calculation import, trajectories, properties, PDB, CAR, XYZ, MVM, basis, settings); NWChem trajectories accept lowercase 'f' | [#1026](https://github.com/FriendsofECCE/ECCE/issues/1026), [#1045](https://github.com/FriendsofECCE/ECCE/issues/1045), [#1070](https://github.com/FriendsofECCE/ECCE/issues/1070) | 9.6.0 |
+| Preferences > Codes: choose which codes are offered for new calculations | [#1049](https://github.com/FriendsofECCE/ECCE/issues/1049) | 9.6.0 |
+| Geometry Trace axis titles; MO graph views keep a usable height at 1366x768 | [#1041](https://github.com/FriendsofECCE/ECCE/issues/1041), [#1057](https://github.com/FriendsofECCE/ECCE/issues/1057) | 9.6.0 |
+| Vibrational Frequencies: a note on small imaginary modes after an xTB GeoVib | [#1042](https://github.com/FriendsofECCE/ECCE/issues/1042) | 9.6.0 |
+| Make Workflow... selects the moved calculation; Basis Set Tool opens at the size of its content | [#1010](https://github.com/FriendsofECCE/ECCE/issues/1010), [#1029](https://github.com/FriendsofECCE/ECCE/issues/1029) | 9.6.0 |
+| Test fixes: Xvfb never :0, mqtt-builtin-interop, constraints helper link, headless MO capture frame, launchjob -pipe wait | [#1024](https://github.com/FriendsofECCE/ECCE/issues/1024), [#1027](https://github.com/FriendsofECCE/ECCE/issues/1027), [#1023](https://github.com/FriendsofECCE/ECCE/issues/1023), [#1056](https://github.com/FriendsofECCE/ECCE/issues/1056), [#1047](https://github.com/FriendsofECCE/ECCE/issues/1047) | 9.6.0 |
+| Linux and macOS: local sessions use ECCE's own broker; servers keep Mosquitto | [#1007](https://github.com/FriendsofECCE/ECCE/issues/1007) | 9.6.0 |
+| Builder: no black flash when a large PDB is loaded | [#999](https://github.com/FriendsofECCE/ECCE/issues/999) | 9.6.0 |
+| Diffraction: Debye scattering of molecules and clusters; helical fibre transform (clean B-DNA and α-helix layer lines); readable labels and symbols | [#1009](https://github.com/FriendsofECCE/ECCE/issues/1009), [#991](https://github.com/FriendsofECCE/ECCE/issues/991) | 9.6.0 |
+| QSAR: each column explained; a readable report (summary in words, copyable tables, VIP, scree plot, plots with hover and round ticks) | [#1011](https://github.com/FriendsofECCE/ECCE/issues/1011), [#1012](https://github.com/FriendsofECCE/ECCE/issues/1012) | 9.6.0 |
+| Diffraction: zoom and pan in the detector frame, precession and fibre images | [#1014](https://github.com/FriendsofECCE/ECCE/issues/1014) | 9.6.0 |
+| Geometry Step Plots only without a Geometry Trace; Reaction overview Copy Details | [#1008](https://github.com/FriendsofECCE/ECCE/issues/1008), [#899](https://github.com/FriendsofECCE/ECCE/issues/899) | 9.6.0 |
+| Diffraction as a docked Properties pane: Pattern breakout window, automatic recalculation, Options windows per view, hover tooltips; \|F\| and extinct flags in detector frames | [#1013](https://github.com/FriendsofECCE/ECCE/issues/1013) | 9.6.0 |
+| Stress tensor shown on the cell: principal stresses as arrows, pressure, von Mises and shear | [#1015](https://github.com/FriendsofECCE/ECCE/issues/1015) | 9.6.0 |
+| Organizer menus: a help page for the menu bar, toolbar and Preferences; right-click page completed | [#1020](https://github.com/FriendsofECCE/ECCE/issues/1020) | 9.6.0 |
+| Broker sockets no longer inherited by job programs and terminals | [#1025](https://github.com/FriendsofECCE/ECCE/issues/1025) | 9.6.0 |
+| Launch: regression test for input lines of any length (fix already on main) | [#957](https://github.com/FriendsofECCE/ECCE/issues/957) | 9.6.0 |
+| Windows: local sessions use the broker built into ECCE (as in 9.4.15) | [#990](https://github.com/FriendsofECCE/ECCE/issues/990) | 9.6.0 |
 
 ## Next, in order
 
@@ -58,11 +69,11 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | 3 | Theory and Runtype details and the other wxPython windows in C++ (needed for the tabbed Set-up layout; code packs stay files only) | [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.5.x |
 | 3c | Perl job monitor and machine-registration scripts to Python (no Perl in the Windows package) | [#868](https://github.com/FriendsofECCE/ECCE/issues/868) | 9.5.x |
 | 3d | Code signing groundwork: inventory of bundled binaries; static linking of the MinGW runtime and libraries | [#1028](https://github.com/FriendsofECCE/ECCE/issues/1028) | 9.5.x |
-| 3a | Bugs: Basis Set Tool opens too large ([#1029](https://github.com/FriendsofECCE/ECCE/issues/1029), Codex working on it); test displays never :0; mqtt-builtin-interop; apps_builder_constraints helper link | [#995](https://github.com/FriendsofECCE/ECCE/issues/995), [#1024](https://github.com/FriendsofECCE/ECCE/issues/1024), [#1027](https://github.com/FriendsofECCE/ECCE/issues/1027), [#1023](https://github.com/FriendsofECCE/ECCE/issues/1023) | 9.5.3 |
-| 3b | Diffraction examples (A/B-DNA, coiled coil, β-sheets, collagen, polymers); stress arrows hidden by atoms (mock-ups first) | [#1016](https://github.com/FriendsofECCE/ECCE/issues/1016), [#1021](https://github.com/FriendsofECCE/ECCE/issues/1021) | 9.5.3 |
+| 3a | Bugs: the last GTK spin-control warning at Builder start | [#995](https://github.com/FriendsofECCE/ECCE/issues/995) | 9.6.0 |
+| 3b | Diffraction examples (A/B-DNA, coiled coil, β-sheets, collagen, polymers); stress arrows hidden by atoms (mock-ups first) | [#1016](https://github.com/FriendsofECCE/ECCE/issues/1016), [#1021](https://github.com/FriendsofECCE/ECCE/issues/1021) | 9.6.0 |
 | 3e | LAMMPS as a supported code; ECCE-MD (teaching-scale classical MD built in); then ECCE-PW (teaching-scale plane-wave DFT built in, after the results file and native MACE) | [#1030](https://github.com/FriendsofECCE/ECCE/issues/1030), [#1031](https://github.com/FriendsofECCE/ECCE/issues/1031), [#1032](https://github.com/FriendsofECCE/ECCE/issues/1032) | 9.5.x |
-| 4 | Fragment-orbital diagram window: mock-ups from a real calculation in the agreed style, then the window; Reaction overview text (design question) | [#930](https://github.com/FriendsofECCE/ECCE/issues/930), [#899](https://github.com/FriendsofECCE/ECCE/issues/899) | 9.5.3 |
-| 5 | Viewer: a better-looking Wireframe (mock-ups first) | [#1005](https://github.com/FriendsofECCE/ECCE/issues/1005) | 9.5.3 |
+| 4 | Fragment-orbital diagram window: mock-ups from a real calculation in the agreed style, then the window; Reaction overview text (design question) | [#930](https://github.com/FriendsofECCE/ECCE/issues/930), [#899](https://github.com/FriendsofECCE/ECCE/issues/899) | 9.6.0 |
+| 5 | Viewer: a better-looking Wireframe (mock-ups first) | [#1005](https://github.com/FriendsofECCE/ECCE/issues/1005) | 9.6.0 |
 | 6 | Command line: put a file on a registered machine and run a command there | [#1002](https://github.com/FriendsofECCE/ECCE/issues/1002) | 9.5.x |
 | 7 | Teaching profiles: a course code that hides menu items, panels and codes (design on the issue; stage 1 next after the solvent Hessian) | [#953](https://github.com/FriendsofECCE/ECCE/issues/953) | 9.5.x |
 | 8 | ECCE-QM after the closed-shell DFT Hessian: open-shell and solvent Hessian, then CIS/TD-DFT, then range-separated hybrids | [#394](https://github.com/FriendsofECCE/ECCE/issues/394), [#454](https://github.com/FriendsofECCE/ECCE/issues/454), [#563](https://github.com/FriendsofECCE/ECCE/issues/563) | 9.5.x |
