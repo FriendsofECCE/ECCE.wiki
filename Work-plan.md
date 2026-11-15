@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-15 22:25 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-15 22:46 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -18,7 +18,6 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
-| Builder: a Properties pane docked back to the side column goes under the Properties list, never above it | [#1073](https://github.com/FriendsofECCE/ECCE/issues/1073) | 9.6.0 |
 | ECCE as one program, stage 2: Builder, Calculation Editor, Basis Set Tool, MD editors and MD Prepare open as tabs. Set-up tab layout fixed at the default size and at 1024 px ([#1062](https://github.com/FriendsofECCE/ECCE/issues/1062)); now verifying that nothing changes with one-process mode off, before the tabs branch goes to main behind ECCE_ONE_PROCESS ([#1061](https://github.com/FriendsofECCE/ECCE/issues/1061)) | [#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1061](https://github.com/FriendsofECCE/ECCE/issues/1061), [#1062](https://github.com/FriendsofECCE/ECCE/issues/1062) | 9.6.0 |
 | Quantum ESPRESSO on a cluster: a pseudopotential directory per machine in Register Machines, written into the deck at launch; a warning before launch when files the deck names are missing there (done on its branch; merges once the full test run of main shows whether machregister_gui fails there too) | [#989](https://github.com/FriendsofECCE/ECCE/issues/989) | 9.6.0 |
 | Results file: CP2K converter done; automatic conversion after a CP2K job waits on molecular CP2K input (decision) | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
@@ -36,6 +35,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
+| Builder: a pane docked into the side column goes under the Properties list, also when dropped on its top edge; Dock shows the re-docked pane | [#1073](https://github.com/FriendsofECCE/ECCE/issues/1073) | 9.6.0 |
 | ELF and LOL surfaces closed (no torn sheets); surface mesh check for tests | [#1076](https://github.com/FriendsofECCE/ECCE/issues/1076) | 9.6.0 |
 | File > Save Image...: print-quality PNG of the 3-D view (1x, 2x, 4x; blended transparency, smooth edges, no corner text) | [#1059](https://github.com/FriendsofECCE/ECCE/issues/1059) | 9.6.0 |
 | ORCA numerical frequencies write NumFreq alone, so B3LYP Raman runs | [#1058](https://github.com/FriendsofECCE/ECCE/issues/1058) | 9.6.0 |
