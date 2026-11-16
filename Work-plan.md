@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-16 13:10 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-16 13:40 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -18,7 +18,6 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
-| ECCE as one program: popup menus and secondary windows of tools in tabs | [#1068](https://github.com/FriendsofECCE/ECCE/issues/1068), [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.6.0 |
 | Organizer: listing an SSH folder is very slow (one round trip per entry) | [#1082](https://github.com/FriendsofECCE/ECCE/issues/1082) | 9.6.0 |
 | Run folders on a cluster are complete ECCE calculations (a marked copy; the original stays in Local data) | [#1083](https://github.com/FriendsofECCE/ECCE/issues/1083) | 9.6.0 |
 | ECCE as one program: the remaining tools (Register Machines, periodic table, thermochemistry, MD analysis, ...) into the one process | [#1066](https://github.com/FriendsofECCE/ECCE/issues/1066), [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.6.0 |
@@ -38,6 +37,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | Item | Issues | Release |
 |---|---|---|
 | Builder: a turned view lit from the camera; Save Image at 2x/4x draws the orbital surface on a finer grid | [#1075](https://github.com/FriendsofECCE/ECCE/issues/1075) | 9.6.0 |
+| ECCE as one program: popup menus and secondary windows of tools in tabs | [#1068](https://github.com/FriendsofECCE/ECCE/issues/1068) | 9.6.0 |
 | Organizer: busy cursor and status line at once after clicking a tool, a 'Starting…' window after 1.5 s, a note after 30 s | [#1071](https://github.com/FriendsofECCE/ECCE/issues/1071) | 9.6.0 |
 | ECCE as one program, stage 2: Builder, Calculation Editor, Basis Set Tool, MD editors and MD Prepare open as tabs (behind ECCE_ONE_PROCESS=1; without it ECCE works as before) | [#1061](https://github.com/FriendsofECCE/ECCE/issues/1061), [#1062](https://github.com/FriendsofECCE/ECCE/issues/1062), [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.6.0 |
 | Properties list: Vibrational spectra, Electronic spectra, Magnetic resonance, Diffraction and scattering as groups | [#1079](https://github.com/FriendsofECCE/ECCE/issues/1079) | 9.6.0 |
