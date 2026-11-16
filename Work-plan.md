@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-16 09:20 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-16 10:40 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -18,7 +18,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
-| Organizer: feedback after clicking a tool (busy cursor and status line at once, a small 'Starting…' window if it takes longer than about 1.5 s) | [#1071](https://github.com/FriendsofECCE/ECCE/issues/1071) | 9.6.0 |
+| Builder: a turned view lit from the camera (rotate hooks and saved images); finer surface mesh for saved images | [#1075](https://github.com/FriendsofECCE/ECCE/issues/1075) | 9.6.0 |
 | Results file: CP2K converter done; automatic conversion after a CP2K job waits on molecular CP2K input (decision) | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | MACE stage 2 done on branches (2A Set up, Vibration; 2B ECCE's own optimiser, cell relaxation and MD in place of ASE; 2C site screening with a Sites table), not merged | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
 | Teaching-lab run-through in ECCE (Gaussian 16 scan, QST3, IRC, thermochemistry, Raman); umbrella sampling itself is in 9.5.2 | [#762](https://github.com/FriendsofECCE/ECCE/issues/762), [#564](https://github.com/FriendsofECCE/ECCE/issues/564) | 9.5.x (course mid-February 2027) |
@@ -34,6 +34,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
+| Organizer: busy cursor and status line at once after clicking a tool, a 'Starting…' window after 1.5 s, a note after 30 s | [#1071](https://github.com/FriendsofECCE/ECCE/issues/1071) | 9.6.0 |
 | ECCE as one program, stage 2: Builder, Calculation Editor, Basis Set Tool, MD editors and MD Prepare open as tabs (behind ECCE_ONE_PROCESS=1; without it ECCE works as before) | [#1061](https://github.com/FriendsofECCE/ECCE/issues/1061), [#1062](https://github.com/FriendsofECCE/ECCE/issues/1062), [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.6.0 |
 | Properties list: Vibrational spectra, Electronic spectra, Magnetic resonance, Diffraction and scattering as groups | [#1079](https://github.com/FriendsofECCE/ECCE/issues/1079) | 9.6.0 |
 | Density of States (OPDOS): A's selection takes atoms from B (and the other way round); settings under Options; both plots in a window | [#1078](https://github.com/FriendsofECCE/ECCE/issues/1078) | 9.6.0 |
@@ -72,7 +73,6 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | # | Item | Issues | Release |
 |---|---|---|---|
 | 0b | Builder: the Properties list stays on top when a pane is docked back; Displace...: a default amplitude that leaves a soft mode (decision on the issue) | [#1073](https://github.com/FriendsofECCE/ECCE/issues/1073), [#1072](https://github.com/FriendsofECCE/ECCE/issues/1072) | 9.6.0 |
-| 0d | Builder: a turned view lit from the camera (rotate hooks and saved images); finer surface mesh for saved images | [#1075](https://github.com/FriendsofECCE/ECCE/issues/1075) | 9.6.0 |
 | 1 | Results file (results.h5) for all codes, the base other work builds on | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | 2 | MACE evaluated by ECCE's own C++ (no PyTorch) | [#955](https://github.com/FriendsofECCE/ECCE/issues/955) | 9.5.x |
 | 3 | Theory and Runtype details and the other wxPython windows in C++ (needed for the tabbed Set-up layout; code packs stay files only) | [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.5.x |
