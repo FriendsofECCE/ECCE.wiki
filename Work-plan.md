@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-16 23:20 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-17 00:05 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -19,6 +19,11 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | Item | Issues | Release |
 |---|---|---|
 | Organizer: listing an SSH folder is very slow (one round trip per entry) | [#1082](https://github.com/FriendsofECCE/ECCE/issues/1082) | 9.6.0 |
+| ECCE as one program: the Organizer as one tab under a main window (plan on the issue; steps 1–2 being built) | [#1065](https://github.com/FriendsofECCE/ECCE/issues/1065) | 9.6.0 |
+| ECCE as one program: basis panel in the Set-up tab, stage 2 (per-element sets, ECPs, fitting sets) | [#1063](https://github.com/FriendsofECCE/ECCE/issues/1063) | 9.6.0 |
+| ECCE as one program: the launch panel in the Set-up tab follows new machines and state changes | [#1064](https://github.com/FriendsofECCE/ECCE/issues/1064) | 9.6.0 |
+| ECCE as one program: Windows and macOS (one icon, Quit ends ECCE, single instance, file types), checked on the test machines | [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069) | 9.6.0 |
+| Builder: Cut Cluster (a capped cluster from a periodic structure) | [#1033](https://github.com/FriendsofECCE/ECCE/issues/1033) | 9.5.x |
 | Run folders on a cluster are complete ECCE calculations (a marked copy; the original stays in Local data) | [#1083](https://github.com/FriendsofECCE/ECCE/issues/1083) | 9.6.0 |
 | ECCE as one program: the remaining tools (Register Machines, thermochemistry, MD analysis, ...) into the one process; Periodic Table and Machine Browser done | [#1066](https://github.com/FriendsofECCE/ECCE/issues/1066), [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.6.0 |
 | Results file: CP2K converter done; automatic conversion after a CP2K job waits on molecular CP2K input (decision) | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
@@ -29,7 +34,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | MO diagram of a complex from its fragment calculations (research-style look, separate from the Builder's teaching diagram) | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162) | 9.5.x |
 | H₂ potential curve and chirality examples: H₂ part done; chirality waits for the chiroptical spectra | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
 | QSAR next stage: PCA and PLS compared with scikit-learn in the tests | [#961](https://github.com/FriendsofECCE/ECCE/issues/961) | 9.5.x |
-| Builder: the last GTK spin-control warning at start: the fix on its branch breaks two Organizer tests; needs another approach | [#995](https://github.com/FriendsofECCE/ECCE/issues/995) | 9.6.0 |
+| Builder: the last GTK spin-control warning at start: second approach (fix at the spin control) being tested | [#995](https://github.com/FriendsofECCE/ECCE/issues/995) | 9.6.0 |
 | QSAR as one window per folder (Table, PCA, PLS tabs), headings in words; brought up to date with main, presentation features ported, tests running | [#996](https://github.com/FriendsofECCE/ECCE/issues/996) | 9.5.x |
 | Diffraction research parts (patterns that look like measurements, publication output) | [#985](https://github.com/FriendsofECCE/ECCE/issues/985) | 9.5.x |
 
@@ -83,7 +88,6 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | # | Item | Issues | Release |
 |---|---|---|---|
 | 0b | Builder Displace...: a default amplitude that leaves a soft mode (decision on the issue) | [#1072](https://github.com/FriendsofECCE/ECCE/issues/1072) | 9.6.0 |
-| 0c | Builder: cut a cluster out of a periodic structure and cap it | [#1033](https://github.com/FriendsofECCE/ECCE/issues/1033) | 9.5.x |
 | 0c | CP2K: what is still missing after the first version (cell optimisation, MD, k-points, ...) | [#412](https://github.com/FriendsofECCE/ECCE/issues/412) | 9.5.x |
 | 1 | Results file (results.h5) for all codes, the base other work builds on | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | 2 | MACE evaluated by ECCE's own C++ (no PyTorch) | [#955](https://github.com/FriendsofECCE/ECCE/issues/955) | 9.5.x |
