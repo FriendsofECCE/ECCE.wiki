@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-16 11:45 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-16 12:05 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -20,6 +20,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 |---|---|---|
 | ECCE as one program: popup menus and secondary windows of tools in tabs | [#1068](https://github.com/FriendsofECCE/ECCE/issues/1068), [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.6.0 |
 | Organizer: listing an SSH folder is very slow (one round trip per entry) | [#1082](https://github.com/FriendsofECCE/ECCE/issues/1082) | 9.6.0 |
+| Run folders on a cluster are complete ECCE calculations (a marked copy; the original stays in Local data) | [#1083](https://github.com/FriendsofECCE/ECCE/issues/1083) | 9.6.0 |
 | Results file: CP2K converter done; automatic conversion after a CP2K job waits on molecular CP2K input (decision) | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | MACE stage 2 done on branches (2A Set up, Vibration; 2B ECCE's own optimiser, cell relaxation and MD in place of ASE; 2C site screening with a Sites table), not merged | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
 | Teaching-lab run-through in ECCE (Gaussian 16 scan, QST3, IRC, thermochemistry, Raman); umbrella sampling itself is in 9.5.2 | [#762](https://github.com/FriendsofECCE/ECCE/issues/762), [#564](https://github.com/FriendsofECCE/ECCE/issues/564) | 9.5.x (course mid-February 2027) |
@@ -74,7 +75,6 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 0a | Run folders on a cluster are complete ECCE calculations (after the SSH listing speed-up) | [#1083](https://github.com/FriendsofECCE/ECCE/issues/1083) | 9.6.0 |
 | 0b | Organizer: view the text of a file in a local or SSH folder | [#1084](https://github.com/FriendsofECCE/ECCE/issues/1084) | 9.6.0 |
 | 0b | Builder: the Properties list stays on top when a pane is docked back; Displace...: a default amplitude that leaves a soft mode (decision on the issue) | [#1073](https://github.com/FriendsofECCE/ECCE/issues/1073), [#1072](https://github.com/FriendsofECCE/ECCE/issues/1072) | 9.6.0 |
 | 1 | Results file (results.h5) for all codes, the base other work builds on | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
