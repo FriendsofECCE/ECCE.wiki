@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-15 22:46 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-16 06:45 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -18,8 +18,8 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
-| ECCE as one program, stage 2: Builder, Calculation Editor, Basis Set Tool, MD editors and MD Prepare open as tabs. Set-up tab layout fixed at the default size and at 1024 px ([#1062](https://github.com/FriendsofECCE/ECCE/issues/1062)); now verifying that nothing changes with one-process mode off, before the tabs branch goes to main behind ECCE_ONE_PROCESS ([#1061](https://github.com/FriendsofECCE/ECCE/issues/1061)) | [#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1061](https://github.com/FriendsofECCE/ECCE/issues/1061), [#1062](https://github.com/FriendsofECCE/ECCE/issues/1062) | 9.6.0 |
-| Quantum ESPRESSO on a cluster: a pseudopotential directory per machine in Register Machines, written into the deck at launch; a warning before launch when files the deck names are missing there (done on its branch; merges once the full test run of main shows whether machregister_gui fails there too) | [#989](https://github.com/FriendsofECCE/ECCE/issues/989) | 9.6.0 |
+| ECCE as one program, stage 2: Builder, Calculation Editor, Basis Set Tool, MD editors and MD Prepare open as tabs. Set-up tab layout fixed at the default size and at 1024 px ([#1062](https://github.com/FriendsofECCE/ECCE/issues/1062)); the Basis Set Tool size test fails on the tabs branch but passes on main, so that is fixed before the branch goes to main behind ECCE_ONE_PROCESS ([#1061](https://github.com/FriendsofECCE/ECCE/issues/1061)) | [#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1061](https://github.com/FriendsofECCE/ECCE/issues/1061), [#1062](https://github.com/FriendsofECCE/ECCE/issues/1062) | 9.6.0 |
+| Density Profile: only the top line (mode, From/to) visible; the other controls under Options | [#1074](https://github.com/FriendsofECCE/ECCE/issues/1074) | 9.6.0 |
 | Results file: CP2K converter done; automatic conversion after a CP2K job waits on molecular CP2K input (decision) | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | MACE stage 2 done on branches (2A Set up, Vibration; 2B ECCE's own optimiser, cell relaxation and MD in place of ASE; 2C site screening with a Sites table), not merged | [#728](https://github.com/FriendsofECCE/ECCE/issues/728) | 9.5.x |
 | Teaching-lab run-through in ECCE (Gaussian 16 scan, QST3, IRC, thermochemistry, Raman); umbrella sampling itself is in 9.5.2 | [#762](https://github.com/FriendsofECCE/ECCE/issues/762), [#564](https://github.com/FriendsofECCE/ECCE/issues/564) | 9.5.x (course mid-February 2027) |
@@ -35,6 +35,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
+| Quantum ESPRESSO on a cluster: a pseudopotential directory per machine in Register Machines, written into pseudo_dir at launch; a warning before launch when files the deck names are missing there | [#989](https://github.com/FriendsofECCE/ECCE/issues/989) | 9.6.0 |
 | Builder: a pane docked into the side column goes under the Properties list, also when dropped on its top edge; Dock shows the re-docked pane | [#1073](https://github.com/FriendsofECCE/ECCE/issues/1073) | 9.6.0 |
 | ELF and LOL surfaces closed (no torn sheets); surface mesh check for tests | [#1076](https://github.com/FriendsofECCE/ECCE/issues/1076) | 9.6.0 |
 | File > Save Image...: print-quality PNG of the 3-D view (1x, 2x, 4x; blended transparency, smooth edges, no corner text) | [#1059](https://github.com/FriendsofECCE/ECCE/issues/1059) | 9.6.0 |
@@ -68,7 +69,6 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 |---|---|---|---|
 | 0 | Organizer: feedback after clicking a tool (busy cursor and status line at once, a small 'Starting…' window if it takes longer than about 1.5 s) | [#1071](https://github.com/FriendsofECCE/ECCE/issues/1071) | 9.6.0 |
 | 0b | Builder: the Properties list stays on top when a pane is docked back; Displace...: a default amplitude that leaves a soft mode (decision on the issue) | [#1073](https://github.com/FriendsofECCE/ECCE/issues/1073), [#1072](https://github.com/FriendsofECCE/ECCE/issues/1072) | 9.6.0 |
-| 0c | Density Profile: only the top line (mode, From/to) visible; the other controls under Options | [#1074](https://github.com/FriendsofECCE/ECCE/issues/1074) | 9.6.0 |
 | 0d | Builder: a turned view lit from the camera (rotate hooks and saved images); finer surface mesh for saved images | [#1075](https://github.com/FriendsofECCE/ECCE/issues/1075) | 9.6.0 |
 | 0e | Density Map: a Fill tick that colours the map between the contours (two signs for orbitals, viridis for densities) | [#1077](https://github.com/FriendsofECCE/ECCE/issues/1077) | 9.6.0 |
 | 0f | Density of States (OPDOS): A's selection takes atoms from B; settings under Options; plots in a window | [#1078](https://github.com/FriendsofECCE/ECCE/issues/1078) | 9.6.0 |
