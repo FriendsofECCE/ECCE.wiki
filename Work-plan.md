@@ -32,7 +32,6 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | Builder: the last GTK spin-control warning at start: the fix on its branch breaks two Organizer tests; needs another approach | [#995](https://github.com/FriendsofECCE/ECCE/issues/995) | 9.6.0 |
 | QSAR as one window per folder (Table, PCA, PLS tabs), headings in words; brought up to date with main, presentation features ported, tests running | [#996](https://github.com/FriendsofECCE/ECCE/issues/996) | 9.5.x |
 | Organizer: New from This → Rerun renamed Duplicate; Reset for Rerun in a calculation's right-click menu | [#1089](https://github.com/FriendsofECCE/ECCE/issues/1089) | 9.6.0 |
-| Builder: rotate, zoom and view-all have no effect in an MOs-panel scene | [#1090](https://github.com/FriendsofECCE/ECCE/issues/1090) | 9.5.x |
 | Diffraction research parts (patterns that look like measurements, publication output) | [#985](https://github.com/FriendsofECCE/ECCE/issues/985) | 9.5.x |
 
 ## Ready, not released
@@ -76,6 +75,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | Windows: local sessions use the broker built into ECCE (as in 9.4.15) | [#990](https://github.com/FriendsofECCE/ECCE/issues/990) | 9.6.0 |
 | Organizer: view the text of a file in a local or SSH folder | [#1084](https://github.com/FriendsofECCE/ECCE/issues/1084) | 9.6.0 |
 | Organizer: right-click an output file → Import as Calculation (local folders tested; SSH folders untested) | [#1092](https://github.com/FriendsofECCE/ECCE/issues/1092) | 9.6.0 |
+| Builder: saveimage draws the view a scene script turned (rotate/zoom had no effect in saved images) | [#1090](https://github.com/FriendsofECCE/ECCE/issues/1090) | 9.5.x |
 | MD analysis: speed summary in words, most probable speed as vₚ | [#1093](https://github.com/FriendsofECCE/ECCE/issues/1093) | 9.5.x |
 
 ## Next, in order
