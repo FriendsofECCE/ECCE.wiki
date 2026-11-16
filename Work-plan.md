@@ -82,7 +82,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | # | Item | Issues | Release |
 |---|---|---|---|
-| 0b | Builder: the Properties list stays on top when a pane is docked back; Displace...: a default amplitude that leaves a soft mode (decision on the issue) | [#1073](https://github.com/FriendsofECCE/ECCE/issues/1073), [#1072](https://github.com/FriendsofECCE/ECCE/issues/1072) | 9.6.0 |
+| 0b | Builder Displace...: a default amplitude that leaves a soft mode (decision on the issue) | [#1072](https://github.com/FriendsofECCE/ECCE/issues/1072) | 9.6.0 |
 | 1 | Results file (results.h5) for all codes, the base other work builds on | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | 2 | MACE evaluated by ECCE's own C++ (no PyTorch) | [#955](https://github.com/FriendsofECCE/ECCE/issues/955) | 9.5.x |
 | 3 | Theory and Runtype details and the other wxPython windows in C++ (needed for the tabbed Set-up layout; code packs stay files only) | [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.5.x |
