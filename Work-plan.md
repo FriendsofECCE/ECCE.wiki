@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-16 23:00 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-16 23:20 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -83,6 +83,8 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | # | Item | Issues | Release |
 |---|---|---|---|
 | 0b | Builder Displace...: a default amplitude that leaves a soft mode (decision on the issue) | [#1072](https://github.com/FriendsofECCE/ECCE/issues/1072) | 9.6.0 |
+| 0c | Builder: cut a cluster out of a periodic structure and cap it | [#1033](https://github.com/FriendsofECCE/ECCE/issues/1033) | 9.5.x |
+| 0c | CP2K: what is still missing after the first version (cell optimisation, MD, k-points, ...) | [#412](https://github.com/FriendsofECCE/ECCE/issues/412) | 9.5.x |
 | 1 | Results file (results.h5) for all codes, the base other work builds on | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
 | 2 | MACE evaluated by ECCE's own C++ (no PyTorch) | [#955](https://github.com/FriendsofECCE/ECCE/issues/955) | 9.5.x |
 | 3 | Theory and Runtype details and the other wxPython windows in C++ (needed for the tabbed Set-up layout; code packs stay files only) | [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.5.x |
