@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-16 14:20 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-16 18:05 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -29,7 +29,9 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | MO diagram of a complex from its fragment calculations (research-style look, separate from the Builder's teaching diagram) | [#201](https://github.com/FriendsofECCE/ECCE/issues/201), [#162](https://github.com/FriendsofECCE/ECCE/issues/162) | 9.5.x |
 | H₂ potential curve and chirality examples: H₂ part done; chirality waits for the chiroptical spectra | [#858](https://github.com/FriendsofECCE/ECCE/issues/858) | 9.5.x |
 | QSAR next stage: PCA and PLS compared with scikit-learn in the tests | [#961](https://github.com/FriendsofECCE/ECCE/issues/961) | 9.5.x |
-| Builder: the last GTK spin-control warning at start: fixed on its branch, tests running | [#995](https://github.com/FriendsofECCE/ECCE/issues/995) | 9.6.0 |
+| Builder: the last GTK spin-control warning at start: the fix on its branch breaks two Organizer tests; needs another approach | [#995](https://github.com/FriendsofECCE/ECCE/issues/995) | 9.6.0 |
+| QSAR as one window per folder (Table, PCA, PLS tabs), headings in words; brought up to date with main, presentation features ported, tests running | [#996](https://github.com/FriendsofECCE/ECCE/issues/996) | 9.5.x |
+| Organizer: New from This → Rerun renamed Duplicate; Reset for Rerun in a calculation's right-click menu | [#1089](https://github.com/FriendsofECCE/ECCE/issues/1089) | 9.6.0 |
 | Diffraction research parts (patterns that look like measurements, publication output) | [#985](https://github.com/FriendsofECCE/ECCE/issues/985) | 9.5.x |
 
 ## Ready, not released
