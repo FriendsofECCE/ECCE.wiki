@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-17 15:25 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-17 16:00 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -18,7 +18,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
-| Vibrational spectra: Experimental... reads JCAMP-DX (incl. NIST WebBook); calculated spectrum exported as JCAMP-DX (instrument formats later) | [#986](https://github.com/FriendsofECCE/ECCE/issues/986) | 9.5.x |
+| Vibrational spectra: JCAMP-DX read and export merged; instrument formats (OMNIC, OPUS, SPC, WDF) next | [#986](https://github.com/FriendsofECCE/ECCE/issues/986) | 9.5.x |
 | Organic reaction examples in ECCE-QM (hybrids via localised orbitals): E2 vs SN2 and keto–enol first; SN1/E1 pieces next | [#1098](https://github.com/FriendsofECCE/ECCE/issues/1098) | 9.5.x |
 | Counterpoise (BSSE) correction: ECCE-QM and ORCA merged (fragments, ghost atoms, the Counterpoise option, corrected ΔE); Gaussian 16 being tested; counterpoise single points on scans merged | [#1091](https://github.com/FriendsofECCE/ECCE/issues/1091) | 9.5.x |
 | Organizer: New from This → Rerun renamed Duplicate; Reset for Rerun in a calculation's right-click menu | [#1089](https://github.com/FriendsofECCE/ECCE/issues/1089) | 9.6.0 |
