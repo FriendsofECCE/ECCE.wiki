@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-17 00:26 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-17 05:39 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -17,11 +17,9 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 ## In progress
 
 | Item | Issues | Release |
+| Counterpoise (BSSE) correction: fragments, ghost atoms in ECCE-QM and ORCA, the Counterpoise option with corrected ΔE (being tested); Gaussian 16 and scans next | [#1091](https://github.com/FriendsofECCE/ECCE/issues/1091) | 9.5.x |
 |---|---|---|
-| Organizer: listing an SSH folder is very slow (one round trip per entry) | [#1082](https://github.com/FriendsofECCE/ECCE/issues/1082) | 9.6.0 |
 | ECCE as one program: the Organizer as one tab under a main window (plan on the issue; steps 1–2 being built) | [#1065](https://github.com/FriendsofECCE/ECCE/issues/1065) | 9.6.0 |
-| ECCE as one program: basis panel in the Set-up tab, stage 2 (per-element sets, ECPs, fitting sets) | [#1063](https://github.com/FriendsofECCE/ECCE/issues/1063) | 9.6.0 |
-| ECCE as one program: the launch panel in the Set-up tab follows new machines and state changes | [#1064](https://github.com/FriendsofECCE/ECCE/issues/1064) | 9.6.0 |
 | ECCE as one program: Windows and macOS (one icon, Quit ends ECCE, single instance, file types), checked on the test machines | [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069) | 9.6.0 |
 | Run folders on a cluster are complete ECCE calculations (a marked copy; the original stays in Local data) | [#1083](https://github.com/FriendsofECCE/ECCE/issues/1083) | 9.6.0 |
 | ECCE as one program: the remaining tools (Register Machines, thermochemistry, MD analysis, ...) into the one process; Periodic Table and Machine Browser done | [#1066](https://github.com/FriendsofECCE/ECCE/issues/1066), [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.6.0 |
@@ -39,6 +37,9 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 ## Ready, not released
 
 | Item | Issues | Release |
+| Organizer: an SSH folder lists in one batch per directory (fast on a cluster) | [#1082](https://github.com/FriendsofECCE/ECCE/issues/1082) | 9.6.0 |
+| ECCE as one program: basis panel in the Set-up tab, stage 2 merged (per-element sets, ECPs, fitting sets) | [#1063](https://github.com/FriendsofECCE/ECCE/issues/1063) | 9.6.0 |
+| ECCE as one program: the launch panel in the Set-up tab follows new machines and state changes | [#1064](https://github.com/FriendsofECCE/ECCE/issues/1064) | 9.6.0 |
 |---|---|---|
 | Builder: a turned view lit from the camera; Save Image at 2x/4x draws the orbital surface on a finer grid | [#1075](https://github.com/FriendsofECCE/ECCE/issues/1075) | 9.6.0 |
 | ECCE as one program: popup menus and secondary windows of tools in tabs | [#1068](https://github.com/FriendsofECCE/ECCE/issues/1068) | 9.6.0 |
