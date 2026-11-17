@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-17 10:11 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-17 11:45 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -17,8 +17,9 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 ## In progress
 
 | Item | Issues | Release |
-| Counterpoise (BSSE) correction: ECCE-QM and ORCA merged (fragments, ghost atoms, the Counterpoise option, corrected ΔE); Gaussian 16 being tested; counterpoise single points on scans in progress | [#1091](https://github.com/FriendsofECCE/ECCE/issues/1091) | 9.5.x |
 |---|---|---|
+| Counterpoise (BSSE) correction: ECCE-QM and ORCA merged (fragments, ghost atoms, the Counterpoise option, corrected ΔE); Gaussian 16 being tested; counterpoise single points on scans built, being tested | [#1091](https://github.com/FriendsofECCE/ECCE/issues/1091) | 9.5.x |
+| Organizer: New from This → Rerun renamed Duplicate; Reset for Rerun in a calculation's right-click menu | [#1089](https://github.com/FriendsofECCE/ECCE/issues/1089) | 9.6.0 |
 | ECCE as one program by default (ECCE_ONE_PROCESS=0 for separate windows), prepared on the one-program branch | [#1067](https://github.com/FriendsofECCE/ECCE/issues/1067) | 9.6.0 |
 | ECCE as one program: the Organizer as one tab under a main window (plan on the issue; steps 1–2 being built) | [#1065](https://github.com/FriendsofECCE/ECCE/issues/1065) | 9.6.0 |
 | ECCE as one program: Windows and macOS (one icon, Quit ends ECCE, single instance, file types), checked on the test machines | [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069) | 9.6.0 |
@@ -80,7 +81,6 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | Broker sockets no longer inherited by job programs and terminals | [#1025](https://github.com/FriendsofECCE/ECCE/issues/1025) | 9.6.0 |
 | Launch: regression test for input lines of any length (fix already on main) | [#957](https://github.com/FriendsofECCE/ECCE/issues/957) | 9.6.0 |
 | Windows: local sessions use the broker built into ECCE (as in 9.4.15) | [#990](https://github.com/FriendsofECCE/ECCE/issues/990) | 9.6.0 |
-| Organizer: New from This → Rerun renamed Duplicate; Reset for Rerun in a calculation's right-click menu | [#1089](https://github.com/FriendsofECCE/ECCE/issues/1089) | 9.6.0 |
 | QSAR as one window per folder (Table, PCA, PLS tabs), headings in words | [#996](https://github.com/FriendsofECCE/ECCE/issues/996) | 9.5.x |
 | 3-D viewer: white background by default | — | 9.5.x |
 | Builder: Cut Cluster (a capped cluster from a periodic structure) | [#1033](https://github.com/FriendsofECCE/ECCE/issues/1033) | 9.5.x |
