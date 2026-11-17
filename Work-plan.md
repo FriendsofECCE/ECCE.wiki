@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-17 05:39 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-17 05:51 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -19,6 +19,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | Item | Issues | Release |
 | Counterpoise (BSSE) correction: fragments, ghost atoms in ECCE-QM and ORCA, the Counterpoise option with corrected ΔE (being tested); Gaussian 16 and scans next | [#1091](https://github.com/FriendsofECCE/ECCE/issues/1091) | 9.5.x |
 |---|---|---|
+| ECCE as one program by default (ECCE_ONE_PROCESS=0 for separate windows), prepared on the one-program branch | [#1067](https://github.com/FriendsofECCE/ECCE/issues/1067) | 9.6.0 |
 | ECCE as one program: the Organizer as one tab under a main window (plan on the issue; steps 1–2 being built) | [#1065](https://github.com/FriendsofECCE/ECCE/issues/1065) | 9.6.0 |
 | ECCE as one program: Windows and macOS (one icon, Quit ends ECCE, single instance, file types), checked on the test machines | [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069) | 9.6.0 |
 | Run folders on a cluster are complete ECCE calculations (a marked copy; the original stays in Local data) | [#1083](https://github.com/FriendsofECCE/ECCE/issues/1083) | 9.6.0 |
