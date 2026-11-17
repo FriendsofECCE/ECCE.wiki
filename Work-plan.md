@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-17 21:35 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-17 22:02 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -21,7 +21,6 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | Vibrational spectra: JCAMP-DX read and export merged; instrument formats (OMNIC, OPUS, SPC, WDF) next | [#986](https://github.com/FriendsofECCE/ECCE/issues/986) | 9.5.x |
 | Organic reaction examples in ECCE-QM (hybrids via localised orbitals): E2 vs SN2 and keto–enol first; SN1/E1 pieces next | [#1098](https://github.com/FriendsofECCE/ECCE/issues/1098) | 9.5.x |
 | Counterpoise (BSSE) correction: ECCE-QM, ORCA and Gaussian 16 merged (fragments, ghost atoms, the Counterpoise option, corrected ΔE), counterpoise single points on scans merged; greying the option when it cannot apply needs rework | [#1091](https://github.com/FriendsofECCE/ECCE/issues/1091) | 9.5.x |
-| Copy/move between Local data and SSH folders fails ("not in this session"); being fixed | [#1104](https://github.com/FriendsofECCE/ECCE/issues/1104) | 9.5.x |
 | Two app tests fail on main (Preferences Data page hook, blank ensemble thumbnails); being fixed | [#1103](https://github.com/FriendsofECCE/ECCE/issues/1103) | 9.5.x |
 | Organizer: New from This → Rerun renamed Duplicate; Reset for Rerun in a calculation's right-click menu | [#1089](https://github.com/FriendsofECCE/ECCE/issues/1089) | 9.6.0 |
 | ECCE as one program by default (ECCE_ONE_PROCESS=0 for separate windows): done on its branch, lands with the one-program stack; session-end checks in the three deployment modes still to run | [#1067](https://github.com/FriendsofECCE/ECCE/issues/1067) | 9.6.0 |
