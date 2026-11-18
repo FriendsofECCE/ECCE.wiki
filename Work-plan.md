@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-18 22:16 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-18 22:25 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -25,6 +25,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | Organizer: New from This → Rerun renamed Duplicate; Reset for Rerun in a calculation's right-click menu | [#1089](https://github.com/FriendsofECCE/ECCE/issues/1089) | 9.6.0 |
 | ECCE as one program: the Organizer as one tab under a main window (plan on the issue; steps 1–2 being built) | [#1065](https://github.com/FriendsofECCE/ECCE/issues/1065) | 9.6.0 |
 | ECCE as one program: Windows and macOS (one icon, Quit ends ECCE, single instance, file types), checked on the test machines. In progress: second start without a password prompt in local mode; macOS tab crash fixed (#1119); Quit with tabs open on macOS blocked by a log alert ([#1123](https://github.com/FriendsofECCE/ECCE/issues/1123)) | [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069) | 9.6.0 |
+| ECCE as one program: per-code Theory/Runtype Details dialogs in C++ (ECCE-QM, Gaussian 16, ORCA, xTB done, opt-in); next NWChem, MOPAC, QE, CP2K, GROMACS, then CREST, Vina, MLP, MetaDyn; then native by default | [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.6.0 |
 | Run folders on a cluster are complete ECCE calculations (a marked copy; the original stays in Local data) | [#1083](https://github.com/FriendsofECCE/ECCE/issues/1083) | 9.6.0 |
 | ECCE as one program: the remaining tools (Register Machines, thermochemistry, MD analysis, ...) into the one process; Periodic Table and Machine Browser done | [#1066](https://github.com/FriendsofECCE/ECCE/issues/1066), [#983](https://github.com/FriendsofECCE/ECCE/issues/983) | 9.6.0 |
 | Results file: CP2K converter done; automatic conversion after a CP2K job waits on molecular CP2K input (decision) | [#690](https://github.com/FriendsofECCE/ECCE/issues/690) | 9.5.x |
