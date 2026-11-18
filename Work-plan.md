@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-18 01:25 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-18 17:37 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -19,11 +19,10 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | Item | Issues | Release |
 |---|---|---|
 | Vibrational spectra: JCAMP-DX read and export merged; instrument formats (OMNIC, OPUS, SPC, WDF) next | [#986](https://github.com/FriendsofECCE/ECCE/issues/986) | 9.5.x |
-| Organic reaction examples in ECCE-QM (hybrids via localised orbitals): E2 vs SN2 and keto–enol first; SN1/E1 pieces next | [#1098](https://github.com/FriendsofECCE/ECCE/issues/1098) | 9.5.x |
+| Organic reaction examples: E2 vs SN2 and keto–enol ready (IRCs being rerun without per-point orbitals, #1114); SN1/E1 in ORCA with implicit water running | [#1098](https://github.com/FriendsofECCE/ECCE/issues/1098) | 9.5.x |
 | 9.4.17 (teaching line): Report a Problem fixes for macOS, ORCA Raman with B3LYP, Basis Set Tool size, Geometry Trace axis title (on release/9.4.17, not tagged) | [#1099](https://github.com/FriendsofECCE/ECCE/issues/1099), [#1058](https://github.com/FriendsofECCE/ECCE/issues/1058) | 9.4.17 |
 | Counterpoise (BSSE) correction: ECCE-QM, ORCA and Gaussian 16 merged (fragments, ghost atoms, the Counterpoise option, corrected ΔE), counterpoise single points on scans merged; greying the option when it cannot apply needs rework | [#1091](https://github.com/FriendsofECCE/ECCE/issues/1091) | 9.5.x |
 | Organizer: New from This → Rerun renamed Duplicate; Reset for Rerun in a calculation's right-click menu | [#1089](https://github.com/FriendsofECCE/ECCE/issues/1089) | 9.6.0 |
-| ECCE as one program by default (ECCE_ONE_PROCESS=0 for separate windows): done on its branch, lands with the one-program stack; session-end checks in the three deployment modes still to run | [#1067](https://github.com/FriendsofECCE/ECCE/issues/1067) | 9.6.0 |
 | ECCE as one program: the Organizer as one tab under a main window (plan on the issue; steps 1–2 being built) | [#1065](https://github.com/FriendsofECCE/ECCE/issues/1065) | 9.6.0 |
 | ECCE as one program: Windows and macOS (one icon, Quit ends ECCE, single instance, file types), checked on the test machines | [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069) | 9.6.0 |
 | Run folders on a cluster are complete ECCE calculations (a marked copy; the original stays in Local data) | [#1083](https://github.com/FriendsofECCE/ECCE/issues/1083) | 9.6.0 |
@@ -71,7 +70,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | Vibrational Frequencies: a note on small imaginary modes after an xTB GeoVib | [#1042](https://github.com/FriendsofECCE/ECCE/issues/1042) | 9.6.0 |
 | Make Workflow... selects the moved calculation; Basis Set Tool opens at the size of its content | [#1010](https://github.com/FriendsofECCE/ECCE/issues/1010), [#1029](https://github.com/FriendsofECCE/ECCE/issues/1029) | 9.6.0 |
 | Test fixes: Xvfb never :0, mqtt-builtin-interop, constraints helper link, headless MO capture frame, launchjob -pipe wait | [#1024](https://github.com/FriendsofECCE/ECCE/issues/1024), [#1027](https://github.com/FriendsofECCE/ECCE/issues/1027), [#1023](https://github.com/FriendsofECCE/ECCE/issues/1023), [#1056](https://github.com/FriendsofECCE/ECCE/issues/1056), [#1047](https://github.com/FriendsofECCE/ECCE/issues/1047) | 9.6.0 |
-| Linux and macOS: local sessions use ECCE's own broker; servers keep Mosquitto | [#1007](https://github.com/FriendsofECCE/ECCE/issues/1007) | 9.6.0 |
+| Linux and macOS: local sessions use ECCE's own broker; servers keep Mosquitto (on main; session-end tests and stale-socket cleanup done; a desktop hand test left) | [#1007](https://github.com/FriendsofECCE/ECCE/issues/1007) | 9.6.0 |
 | Builder: no black flash when a large PDB is loaded | [#999](https://github.com/FriendsofECCE/ECCE/issues/999) | 9.6.0 |
 | Diffraction: Debye scattering of molecules and clusters; helical fibre transform (clean B-DNA and α-helix layer lines); readable labels and symbols | [#1009](https://github.com/FriendsofECCE/ECCE/issues/1009), [#991](https://github.com/FriendsofECCE/ECCE/issues/991) | 9.6.0 |
 | QSAR: each column explained; a readable report (summary in words, copyable tables, VIP, scree plot, plots with hover and round ticks) | [#1011](https://github.com/FriendsofECCE/ECCE/issues/1011), [#1012](https://github.com/FriendsofECCE/ECCE/issues/1012) | 9.6.0 |
