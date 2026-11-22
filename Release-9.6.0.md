@@ -1,4 +1,4 @@
-*Last updated: 2026-11-22 09:43 CET.* What has to be true before 9.6.0 is tagged. 9.6.0 completes ECCE as one program on Windows and macOS ([#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069)) and the built-in broker for local sessions ([#1007](https://github.com/FriendsofECCE/ECCE/issues/1007)).
+*Last updated: 2026-11-22 10:20 CET.* What has to be true before 9.6.0 is tagged. 9.6.0 completes ECCE as one program on Windows and macOS ([#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069)) and the built-in broker for local sessions ([#1007](https://github.com/FriendsofECCE/ECCE/issues/1007)).
 
 ## Feature freeze
 
@@ -17,9 +17,7 @@ Until 9.6.0 is tagged, `main` takes only work on #983/#1069/#1007 and bug fixes.
 |---|---|---|
 | [#1239](https://github.com/FriendsofECCE/ECCE/issues/1239) | Organizer crash in an open menu | likely cause fixed on main; watch for recurrence |
 | [#1249](https://github.com/FriendsofECCE/ECCE/issues/1249) | First Viewer after an upgrade stays at 'Starting the Viewer…' | branch, not reproduced |
-| [#1248](https://github.com/FriendsofECCE/ECCE/issues/1248) | Undo of a solvent deletion does not bring the water back | in progress |
-| [#1247](https://github.com/FriendsofECCE/ECCE/issues/1247) | Ctrl+Z never undoes | in progress |
-| [#1240](https://github.com/FriendsofECCE/ECCE/issues/1240) | Delete key needs the focus in the 3-D view | in progress |
+| [#1248](https://github.com/FriendsofECCE/ECCE/issues/1248) | Undo of a solvent deletion does not bring the water back | works headlessly on main; hand check |
 | [#1237](https://github.com/FriendsofECCE/ECCE/issues/1237) | Organizer details pane empty or very slow | in progress |
 | [#1245](https://github.com/FriendsofECCE/ECCE/issues/1245), [#1246](https://github.com/FriendsofECCE/ECCE/issues/1246) | A bare structure opens the Diffraction pane, which starts a slow calculation with no progress or Cancel | in progress |
 | [#1244](https://github.com/FriendsofECCE/ECCE/issues/1244) | Docking set-up on a crystal structure (ligand choice, Add Hydrogen) | branch, building |
