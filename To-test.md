@@ -13,6 +13,7 @@ Checks that need a person: does it look right and work by hand. The rest of this
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
+| No tooltip over diffraction images | Solids > urea_r2, Properties > Diffraction, View: Detector; rest the pointer on a spot. | Only the spot readout appears; no box with the zoom and pan controls covers it. | [#1255](https://github.com/FriendsofECCE/ECCE/issues/1255) | 3e1641b79 |
 | Vina ligand list | Open 181L.pdb from the file manager; Edit > Select Solvent, Delete; Build > Add Hydrogen; save as a Vina docking calculation; open Runtype Details. | A list of the structure's molecules (LIG/ligands first); the first is selected and its atoms fill the ligand field without typing atom numbers. | [#1244](https://github.com/FriendsofECCE/ECCE/issues/1244) | b4562b256 |
 | Properties list clicks | Open the benzene example in the Viewer, Properties tab. Click MOs, then Surfaces, then Density Map, with the list scrolled as well as unscrolled. | Each click selects the row clicked; the list does not jump between rows. | [#965](https://github.com/FriendsofECCE/ECCE/issues/965) | 5bb780bad |
 | Selected atom shown in the view | Open any structure, click one atom, then Shift-click a second. | Bottom left of the 3-D view: element, number and x y z of the atom; with two atoms, their distance. | [#1236](https://github.com/FriendsofECCE/ECCE/issues/1236) | 34334533e |
