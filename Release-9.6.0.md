@@ -1,4 +1,4 @@
-*Last updated: 2026-11-22 09:55 CET.* What has to be true before 9.6.0 is tagged. 9.6.0 completes ECCE as one program on Windows and macOS ([#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069)) and the built-in broker for local sessions ([#1007](https://github.com/FriendsofECCE/ECCE/issues/1007)).
+*Last updated: 2026-11-22 09:45 CET.* What has to be true before 9.6.0 is tagged. 9.6.0 completes ECCE as one program on Windows and macOS ([#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069)) and the built-in broker for local sessions ([#1007](https://github.com/FriendsofECCE/ECCE/issues/1007)).
 
 ## Feature freeze
 
@@ -19,14 +19,13 @@ Until 9.6.0 is tagged, `main` takes only work on #983/#1069/#1007 and bug fixes.
 | [#1122](https://github.com/FriendsofECCE/ECCE/issues/1122) | Crash in tabbed one-program mode | open |
 | [#780](https://github.com/FriendsofECCE/ECCE/issues/780) | Organizer crash after an ssh connection times out | open |
 | [#1249](https://github.com/FriendsofECCE/ECCE/issues/1249) | First Viewer after an upgrade stays at 'Starting the Viewer…' | branch, not reproduced |
-| [#957](https://github.com/FriendsofECCE/ECCE/issues/957) | Launch cuts an input file at a line of 254+ characters and stores the cut copy | open |
 | [#1248](https://github.com/FriendsofECCE/ECCE/issues/1248) | Undo of a solvent deletion does not bring the water back | in progress |
 | [#1247](https://github.com/FriendsofECCE/ECCE/issues/1247) | Ctrl+Z never undoes | in progress |
 | [#1240](https://github.com/FriendsofECCE/ECCE/issues/1240) | Delete key needs the focus in the 3-D view | in progress |
 | [#1237](https://github.com/FriendsofECCE/ECCE/issues/1237) | Organizer details pane empty or very slow | open |
-| [#1245](https://github.com/FriendsofECCE/ECCE/issues/1245), [#1246](https://github.com/FriendsofECCE/ECCE/issues/1246) | A bare structure opens the Diffraction pane, which starts a slow calculation with no progress or Cancel | open |
+| [#1245](https://github.com/FriendsofECCE/ECCE/issues/1245), [#1246](https://github.com/FriendsofECCE/ECCE/issues/1246) | A bare structure opens the Diffraction pane, which starts a slow calculation with no progress or Cancel | in progress |
 | [#1244](https://github.com/FriendsofECCE/ECCE/issues/1244) | Docking set-up on a crystal structure (ligand choice, Add Hydrogen) | branch, building |
-| [#1124](https://github.com/FriendsofECCE/ECCE/issues/1124) | ECCE-QM optimisation never converges for some structures (net translation in the gradient) | open |
+| [#1124](https://github.com/FriendsofECCE/ECCE/issues/1124) | ECCE-QM optimisation never converges for some structures (net translation in the gradient) | in progress |
 | [#933](https://github.com/FriendsofECCE/ECCE/issues/933) | Windows 11 Smart App Control blocks ECCE | needs at least documented steps |
 
 Not blocking (fixed when time allows, may ship in 9.6.x): #1236 #1238 #1241 #1243 #1142 #1129 #1128 #1127 #1089 #995 #970 #965 #930 #806 #506.
