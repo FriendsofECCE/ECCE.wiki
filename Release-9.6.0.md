@@ -1,4 +1,4 @@
-*Last updated: 2026-11-22 10:49 CET.* What has to be true before 9.6.0 is tagged. 9.6.0 completes ECCE as one program on Windows and macOS ([#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069)) and the built-in broker for local sessions ([#1007](https://github.com/FriendsofECCE/ECCE/issues/1007)).
+*Last updated: 2026-11-22 18:30 CET.* What has to be true before 9.6.0 is tagged. 9.6.0 completes ECCE as one program on Windows and macOS ([#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069)) and the built-in broker for local sessions ([#1007](https://github.com/FriendsofECCE/ECCE/issues/1007)).
 
 ## Feature freeze
 
@@ -22,7 +22,6 @@ Until 9.6.0 is tagged, `main` takes only work on #983/#1069/#1007 and bug fixes.
 | [#1237](https://github.com/FriendsofECCE/ECCE/issues/1237) | Organizer details pane empty or very slow | text drawn first and timing on main; waiting for a logged slow case |
 | [#1245](https://github.com/FriendsofECCE/ECCE/issues/1245), [#1246](https://github.com/FriendsofECCE/ECCE/issues/1246) | A bare structure opens the Diffraction pane, which starts a slow calculation with no progress or Cancel | in progress |
 | [#1244](https://github.com/FriendsofECCE/ECCE/issues/1244) | Docking set-up on a crystal structure (ligand choice, Add Hydrogen) | branch, building |
-| [#1124](https://github.com/FriendsofECCE/ECCE/issues/1124) | ECCE-QM optimisation never converges for some structures (net translation in the gradient) | in progress |
 
 Not reproduced since recent fixes, blockers again if they recur: [#1122](https://github.com/FriendsofECCE/ECCE/issues/1122) (crash in tab mode, checked on macOS with the reported steps), [#780](https://github.com/FriendsofECCE/ECCE/issues/780) (crash after an ssh timeout).
 
