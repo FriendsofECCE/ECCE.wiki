@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-22 17:50 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-22 20:10 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -22,7 +22,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
-| 9.6.0 in progress: Diffraction never the default pane, progress and Cancel for slow runs (#1245, #1246); tabs: path on hover, one tab per calculation and tool, Next/Previous Tab, tab list in the Window menu (#1256) | [#1245](https://github.com/FriendsofECCE/ECCE/issues/1245), [#1256](https://github.com/FriendsofECCE/ECCE/issues/1256) | 9.6.0 |
+| 9.6.0 in progress: a PDB opened from the file manager is editable (Build menu, Add Hydrogen, undo), Save does not overwrite the original (#1259, #1248) | [#1259](https://github.com/FriendsofECCE/ECCE/issues/1259), [#1248](https://github.com/FriendsofECCE/ECCE/issues/1248) | 9.6.0 |
 | Hand-test findings 2026-11-22: merged, to check by hand: crash in an open menu (#1239), Delete key after Select Solvent (#1240), Centre lattice with replicates (#1235), Open Structures removed from the Viewer (#1242), Builder thumbnails for calculations that had none (#1238). In progress: selected-atom overlay in the 3-D view (#1236), run-state icon background (#1241), Periodic Builder stray control (#1243), slow details pane (#1237). Queued: docking set-up without atom numbers, molecule list for the ligand (#1244) | [#1236](https://github.com/FriendsofECCE/ECCE/issues/1236), [#1241](https://github.com/FriendsofECCE/ECCE/issues/1241), [#1243](https://github.com/FriendsofECCE/ECCE/issues/1243), [#1237](https://github.com/FriendsofECCE/ECCE/issues/1237) | 9.5.x |
 | Vibrational spectra: JCAMP-DX read and export merged; instrument formats (OMNIC, OPUS, SPC, WDF) next | [#986](https://github.com/FriendsofECCE/ECCE/issues/986) | 9.5.x |
 | Organic reaction examples: E2 vs SN2 and keto–enol ready (IRCs being rerun without per-point orbitals, #1114); SN1/E1 in ORCA with implicit water running | [#1098](https://github.com/FriendsofECCE/ECCE/issues/1098) | 9.5.x |
