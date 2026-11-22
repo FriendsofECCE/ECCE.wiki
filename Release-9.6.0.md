@@ -1,4 +1,4 @@
-*Last updated: 2026-11-22 10:20 CET.* What has to be true before 9.6.0 is tagged. 9.6.0 completes ECCE as one program on Windows and macOS ([#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069)) and the built-in broker for local sessions ([#1007](https://github.com/FriendsofECCE/ECCE/issues/1007)).
+*Last updated: 2026-11-22 10:12 CET.* What has to be true before 9.6.0 is tagged. 9.6.0 completes ECCE as one program on Windows and macOS ([#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069)) and the built-in broker for local sessions ([#1007](https://github.com/FriendsofECCE/ECCE/issues/1007)).
 
 ## Feature freeze
 
