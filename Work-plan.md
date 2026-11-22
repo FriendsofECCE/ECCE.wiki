@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-22 07:55 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-22 08:40 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
 
@@ -18,7 +18,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 
 | Item | Issues | Release |
 |---|---|---|
-| Hand-test findings 2026-11-22: Organizer crash in an open menu (#1239), Delete key after Select Solvent (#1240), atoms outside the cell after replicating with Centre lattice (#1235); queued: empty or slow details pane (#1237), missing Builder thumbnails (#1238), selected-atom info (#1236), run-state icon background (#1241), Viewer Tools > Open Structures (#1242), Periodic Builder stray control (#1243), docking set-up on a crystal structure (#1244) | [#1239](https://github.com/FriendsofECCE/ECCE/issues/1239), [#1240](https://github.com/FriendsofECCE/ECCE/issues/1240), [#1235](https://github.com/FriendsofECCE/ECCE/issues/1235) | 9.5.x |
+| Hand-test findings 2026-11-22: merged, to check by hand: crash in an open menu (#1239), Delete key after Select Solvent (#1240), Centre lattice with replicates (#1235). In progress: Open Structures removed (#1242), missing Builder thumbnails (#1238), empty or slow details pane (#1237). Queued: selected-atom info overlay (#1236), run-state icon background (#1241), Periodic Builder stray control (#1243), docking set-up on a crystal structure (#1244) | [#1237](https://github.com/FriendsofECCE/ECCE/issues/1237), [#1238](https://github.com/FriendsofECCE/ECCE/issues/1238), [#1242](https://github.com/FriendsofECCE/ECCE/issues/1242) | 9.5.x |
 | Vibrational spectra: JCAMP-DX read and export merged; instrument formats (OMNIC, OPUS, SPC, WDF) next | [#986](https://github.com/FriendsofECCE/ECCE/issues/986) | 9.5.x |
 | Organic reaction examples: E2 vs SN2 and keto–enol ready (IRCs being rerun without per-point orbitals, #1114); SN1/E1 in ORCA with implicit water running | [#1098](https://github.com/FriendsofECCE/ECCE/issues/1098) | 9.5.x |
 | 9.4.17 (teaching line): Report a Problem fixes for macOS, ORCA Raman with B3LYP, Basis Set Tool size, Geometry Trace axis title (on release/9.4.17, not tagged) | [#1099](https://github.com/FriendsofECCE/ECCE/issues/1099), [#1058](https://github.com/FriendsofECCE/ECCE/issues/1058) | 9.4.17 |
