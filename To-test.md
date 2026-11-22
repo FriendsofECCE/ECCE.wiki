@@ -13,6 +13,7 @@ Checks that need a person: does it look right and work by hand. The rest of this
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
+| Progress box after Terminate | Launch any short calculation (e.g. Getting Started > water_xtb copied to a project with a longer run type), then Terminate it while it runs. | The Progress box stays, with the last progress and "Killed"; the Viewer button is not alone in an empty box. | [#1128](https://github.com/FriendsofECCE/ECCE/issues/1128) | 57f362ca2 |
 | IRC: Show MO while playing greyed out | Organic Chemistry > Substitution vs elimination > f_etcl_sn2_irc, Viewer, IRC Path panel. | "Show MO while playing" is greyed out; its tooltip says to store orbitals at every point (Runtype Details). | [#1211](https://github.com/FriendsofECCE/ECCE/issues/1211) | 8abc6582f |
 | MO Diagram: split pair clickable | Any example with a near-degenerate orbital pair (e.g. benzene), Viewer, MO Diagram; hover and click each orbital of the pair. | Each orbital of the pair can be clicked; a merged level says so on hover. | [#1212](https://github.com/FriendsofECCE/ECCE/issues/1212) | 8abc6582f |
 | No tooltip over diffraction images | Solids > urea_r2, Properties > Diffraction, View: Detector; rest the pointer on a spot. | Only the spot readout appears; no box with the zoom and pan controls covers it. | [#1255](https://github.com/FriendsofECCE/ECCE/issues/1255) | 3e1641b79 |
