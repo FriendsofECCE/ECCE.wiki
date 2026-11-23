@@ -1,4 +1,4 @@
-*Last updated: 2026-11-22 18:30 CET.* What has to be true before 9.6.0 is tagged. 9.6.0 completes ECCE as one program on Windows and macOS ([#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069)) and the built-in broker for local sessions ([#1007](https://github.com/FriendsofECCE/ECCE/issues/1007)).
+*Last updated: 2026-11-23 19:04 CET.* What has to be true before 9.6.0 is tagged. 9.6.0 completes ECCE as one program on Windows and macOS ([#983](https://github.com/FriendsofECCE/ECCE/issues/983), [#1069](https://github.com/FriendsofECCE/ECCE/issues/1069)) and the built-in broker for local sessions ([#1007](https://github.com/FriendsofECCE/ECCE/issues/1007)).
 
 ## Feature freeze
 
@@ -15,17 +15,15 @@ Until 9.6.0 is tagged, `main` takes only work on #983/#1069/#1007 and bug fixes.
 
 | Issue | What | State |
 |---|---|---|
-| [#1239](https://github.com/FriendsofECCE/ECCE/issues/1239) | Organizer crash in an open menu | likely cause fixed on main; watch for recurrence |
-| [#1249](https://github.com/FriendsofECCE/ECCE/issues/1249) | First Viewer after an upgrade stays at 'Starting the Viewer…' | in progress |
-| [#1252](https://github.com/FriendsofECCE/ECCE/issues/1252) | Quit question at start cannot be clicked (ECCE hangs) | fix on a branch, testing |
-| [#1248](https://github.com/FriendsofECCE/ECCE/issues/1248) | Undo of a solvent deletion does not bring the water back | works headlessly on main; hand check |
-| [#1237](https://github.com/FriendsofECCE/ECCE/issues/1237) | Organizer details pane empty or very slow | text drawn first and timing on main; waiting for a logged slow case |
-| [#1245](https://github.com/FriendsofECCE/ECCE/issues/1245), [#1246](https://github.com/FriendsofECCE/ECCE/issues/1246) | A bare structure opens the Diffraction pane, which starts a slow calculation with no progress or Cancel | in progress |
-| [#1244](https://github.com/FriendsofECCE/ECCE/issues/1244) | Docking set-up on a crystal structure (ligand choice, Add Hydrogen) | branch, building |
+| [#1249](https://github.com/FriendsofECCE/ECCE/issues/1249) | First Viewer after an upgrade stays at 'Starting the Viewer…' | to fix for 9.6.0 |
+| [#1210](https://github.com/FriendsofECCE/ECCE/issues/1210) | The window shows half-drawn states when a tab opens or closes | in progress (snapshot over the window during the change) |
+| [#1220](https://github.com/FriendsofECCE/ECCE/issues/1220) | Opening an SSH folder takes 20-30 s | fixed for 9.6.0 if ready, else 9.6.1 |
 
-Not reproduced since recent fixes, blockers again if they recur: [#1122](https://github.com/FriendsofECCE/ECCE/issues/1122) (crash in tab mode, checked on macOS with the reported steps), [#780](https://github.com/FriendsofECCE/ECCE/issues/780) (crash after an ssh timeout).
+Fixed on main or on the release candidate, confirmed by the round: #1239 #1244 #1245 #1246 #1252 #1234 #1259 #1261 #1265 #1266 #1241 #1272 #1273 #1274 #1276 #1277.
 
-Not blocking (fixed when time allows, may ship in 9.6.x): #1236 #1238 #1241 #1243 #1142 #1129 #1128 #1127 #1089 #995 #970 #965 #930 #806 #506.
+Not reproduced since recent fixes, blockers again if they recur: [#1122](https://github.com/FriendsofECCE/ECCE/issues/1122) (crash in tab mode), [#780](https://github.com/FriendsofECCE/ECCE/issues/780) (crash after an ssh timeout).
+
+Moved to 9.6.1: #1267 #1268 #1228 #1238 #1243 #1253 #1254 #1263 #1264 #1271 #1275 #1278 and the other open bugs.
 
 ## Branches to finish
 
