@@ -1,12 +1,12 @@
 # Work plan
 
-*Last updated: 2026-11-23 12:43 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-24 10:05 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
-**8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.5.x**, released from `main`.
+**8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.6.x** (latest [v9.6.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.6.0), 2026-11-24), released from `main`.
 
-## Feature freeze for 9.6.0
+## 9.6.0 released; next 9.6.1
 
-Until 9.6.0 is tagged, `main` takes only the one-program work (#983, #1069), the built-in broker (#1007) and bug fixes. Blockers, branches to finish and the test scripts: [Release 9.6.0](Release-9.6.0).
+9.6.0 was tagged on 2026-11-24 and the freeze is over. 9.6.1 takes the known issues of 9.6.0, which are the half-drawn frames on tab changes (#1210), the slow SSH folder connect (#1220) and the Vina side file (#1271). It also takes #1228, #1238, #1243, #1253, #1254, #1263, #1264, #1267, #1268, #1275, #1278, the release-round runner (#1279) and the old test failures (#1282).
 
 ## Major projects
 

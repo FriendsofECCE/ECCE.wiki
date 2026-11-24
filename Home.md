@@ -4,14 +4,15 @@ This wiki has developer-facing notes for working on the codebase.
 
 ## How the pieces fit
 
-![Two ways to run ECCE: with an ECCE server (the default), or the client on its own with its projects in a local folder; in both, jobs go to the compute machine over ssh](https://raw.githubusercontent.com/FriendsofECCE/ECCE/main/docs/images/ecce-architecture.svg)
+![Two ways to run ECCE: with an ECCE server, or the client on its own with its projects in a local folder (the default); in both, jobs go to the compute machine over ssh](https://raw.githubusercontent.com/FriendsofECCE/ECCE/main/docs/images/ecce-architecture.svg)
 
-ECCE runs in one of two ways. **With an ECCE server** (the default): the
+ECCE runs in one of two ways. **With an ECCE server**: the
 data server (Apache/WebDAV: projects, calculations, results, basis sets) and
 the message broker (Mosquitto), either on your own computer or as a central
-server for a group or class. **On its own** (optional, Edit > Preferences >
-Data folder): the client keeps its projects in a local folder and runs its own
-broker, with no ECCE server. In both, calculations run on a workstation or
+server for a group or class. **On its own** (the default for a new
+installation, Edit > Preferences > Data folder): the client keeps its projects
+in a local folder and runs its own broker (`eccebroker`, no Mosquitto needed),
+with no ECCE server. In both, calculations run on a workstation or
 cluster that the client reaches over ssh, and the client follows the jobs.
 
 ## Getting up and running
