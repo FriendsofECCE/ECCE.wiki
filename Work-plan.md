@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-24 18:49 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-24 21:52 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.6.x** (latest [v9.6.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.6.0), 2026-11-24), released from `main`.
 
@@ -10,7 +10,7 @@
 
 Done on main for 9.6.1: monitoring of single-connection OpenSSH jobs (#1281), Organizer thumbnails (#1238), a finished calculation's Builder opens its Viewer tab (#1254), the Vina test race (#1271), the Set-up area's Launch panel width and two test-drift fixes (#1282), the Organizer's start-up and desk lines in the terminal only with ECCE_DIAG, and in the Calculation Editor a Viewer/Output row once the job is submitted (Output shows the output file on the right) with Launch... off. #1264 was already fixed in 9.6.0.
 
-In progress: the half-drawn tab frames (#1210); #1268, #1253, #1263, #1243 and #1285, in that order. Filed: Windows launch to a single-connection machine (#1284), ecce-launch with a Windows path (#1285).
+In progress: the Calculation Editor after a launch (a Results box under the buttons with the Viewer icon, Terminate while the job runs, Duplicate and Reset for Rerun once it has ended; the right panel switches between the input and output files and opens on the output; the Editor and Viewer tabs of a calculation show its run state); #1285 (done, to review), #1268, #1253, #1263 and #1243. Next: the half-drawn tab frames (#1210), the slow SSH folder connect (#1220), Windows launch to a single-connection or front-end machine (#1284), the Vina Runtype panel width. If time allows: #1267, #1275, #1278, #1228. Moved to 9.6.2: the remaining old test failures (#1282) and the broker loop in the forked job store for the other SSH backends (#1283).
 
 ## Major projects
 
