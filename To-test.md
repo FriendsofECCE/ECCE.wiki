@@ -1,4 +1,4 @@
-*Last updated: 2026-11-25 07:24 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
+*Last updated: 2026-11-25 11:33 CET.* Hand checks waiting for a person at the screen. An item is added when a fix
 is merged and removed when it has been checked; anything that fails goes back to its issue. "In build" is the first
 commit that contains the fix: the package you test must be that build or later.
 
@@ -13,6 +13,7 @@ Checks that need a person: does it look right and work by hand. The rest of this
 
 | Check | How to test | What to look for | Issue | In build |
 |---|---|---|---|---|
+| SSH folder opens quickly | Organizer with an SSH folder on another machine (Servers > Add SSH Folder if none): quit ECCE, start it again, then connect the folder from its menu and open it. | The folder is listed within a few seconds, not 20-30 s. | [#1220](https://github.com/FriendsofECCE/ECCE/issues/1220) | v9.6.0 |
 | Playback Repeat | Organic Chemistry > Substitution vs elimination > f_etcl_sn2_irc, Viewer, IRC Path panel. Set Repeat: to off, then from the start, then back and forth, pressing Play each time. | off: stops at the last frame; from the start: jumps back to the first frame and plays on; back and forth: plays back to the start and forward again. | [#1229](https://github.com/FriendsofECCE/ECCE/issues/1229) | 01b7641b3 |
 | Diffraction views without a cell | Open the benzene example in the Viewer, Properties > Diffraction; open the View list. Then Solids > urea_r2, Properties > Diffraction. | Benzene opens on Debye, which is first in the list; the crystal views are greyed out. urea_r2 opens on Powder. Each calculation remembers the last view chosen in this session. | [#1230](https://github.com/FriendsofECCE/ECCE/issues/1230), [#1262](https://github.com/FriendsofECCE/ECCE/issues/1262) | 01b7641b3 |
 | MINFF substitutions and genion | New GROMACS calculation, Builder: a montmorillonite stack in the Layer Builder. In GROMACS Prepare ask for more substitutions than the cell has sites; run Prepare. Then set a very small Water layer above the mineral and run Prepare again. | The summary says how many substitutions were made of those asked and what to change; the second run names the fields to change (Water layer above the mineral / Distance to edge, Minimum ion distance) instead of genion's own message. | [#1228](https://github.com/FriendsofECCE/ECCE/issues/1228), [#1280](https://github.com/FriendsofECCE/ECCE/issues/1280) | 01b7641b3 |
