@@ -30,8 +30,12 @@ code they describe as it changes — the wiki won't duplicate them.
 As of the v8.0.0 "Phoenix" release, this is an actively maintained,
 modernized fork: current build system (CMake/CPack), current wxWidgets
 (3.2, GTK3), current C++ (17), current Python (3), targeting Debian 13.
+The current release is
+[**9.6.1**](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.6.1)
+(2026-11-27), a bug-fix release for 9.6.0, in which ECCE became one program
+with its tools in tabs; [Release 9.6.1](Release-9.6.1) lists what it fixes.
 See the [latest release](https://github.com/FriendsofECCE/ECCE/releases/latest)
-for what changed.
+for the packages.
 
 **Platforms**: CI builds on Debian, Ubuntu, Fedora and Rocky Linux (RHEL
 family) on every push; Debian 13 is the tested platform. ECCE 9 (the
@@ -68,6 +72,8 @@ experimental ([#133](https://github.com/FriendsofECCE/ECCE/issues/133),
 ## Useful pages
 
 * [ECCE-QM](https://github.com/FriendsofECCE/ECCE/wiki/ECCE-QM) — the built-in Hartree–Fock/DFT program: code layout, adding a functional, a property or a run type, and its tests
+* [Release 9.6.1](https://github.com/FriendsofECCE/ECCE/wiki/Release-9.6.1) — what the current release fixes; [Release 9.6.0](https://github.com/FriendsofECCE/ECCE/wiki/Release-9.6.0) is the one before it
+* [To test](https://github.com/FriendsofECCE/ECCE/wiki/To-test) — hand checks waiting for a person at the screen
 * [Work plan](https://github.com/FriendsofECCE/ECCE/wiki/Work-plan) — what is being worked on now and what comes next, in order
 * [Where to find things in the code](https://github.com/FriendsofECCE/ECCE/wiki/Quick-introduction-to-where-to-find-things-(in-the-code)) — codebase orientation for anyone adding a feature or a new computational code
 * [Branches and releases](https://github.com/FriendsofECCE/ECCE/wiki/Welcome)
