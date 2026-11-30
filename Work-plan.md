@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-11-29 08:40 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-11-30 07:15 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.6.x** (latest [v9.6.1](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.6.1), 2026-11-27), released from `main`.
 
@@ -10,7 +10,7 @@
 
 Next, in order:
 
-1. **Docking**: a pocket finder, so a receptor without a bound ligand gets a search box of its own ([#1320](https://github.com/FriendsofECCE/ECCE/issues/1320)); placing and taking as the ligand a structure added to a docking calculation is merged ([#1297](https://github.com/FriendsofECCE/ECCE/issues/1297)); then a starting point for docking a molecule of your own into a protein ([#1298](https://github.com/FriendsofECCE/ECCE/issues/1298)), the binding-site view and pose table ([#1294](https://github.com/FriendsofECCE/ECCE/issues/1294)) with the rest of the Vina Viewer work ([#1293](https://github.com/FriendsofECCE/ECCE/issues/1293)), and the 2-D interaction diagram ([#1295](https://github.com/FriendsofECCE/ECCE/issues/1295)).
+1. **Docking**: a pocket finder, so a receptor without a bound ligand gets a search box of its own ([#1320](https://github.com/FriendsofECCE/ECCE/issues/1320)); placing and taking as the ligand a structure added to a docking calculation is merged ([#1297](https://github.com/FriendsofECCE/ECCE/issues/1297)); the binding-site view and pose table ([#1294](https://github.com/FriendsofECCE/ECCE/issues/1294)) is merged; then a starting point for docking a molecule of your own into a protein ([#1298](https://github.com/FriendsofECCE/ECCE/issues/1298)) and the rest of the Vina Viewer work ([#1293](https://github.com/FriendsofECCE/ECCE/issues/1293)), and the 2-D interaction diagram ([#1295](https://github.com/FriendsofECCE/ECCE/issues/1295)).
 2. **Spring-course lab calculations**: the run-throughs in ECCE for the lab set ([#762](https://github.com/FriendsofECCE/ECCE/issues/762), [#564](https://github.com/FriendsofECCE/ECCE/issues/564)), each done end to end in the program.
 3. **Coarse-grained models**: beads and coarse-grained force fields, after LAMMPS ([#1030](https://github.com/FriendsofECCE/ECCE/issues/1030)).
 
