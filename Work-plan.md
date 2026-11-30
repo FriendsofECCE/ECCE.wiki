@@ -31,6 +31,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 ## In progress
 
 | Item | Issues | Release |
+| Tests that silently do not run: a test that cannot find its build skips or exits 0 under an out-of-tree ctest (about 40 found); #1361 (Builder script lines skipped) merged. Agent today: #1333 Fragment::covalentRadii (in progress), then #1368 and the tickets below | [#1368](https://github.com/FriendsofECCE/ECCE/issues/1368), [#1333](https://github.com/FriendsofECCE/ECCE/issues/1333) | 9.6.x |
 |---|---|---|
 | CREST and MLP Details dialogs in C++ (.dlg); the native-dialog check extended to CREST, MLP and Vina. Done: Vina check (on main), CREST and MLP Runtype (branch ready). CREST and MLP Theory wait for two .dlg format gaps ([#1340](https://github.com/FriendsofECCE/ECCE/issues/1340)) | [#1153](https://github.com/FriendsofECCE/ECCE/issues/1153), [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.6.x |
 | Importing a Vina run made outside ECCE: the poses are in the run directory, not the printout, and the receptor/ligand split is now `ecce-docksplit` | [#1342](https://github.com/FriendsofECCE/ECCE/issues/1342) | 9.6.x |
