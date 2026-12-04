@@ -33,6 +33,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 ## In progress
 
 | Item | Issues | Release |
+| Closing a Viewer tab blanks the window (fix in testing); the editor's Launch button after a failed launch (waits for a UI decision); configuration profiles, per-server TLS certificates and the server administration TUI, merged onto main in testing | [#1349](https://github.com/FriendsofECCE/ECCE/issues/1349), [#1391](https://github.com/FriendsofECCE/ECCE/issues/1391), [#1387](https://github.com/FriendsofECCE/ECCE/pull/1387), [#1394](https://github.com/FriendsofECCE/ECCE/pull/1394) | 9.6.x |
 | Tests that silently do not run: a test that cannot find its build skips or exits 0 under an out-of-tree ctest (about 40 found); #1361 (Builder script lines skipped) merged. Agent today: #1333 Fragment::covalentRadii (in progress), then #1368 and the tickets below | [#1368](https://github.com/FriendsofECCE/ECCE/issues/1368), [#1333](https://github.com/FriendsofECCE/ECCE/issues/1333) | 9.6.x |
 |---|---|---|
 | CREST and MLP Details dialogs in C++ (.dlg); the native-dialog check extended to CREST, MLP and Vina. Done: Vina check (on main), CREST and MLP Runtype (branch ready). CREST and MLP Theory wait for two .dlg format gaps ([#1340](https://github.com/FriendsofECCE/ECCE/issues/1340)) | [#1153](https://github.com/FriendsofECCE/ECCE/issues/1153), [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.6.x |
@@ -65,6 +66,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 ## Ready, not released
 
 | Item | Issues | Release |
+| Launch no longer blocks the other tabs while its remote checks run; a second launch or closing the tab is refused during a launch | [#1390](https://github.com/FriendsofECCE/ECCE/issues/1390) | 9.6.x |
 | Builder opens SDF/MOL, MOL2 and PDBQT natively, and any other format Open Babel reads (through `obabel`, when installed) | [#1343](https://github.com/FriendsofECCE/ECCE/issues/1343) | 9.6.x |
 | NMR chemical-shift spectra in the Builder (references, broadening, exports) | [#384](https://github.com/FriendsofECCE/ECCE/issues/384) | 9.5.x |
 | Relaxed Scan panel: Compare across calculations (Zero modes, Join, small multiples, CSV/PNG) | [#1095](https://github.com/FriendsofECCE/ECCE/issues/1095) | 9.5.x |
