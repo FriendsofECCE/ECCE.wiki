@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-12-01 01:40 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-12-06 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.6.x** (latest [v9.6.1](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.6.1), 2026-11-27), released from `main`.
 
@@ -33,7 +33,7 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 ## In progress
 
 | Item | Issues | Release |
-| Closing a Viewer tab blanks the window (fix in testing); the editor's Launch button after a failed launch (waits for a UI decision); configuration profiles, per-server TLS certificates and the server administration TUI, merged onto main in testing | [#1349](https://github.com/FriendsofECCE/ECCE/issues/1349), [#1391](https://github.com/FriendsofECCE/ECCE/issues/1391), [#1387](https://github.com/FriendsofECCE/ECCE/pull/1387), [#1394](https://github.com/FriendsofECCE/ECCE/pull/1394) | 9.6.x |
+| Closing a Viewer tab blanks the window (fix in testing); the editor's Launch button after a failed launch (decided: it launches when the Launch panel is already open; agent working); configuration profiles, per-server TLS certificates and the server administration TUI, merged onto main in testing | [#1349](https://github.com/FriendsofECCE/ECCE/issues/1349), [#1391](https://github.com/FriendsofECCE/ECCE/issues/1391), [#1387](https://github.com/FriendsofECCE/ECCE/pull/1387), [#1394](https://github.com/FriendsofECCE/ECCE/pull/1394) | 9.6.x |
 | Tests that silently do not run: a test that cannot find its build skips or exits 0 under an out-of-tree ctest (about 40 found); #1361 (Builder script lines skipped) merged. Agent today: #1333 Fragment::covalentRadii (in progress), then #1368 and the tickets below | [#1368](https://github.com/FriendsofECCE/ECCE/issues/1368), [#1333](https://github.com/FriendsofECCE/ECCE/issues/1333) | 9.6.x |
 |---|---|---|
 | CREST and MLP Details dialogs in C++ (.dlg); the native-dialog check extended to CREST, MLP and Vina. Done: Vina check (on main), CREST and MLP Runtype (branch ready). CREST and MLP Theory wait for two .dlg format gaps ([#1340](https://github.com/FriendsofECCE/ECCE/issues/1340)) | [#1153](https://github.com/FriendsofECCE/ECCE/issues/1153), [#411](https://github.com/FriendsofECCE/ECCE/issues/411) | 9.6.x |
