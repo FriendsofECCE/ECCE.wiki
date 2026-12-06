@@ -181,3 +181,4 @@ The results file (project board: [Results file](https://github.com/orgs/Friendso
 | A standalone MO diagram tool | |
 
 Please claim an issue before starting; see [Working alongside others](https://github.com/FriendsofECCE/ECCE/blob/main/CONTRIBUTING.md#working-alongside-others).
+| Docking set-up and Poses panel: #1399 fixed (11 commits on wip/1399-dock-open, pushed); #1402 #1403 #1404 #1405 open from the same review | [#1399](https://github.com/FriendsofECCE/ECCE/issues/1399) | 9.6.x |
