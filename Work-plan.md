@@ -24,7 +24,7 @@ Carried over from the 9.6.1 round, not fixed in it: the failing orbital check in
 
 ## Major projects
 
-1. **ECCE as one program** (project board: [Monolith](https://github.com/orgs/FriendsofECCE/projects/1); [#983](https://github.com/FriendsofECCE/ECCE/issues/983)): one GUI process, then tabs with three layouts (Normal, Small, Wide, and Customize...).
+1. **ECCE as one program** (project board: [Monolith](https://github.com/orgs/FriendsofECCE/projects/1); [#983](https://github.com/FriendsofECCE/ECCE/issues/983)): one GUI process, then tabs with three layouts (Normal, Small, Windowed, and Customize...).
 2. **ECCE by Example**, the manual (project board: [Manual](https://github.com/orgs/FriendsofECCE/projects/2)): chapters by field with real calculations and screenshots, kept current with each ECCE release.
 3. **No unsignable code in the packages** (project board: [Unsignable code](https://github.com/orgs/FriendsofECCE/projects/3); [#1028](https://github.com/FriendsofECCE/ECCE/issues/1028)): MACE evaluated by ECCE's own C++, without PyTorch ([#955](https://github.com/FriendsofECCE/ECCE/issues/955)); the wxPython dialogs in C++ ([#411](https://github.com/FriendsofECCE/ECCE/issues/411)); the Perl scripts in Python ([#868](https://github.com/FriendsofECCE/ECCE/issues/868)); the MinGW runtime and libraries linked statically.
 4. **New codes** (project board: [New codes](https://github.com/orgs/FriendsofECCE/projects/4)): LAMMPS ([#1030](https://github.com/FriendsofECCE/ECCE/issues/1030)); ECCE-MD, a teaching-scale classical MD engine ([#1031](https://github.com/FriendsofECCE/ECCE/issues/1031)); ECCE-PW, a teaching-scale plane-wave DFT code ([#1032](https://github.com/FriendsofECCE/ECCE/issues/1032)).
