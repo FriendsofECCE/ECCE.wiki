@@ -9,6 +9,7 @@
 9.7.0 was tagged on 2026-12-16 (commit `9446b406c`); see [Release 9.7.0](Release-9.7.0). Next: code packs (#475) behind the off-by-default `ECCE_CODE_PACKS` switch, the spring-course calculations (#564), and bugs; the plan is `docs/plan-post-9.7.md` in the repository.
 
 - In progress 2026-12-16: #475 stage 0 (pack tests first, behind `ECCE_CODE_PACKS`); #564 spring-course runs on Kebnekaise (exercise 1 second pass launched). Found: #1457 (New calculation from a scan point copies the scan's input).
+- 2026-12-16: #475 stages 0 and 1b merged to main (a9a49b66b), behind ECCE_CODE_PACKS (off). Next: G09 as a pack.
 
 ## 9.6.1 released
 
