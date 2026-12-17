@@ -10,6 +10,7 @@
 
 - In progress 2026-12-16: #475 stage 0 (pack tests first, behind `ECCE_CODE_PACKS`); #564 spring-course runs on Kebnekaise (exercise 1 second pass launched). Found: #1457 (New calculation from a scan point copies the scan's input).
 - 2026-12-16: #475 stages 0 and 1b merged to main (a9a49b66b), behind ECCE_CODE_PACKS (off). Next: G09 as a pack.
+- 2026-12-17: #475 G09 moved into a pack, merged to main (e1159442d), off by default. Packs pause for 9.7.1: wrong-result bugs first (#1457 fixed on wip/1457-scan-newcalc, full gate running), then crashes #1431 #1430, then platforms (#1456 #1385 #1384 #1325 #1143 #1100 #1127 #933) before teaching.
 
 ## 9.6.1 released
 
