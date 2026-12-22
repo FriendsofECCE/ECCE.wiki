@@ -1,6 +1,6 @@
 # Work plan
 
-*Last updated: 2026-12-09 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
+*Last updated: 2026-12-22 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
 **8.x** (`stable-8`, latest [v8.18.14](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.14)) receives bug fixes only. **9.4.x** (latest [v9.4.16](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.16), 2026-11-13; 9.5.x latest [v9.5.2](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.5.2), 2026-11-13) is the long-term-support line for teaching: it gets bug fixes until summer 2027. Everything else goes to **9.7.x** (latest [v9.7.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.7.0), 2026-12-16), released from `main`.
 
@@ -32,6 +32,8 @@
 - 2026-12-18: #1463 closed: a running session re-reads a study link file another ECCE process changed (c9b9bb183).
 - 2026-12-18: #1463 started: a running ECCE session does not see tasks another ECCE process linked into a study.
 - 2026-12-18: #564 spring-course runs resumed: G16 reruns, ORCA IRC and the GROMACS minimisation finished on Kebnekaise; next G16 TS frequencies and IRC, MD equilibration, and a results-check script.
+- 2026-12-22: #1384 closed: a Windows client runs and monitors jobs on machines reached through ProxyJump or ProxyCommand (c65719a7b; key login needed).
+- In progress 2026-12-22: #1143 Launcher at 150 % display scaling (fix on `wip/1143-launcher-scaling`, being tested).
 
 ## 9.6.1 released
 
