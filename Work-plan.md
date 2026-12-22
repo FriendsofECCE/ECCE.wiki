@@ -33,7 +33,7 @@
 - 2026-12-18: #1463 started: a running ECCE session does not see tasks another ECCE process linked into a study.
 - 2026-12-18: #564 spring-course runs resumed: G16 reruns, ORCA IRC and the GROMACS minimisation finished on Kebnekaise; next G16 TS frequencies and IRC, MD equilibration, and a results-check script.
 - 2026-12-22: #1384 closed: a Windows client runs and monitors jobs on machines reached through ProxyJump or ProxyCommand (c65719a7b; key login needed).
-- In progress 2026-12-22: #1143 Launcher at 150 % display scaling (fix on `wip/1143-launcher-scaling`, being tested).
+- 2026-12-22: #1143 closed: the Launcher shows nothing cut off at 150 % display scaling.
 
 ## 9.6.1 released
 
