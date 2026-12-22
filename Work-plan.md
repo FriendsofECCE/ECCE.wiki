@@ -11,6 +11,7 @@
 - In progress 2026-12-16: #475 stage 0 (pack tests first, behind `ECCE_CODE_PACKS`); #564 spring-course runs on Kebnekaise (exercise 1 second pass launched). Found: #1457 (New calculation from a scan point copies the scan's input).
 - 2026-12-16: #475 stages 0 and 1b merged to main (a9a49b66b), behind ECCE_CODE_PACKS (off). Next: G09 as a pack.
 - 2026-12-17: #475 G09 moved into a pack, merged to main (e1159442d), off by default. Packs pause for 9.7.1: wrong-result bugs first (#1457 merged 2357e0824; #1311 merged f74e7921a; #567 93b7f799a, #568 007734807, #669 ec1079902 merged (all wrong-result bugs done); crashes: #1431 merged 6656002e1; #1430 not reproduced, needs the crashing calc), #1456 closed (9.7.0 Intel dmgs attached); #1385 closed (b1c021c6b); #1127 closed (0ebd19d18); #1325 closed + Windows CI fixed (587d9ed6e); #1143 #933 next, then platforms (#1456 #1385 #1384 #1325 #1143 #1100 #1127 #933) before teaching.
+- 2026-12-22: removing an SSH folder right after a cancelled connection no longer freezes the window; ion pairs can be set as counterpoise fragments by script (26d43f674).
 - 2026-12-22: #1336 and #1321 closed: macOS CI steps name what failed, and a build without all its packages is red (26bfa17d5).
 - 2026-12-22: #1109 closed: counterpoise points of a stretched scan start from the scan's own orbitals (60ab972bd).
 - 2026-12-22: #1202 started: coarse-grained beads in the data model and Viewer, until the bead-spring melt is drawn (plan: docs/design/coarse-grained-beads.md).
