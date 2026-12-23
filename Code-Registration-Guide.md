@@ -1,3 +1,5 @@
+> **To add a code to ECCE today, see [Adding a computational code](Adding-a-computational-code).** The text below is the original from 2008, kept for its history.
+
 *A readable transcription of [code_reg_slides.pdf](code_reg_slides.pdf)
 — the original "ECCE Code Registration" deck, Gary Black, Pacific
 Northwest National Laboratory, May 15 2008 — rescued from the Wayback

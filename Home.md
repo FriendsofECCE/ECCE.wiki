@@ -76,6 +76,7 @@ experimental ([#133](https://github.com/FriendsofECCE/ECCE/issues/133),
 * [To test](https://github.com/FriendsofECCE/ECCE/wiki/To-test) — hand checks waiting for a person at the screen
 * [Work plan](https://github.com/FriendsofECCE/ECCE/wiki/Work-plan) — what is being worked on now and what comes next, in order
 * [Where to find things in the code](https://github.com/FriendsofECCE/ECCE/wiki/Quick-introduction-to-where-to-find-things-(in-the-code)) — codebase orientation for anyone adding a feature or a new computational code
+* [Adding a computational code](https://github.com/FriendsofECCE/ECCE/wiki/Adding-a-computational-code) — a code is added as a small pack, without changing ECCE
 * [Branches and releases](https://github.com/FriendsofECCE/ECCE/wiki/Welcome)
 * [Setting up a central ECCE server](https://github.com/FriendsofECCE/ECCE/wiki/Setting-up-a-central-ECCE-server) — one server for a group or a class, with many clients connecting to it, instead of a data server per user
 * [Connecting to a cluster that requires 2FA](https://github.com/FriendsofECCE/ECCE/wiki/Connecting-to-a-cluster-that-requires-2FA) — authenticate once yourself and let ECCE submit and monitor jobs over that connection
