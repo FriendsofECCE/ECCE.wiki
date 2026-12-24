@@ -2,7 +2,7 @@
 
 *Last updated: 2026-12-23 CET.* What is being worked on now and the order of what comes next. Hand checks waiting to be done: [To test](To-test). The [issue tracker](https://github.com/FriendsofECCE/ECCE/issues) has the details of each item. There are no dates; the order is the order of work, not a schedule.
 
-**8.x and 9.4.x have ended**, with [v8.18.15](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.15) and [v9.4.17](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.17) (2026-12-24): no more fixes go there. Everything goes to **9.7.x** (latest [v9.7.0](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.7.0), 2026-12-16) and then 9.8, released from `main`.
+**8.x and 9.4.x have ended**, with [v8.18.15](https://github.com/FriendsofECCE/ECCE/releases/tag/v8.18.15) and [v9.4.17](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.4.17) (2026-12-24): no more fixes go there. Everything goes to **9.7.x** (latest [v9.7.1](https://github.com/FriendsofECCE/ECCE/releases/tag/v9.7.1), 2026-12-24) and then 9.8, released from `main`.
 
 ## 9.7.0 released; what is next
 
